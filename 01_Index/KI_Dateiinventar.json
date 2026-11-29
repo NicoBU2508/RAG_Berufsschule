@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "audit_date": "2026-11-26",
+  "audit_date": "2026-11-29",
   "privacy": "Private Dateien wurden nur nach Existenz, Pfad, Typ und Größe inventarisiert; ihr Inhalt wurde nicht gelesen.",
   "retrieval_order": [
     "curated_topic",
@@ -54,13 +54,13 @@
     ]
   },
   "totals": {
-    "files": 541,
+    "files": 547,
     "by_extension": {
       "css": 2,
       "js": 2,
-      "json": 79,
+      "json": 84,
       "m": 1,
-      "md": 386,
+      "md": 387,
       "none": 1,
       "pdf": 54,
       "rb": 15,
@@ -69,7 +69,7 @@
     "by_role": {
       "agent_customization": 10,
       "copilot_prompt": 1,
-      "curated_topic": 140,
+      "curated_topic": 141,
       "entrypoint": 2,
       "exam_archive": 1,
       "excluded_source_note": 7,
@@ -80,8 +80,8 @@
       "obsidian_configuration": 16,
       "original_pdf": 53,
       "private_or_archive": 2,
-      "project_metadata": 3,
-      "quality_or_navigation": 71,
+      "project_metadata": 4,
+      "quality_or_navigation": 75,
       "source_note": 46,
       "subject_index": 9,
       "topic_index": 1,
@@ -89,10 +89,10 @@
       "workflow_guide": 1
     },
     "by_ai_use": {
-      "excluded": 193,
-      "navigation": 82,
+      "excluded": 194,
+      "navigation": 86,
       "operational": 25,
-      "primary": 188,
+      "primary": 189,
       "verify_only": 53
     }
   },
@@ -108,7 +108,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/SKILL.md",
       "extension": "md",
-      "bytes": 36700,
+      "bytes": 37354,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -148,7 +148,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/references/pruefungsnotation-diagramme.md",
       "extension": "md",
-      "bytes": 13865,
+      "bytes": 15605,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -156,7 +156,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/scripts/render_pdf_page.m",
       "extension": "m",
-      "bytes": 2776,
+      "bytes": 6313,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -164,7 +164,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/scripts/vault_lookup.rb",
       "extension": "rb",
-      "bytes": 83858,
+      "bytes": 91028,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -268,7 +268,7 @@
     {
       "path": ".obsidian/plugins/copilot/data.json",
       "extension": "json",
-      "bytes": 27506,
+      "bytes": 27596,
       "role": "obsidian_configuration",
       "ai_use": "excluded",
       "reason": "Lokale Konfiguration oder Plugin-Code"
@@ -308,15 +308,23 @@
     {
       "path": ".obsidian/workspace.json",
       "extension": "json",
-      "bytes": 8517,
+      "bytes": 8532,
       "role": "obsidian_configuration",
       "ai_use": "excluded",
       "reason": "Lokale Konfiguration oder Plugin-Code"
     },
     {
+      "path": ".vscode/settings.json",
+      "extension": "json",
+      "bytes": 225,
+      "role": "project_metadata",
+      "ai_use": "excluded",
+      "reason": "Lokale Editor-Konfiguration"
+    },
+    {
       "path": "00_KI_QUELLENSTART.md",
       "extension": "md",
-      "bytes": 4985,
+      "bytes": 4987,
       "role": "entrypoint",
       "ai_use": "primary",
       "reason": "Kanonischer Einstieg und Quellenregeln",
@@ -356,7 +364,7 @@
     {
       "path": "01_Index/Abschlussvalidierung_Visuelle_Quellen.json",
       "extension": "json",
-      "bytes": 6271,
+      "bytes": 6296,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -754,9 +762,33 @@
       "reason": "Index, Audit oder Qualitätsbericht"
     },
     {
+      "path": "01_Index/Auditdaten/Import/20261129_ae_2lj_kislik_skript_s63_63.json",
+      "extension": "json",
+      "bytes": 998,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Import/20261129_fu_it_2lj_ott_osi_modell_s38_43.json",
+      "extension": "json",
+      "bytes": 4841,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
       "path": "01_Index/Auditdaten/PDF_Duplikatnachweis.json",
       "extension": "json",
       "bytes": 1438,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/PDF_Fingerprints.json",
+      "extension": "json",
+      "bytes": 2900817,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -794,9 +826,17 @@
       "reason": "Index, Audit oder Qualitätsbericht"
     },
     {
+      "path": "01_Index/BM25_Seitenindex.json",
+      "extension": "json",
+      "bytes": 4392047,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
       "path": "01_Index/Copilot_Allowlist.json",
       "extension": "json",
-      "bytes": 15930,
+      "bytes": 16026,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -849,7 +889,7 @@
     {
       "path": "01_Index/Karteikarten_Status.json",
       "extension": "json",
-      "bytes": 88082,
+      "bytes": 282097,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -873,7 +913,7 @@
     {
       "path": "01_Index/PDF_Seitenaudit.json",
       "extension": "json",
-      "bytes": 1895538,
+      "bytes": 1904000,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -881,7 +921,7 @@
     {
       "path": "01_Index/PDF_Seitenaudit.md",
       "extension": "md",
-      "bytes": 11289,
+      "bytes": 11290,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht",
@@ -891,7 +931,7 @@
     {
       "path": "01_Index/PDF_Seitenaudit_Worklist.json",
       "extension": "json",
-      "bytes": 3012730,
+      "bytes": 3027051,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -899,7 +939,7 @@
     {
       "path": "01_Index/Pruefungskatalog_Mapping.json",
       "extension": "json",
-      "bytes": 20351,
+      "bytes": 20460,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -907,7 +947,7 @@
     {
       "path": "01_Index/Quellenmatrix.md",
       "extension": "md",
-      "bytes": 43009,
+      "bytes": 43134,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht",
@@ -917,7 +957,7 @@
     {
       "path": "01_Index/Themen_Kategorien.json",
       "extension": "json",
-      "bytes": 2981,
+      "bytes": 3050,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -925,7 +965,7 @@
     {
       "path": "01_Index/Themenreferenzen_Visuell_Geprueft.json",
       "extension": "json",
-      "bytes": 715224,
+      "bytes": 718536,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -941,7 +981,7 @@
     {
       "path": "01_Index/Tools/build_ki_manifest.rb",
       "extension": "rb",
-      "bytes": 11822,
+      "bytes": 11933,
       "role": "maintenance_tool",
       "ai_use": "operational",
       "reason": "Lokales Prüf- oder Wartungswerkzeug"
@@ -989,7 +1029,7 @@
     {
       "path": "01_Index/Tools/goodnotes_pdf_tool.swift",
       "extension": "swift",
-      "bytes": 6965,
+      "bytes": 8050,
       "role": "maintenance_tool",
       "ai_use": "operational",
       "reason": "Lokales Prüf- oder Wartungswerkzeug"
@@ -997,7 +1037,7 @@
     {
       "path": "01_Index/Tools/import_altklausur.rb",
       "extension": "rb",
-      "bytes": 28098,
+      "bytes": 29207,
       "role": "maintenance_tool",
       "ai_use": "operational",
       "reason": "Lokales Prüf- oder Wartungswerkzeug"
@@ -1005,7 +1045,7 @@
     {
       "path": "01_Index/Tools/import_goodnotes.rb",
       "extension": "rb",
-      "bytes": 39461,
+      "bytes": 39472,
       "role": "maintenance_tool",
       "ai_use": "operational",
       "reason": "Lokales Prüf- oder Wartungswerkzeug"
@@ -1013,7 +1053,7 @@
     {
       "path": "01_Index/Tools/learn_tracker.rb",
       "extension": "rb",
-      "bytes": 43425,
+      "bytes": 45825,
       "role": "maintenance_tool",
       "ai_use": "operational",
       "reason": "Lokales Prüf- oder Wartungswerkzeug"
@@ -1021,7 +1061,7 @@
     {
       "path": "01_Index/Tools/lib/vault_support.rb",
       "extension": "rb",
-      "bytes": 6890,
+      "bytes": 6944,
       "role": "maintenance_tool",
       "ai_use": "operational",
       "reason": "Lokales Prüf- oder Wartungswerkzeug"
@@ -1029,7 +1069,7 @@
     {
       "path": "01_Index/Tools/sync_karteikarten.rb",
       "extension": "rb",
-      "bytes": 40651,
+      "bytes": 43997,
       "role": "maintenance_tool",
       "ai_use": "operational",
       "reason": "Lokales Prüf- oder Wartungswerkzeug"
@@ -1053,7 +1093,7 @@
     {
       "path": "01_Index/Verwechslungspaare.json",
       "extension": "json",
-      "bytes": 11338,
+      "bytes": 19514,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -1072,7 +1112,7 @@
     {
       "path": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
       "extension": "md",
-      "bytes": 253382,
+      "bytes": 253554,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1082,7 +1122,7 @@
     {
       "path": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Eix_Mitschrift.md",
       "extension": "md",
-      "bytes": 53736,
+      "bytes": 54147,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1112,7 +1152,7 @@
     {
       "path": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
       "extension": "md",
-      "bytes": 72799,
+      "bytes": 73140,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1122,7 +1162,7 @@
     {
       "path": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
       "extension": "md",
-      "bytes": 92989,
+      "bytes": 94411,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1376,7 +1416,7 @@
     {
       "path": "02_Faecher/ITT_IT_Technik/ITT_IT_Technik.md",
       "extension": "md",
-      "bytes": 18305,
+      "bytes": 18430,
       "role": "subject_index",
       "ai_use": "navigation",
       "reason": "Fachnavigation",
@@ -1407,7 +1447,7 @@
     {
       "path": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
       "extension": "md",
-      "bytes": 52345,
+      "bytes": 61203,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1567,7 +1607,7 @@
     {
       "path": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
       "extension": "md",
-      "bytes": 27690,
+      "bytes": 27916,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1638,7 +1678,7 @@
     {
       "path": "02_Faecher/Religion/Quellen/Ethik_2LJ_Skript_Gewissen.md",
       "extension": "md",
-      "bytes": 20359,
+      "bytes": 20626,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1690,7 +1730,7 @@
     {
       "path": "03_Themen/00_Kuratierte_Themen.md",
       "extension": "md",
-      "bytes": 16682,
+      "bytes": 16807,
       "role": "topic_index",
       "ai_use": "navigation",
       "reason": "Einstieg in die vollständig visuell geprüften Themen",
@@ -1744,7 +1784,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/Anwendungsentwicklung/Datenbankmodellierung und ER-Modell.md",
       "extension": "md",
-      "bytes": 2088,
+      "bytes": 2097,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -2556,6 +2596,17 @@
       "status": "visuell_geprueft"
     },
     {
+      "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting.md",
+      "extension": "md",
+      "bytes": 1676,
+      "role": "curated_topic",
+      "ai_use": "primary",
+      "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
+      "typ": "visuell_geprueftes_thema",
+      "thema": "IPv6-Adressierung und Subnetting",
+      "status": "visuell_geprueft"
+    },
+    {
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen.md",
       "extension": "md",
       "bytes": 3087,
@@ -2822,7 +2873,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Angebotsvergleich und Nutzwertanalyse.md",
       "extension": "md",
-      "bytes": 2069,
+      "bytes": 2077,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -3413,7 +3464,7 @@
     {
       "path": "05_Karteikarten/00_Karteikarten_Index.md",
       "extension": "md",
-      "bytes": 22543,
+      "bytes": 23284,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3422,7 +3473,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Algorithmus.md",
       "extension": "md",
-      "bytes": 8455,
+      "bytes": 8457,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3432,7 +3483,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Arrays und Datenstrukturen.md",
       "extension": "md",
-      "bytes": 7535,
+      "bytes": 8189,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3472,7 +3523,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Datenherkunft und Informationsbeschaffung.md",
       "extension": "md",
-      "bytes": 4493,
+      "bytes": 4480,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3482,7 +3533,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/EVA-Prinzip.md",
       "extension": "md",
-      "bytes": 4552,
+      "bytes": 4531,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3522,7 +3573,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Methoden Parameter und Rückgabewerte.md",
       "extension": "md",
-      "bytes": 7196,
+      "bytes": 7565,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3542,7 +3593,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Operatoren und Bedingungen.md",
       "extension": "md",
-      "bytes": 8586,
+      "bytes": 9782,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3592,7 +3643,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Python-Grundlagen.md",
       "extension": "md",
-      "bytes": 7272,
+      "bytes": 10409,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3602,7 +3653,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Rekursion und Iteration.md",
       "extension": "md",
-      "bytes": 4727,
+      "bytes": 4607,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3612,7 +3663,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/SQL-Aggregatfunktionen und Gruppierung.md",
       "extension": "md",
-      "bytes": 6645,
+      "bytes": 7588,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3632,7 +3683,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/SQL-Grundlagen und SELECT-Abfragen.md",
       "extension": "md",
-      "bytes": 8416,
+      "bytes": 9818,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3642,7 +3693,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Schleifen.md",
       "extension": "md",
-      "bytes": 8438,
+      "bytes": 9491,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3652,7 +3703,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Softwareanpassung und Dokumentation.md",
       "extension": "md",
-      "bytes": 6347,
+      "bytes": 6343,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3662,7 +3713,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Softwarelebenszyklus und Vorgehensmodelle.md",
       "extension": "md",
-      "bytes": 7339,
+      "bytes": 7327,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3672,7 +3723,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Softwarequalität und Wartbarkeit.md",
       "extension": "md",
-      "bytes": 6206,
+      "bytes": 6190,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3692,7 +3743,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Suchalgorithmen.md",
       "extension": "md",
-      "bytes": 3908,
+      "bytes": 4630,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3702,7 +3753,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/UML-Diagramme.md",
       "extension": "md",
-      "bytes": 10613,
+      "bytes": 13053,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3712,7 +3763,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Variablen und Datentypen.md",
       "extension": "md",
-      "bytes": 8108,
+      "bytes": 9431,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3892,7 +3943,7 @@
     {
       "path": "05_Karteikarten/Deutsch_Englisch_Kommunikation/Reading Comprehension and Case Studies.md",
       "extension": "md",
-      "bytes": 6361,
+      "bytes": 6356,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3942,7 +3993,7 @@
     {
       "path": "05_Karteikarten/Elektrotechnik/Elektrische Arbeit und Energiekosten.md",
       "extension": "md",
-      "bytes": 6416,
+      "bytes": 6441,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3992,7 +4043,7 @@
     {
       "path": "05_Karteikarten/Elektrotechnik/Elektrotechnik-Rechenmethoden.md",
       "extension": "md",
-      "bytes": 5699,
+      "bytes": 5695,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4012,7 +4063,7 @@
     {
       "path": "05_Karteikarten/Elektrotechnik/Netzteil-Wirkungsgrad und 80 PLUS.md",
       "extension": "md",
-      "bytes": 6426,
+      "bytes": 7999,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4072,7 +4123,7 @@
     {
       "path": "05_Karteikarten/Elektrotechnik/USV-Anlagen.md",
       "extension": "md",
-      "bytes": 6761,
+      "bytes": 7036,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4112,7 +4163,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/Binärzahlen.md",
       "extension": "md",
-      "bytes": 5212,
+      "bytes": 6223,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4142,7 +4193,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/Datenschutz und Rollen.md",
       "extension": "md",
-      "bytes": 5641,
+      "bytes": 5668,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4172,7 +4223,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/Hexadezimalsystem.md",
       "extension": "md",
-      "bytes": 4715,
+      "bytes": 5299,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4182,7 +4233,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/Hochverfügbarkeit und Redundanz.md",
       "extension": "md",
-      "bytes": 8429,
+      "bytes": 5020,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4192,7 +4243,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/IPv4-Adressierung und Subnetting.md",
       "extension": "md",
-      "bytes": 9800,
+      "bytes": 11315,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4232,7 +4283,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/Malware und Angriffe.md",
       "extension": "md",
-      "bytes": 9767,
+      "bytes": 10520,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4252,7 +4303,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/Netzwerktechnik und Netzplan.md",
       "extension": "md",
-      "bytes": 13057,
+      "bytes": 11328,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4272,7 +4323,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/OSI-Schichtenmodell.md",
       "extension": "md",
-      "bytes": 11850,
+      "bytes": 12410,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4312,7 +4363,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/SI- und IEC-Dateneinheiten.md",
       "extension": "md",
-      "bytes": 5694,
+      "bytes": 7258,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4372,7 +4423,7 @@
     {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/Zeichencodierung und ASCII.md",
       "extension": "md",
-      "bytes": 4982,
+      "bytes": 5542,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4392,7 +4443,7 @@
     {
       "path": "05_Karteikarten/Religion_Ethik/Gewissen und Verantwortung.md",
       "extension": "md",
-      "bytes": 6425,
+      "bytes": 6522,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4422,7 +4473,7 @@
     {
       "path": "05_Karteikarten/Religion_Ethik/Religion Ethik und Menschenbild.md",
       "extension": "md",
-      "bytes": 2852,
+      "bytes": 2842,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4442,7 +4493,7 @@
     {
       "path": "05_Karteikarten/Wirtschaft_und_Recht/Angebotsvergleich und Nutzwertanalyse.md",
       "extension": "md",
-      "bytes": 6471,
+      "bytes": 7877,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4502,7 +4553,7 @@
     {
       "path": "05_Karteikarten/Wirtschaft_und_Recht/Bezugskalkulation und Verkaufskalkulation.md",
       "extension": "md",
-      "bytes": 6462,
+      "bytes": 8726,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4522,7 +4573,7 @@
     {
       "path": "05_Karteikarten/Wirtschaft_und_Recht/Business Process Model and Notation BPMN.md",
       "extension": "md",
-      "bytes": 7139,
+      "bytes": 8651,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4532,7 +4583,7 @@
     {
       "path": "05_Karteikarten/Wirtschaft_und_Recht/Deckungsbeitrag und Gewinnschwelle.md",
       "extension": "md",
-      "bytes": 6092,
+      "bytes": 7629,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4552,7 +4603,7 @@
     {
       "path": "05_Karteikarten/Wirtschaft_und_Recht/Ereignisgesteuerte Prozessketten EPK.md",
       "extension": "md",
-      "bytes": 7325,
+      "bytes": 8151,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4612,7 +4663,7 @@
     {
       "path": "05_Karteikarten/Wirtschaft_und_Recht/Kündigung und Arbeitsrecht.md",
       "extension": "md",
-      "bytes": 7063,
+      "bytes": 7009,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4682,7 +4733,7 @@
     {
       "path": "05_Karteikarten/Wirtschaft_und_Recht/Projektplanung und Netzplanmethode.md",
       "extension": "md",
-      "bytes": 6933,
+      "bytes": 8259,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4692,7 +4743,7 @@
     {
       "path": "05_Karteikarten/Wirtschaft_und_Recht/Prozessmanagement und Geschäftsprozesse.md",
       "extension": "md",
-      "bytes": 6626,
+      "bytes": 6622,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4945,7 +4996,7 @@
     {
       "path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf",
       "extension": "pdf",
-      "bytes": 6301365,
+      "bytes": 6341645,
       "role": "original_pdf",
       "ai_use": "verify_only",
       "reason": "Originalbeleg; bei OCR, Zahlen und Layout visuell prüfen"
@@ -5201,7 +5252,7 @@
     {
       "path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
       "extension": "pdf",
-      "bytes": 29896210,
+      "bytes": 30117554,
       "role": "original_pdf",
       "ai_use": "verify_only",
       "reason": "Originalbeleg; bei OCR, Zahlen und Layout visuell prüfen"

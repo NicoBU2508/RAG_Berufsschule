@@ -19,7 +19,7 @@ seiten_mit_kanonischem_thema: 26
 ki_sensitive_seiten: [3]
 lernstatus: "aktiv"
 textstatus: "gemischt: visuell geprüft (ok=18, ocr_verified=7, redacted_summary=1)"
-textzeichen: 36730
+textzeichen: 37133
 ---
 # 📄 Mitschrift AE Eix
 > [!quelle] Quellenstatus

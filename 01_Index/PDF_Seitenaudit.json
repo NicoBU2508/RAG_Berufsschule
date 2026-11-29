@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "audit_date": "2026-11-26",
-  "scope": "Alle 1403 aktiven, nichtprivaten PDF-Seiten wurden visuell geprüft; private Inhalte blieben ungelesen.",
+  "audit_date": "2026-11-29",
+  "scope": "Alle 1410 aktiven, nichtprivaten PDF-Seiten wurden visuell geprüft; private Inhalte blieben ungelesen.",
   "method": "Jede aktive PDF-Seite wurde über vollständig gerenderte Kontaktbögen oder Einzelseiten bei Originaldetail visuell geprüft und mit Quelltext sowie bestehenden Modul-/Themenlinks verglichen.",
   "privacy": "Der private Notenordner wurde nur als ausgeschlossener Pfad inventarisiert und nicht geöffnet.",
   "totals": {
     "active_pdfs": 53,
-    "active_pages": 1403,
+    "active_pages": 1410,
     "visually_identical_duplicate_pdfs": 0,
     "visually_identical_duplicate_pages": 0,
     "nonprivate_pdfs_accounted_for": 53,
-    "nonprivate_pages_accounted_for": 1403,
+    "nonprivate_pages_accounted_for": 1410,
     "private_pdfs_unread": 1,
     "source_text_match": {
       "missing": 28,
       "ocr_error": 22,
-      "ok": 938,
+      "ok": 945,
       "partial": 415
     },
     "mapping_status_before_correction": {
@@ -23,22 +23,22 @@
       "excluded": 23,
       "missing": 306,
       "mixed": 413,
-      "ok": 339,
+      "ok": 346,
       "overbroad": 229,
       "verified": 7
     },
     "content_type": {
-      "aufgabe": 239,
+      "aufgabe": 245,
       "beispiel": 130,
       "formular": 17,
       "fragment": 55,
       "index": 34,
       "leer": 19,
       "loesung": 324,
-      "theorie": 585
+      "theorie": 586
     },
     "confidence": {
-      "high": 1369,
+      "high": 1376,
       "medium": 34
     }
   },
@@ -154,14 +154,14 @@
       "subject": "AE_Anwendungsentwicklung",
       "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
       "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf",
-      "pages": 62,
+      "pages": 63,
       "source_text_match": {
-        "ok": 52,
+        "ok": 53,
         "partial": 10
       },
       "mapping_status_before_correction": {
         "missing": 55,
-        "ok": 7
+        "ok": 8
       }
     },
     {
@@ -471,15 +471,15 @@
       "subject": "ITT_IT_Technik",
       "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
-      "pages": 37,
+      "pages": 43,
       "source_text_match": {
-        "ok": 14,
+        "ok": 20,
         "partial": 23
       },
       "mapping_status_before_correction": {
         "excluded": 4,
         "missing": 29,
-        "ok": 4
+        "ok": 10
       }
     },
     {
@@ -9568,6 +9568,44 @@
       "canonical_topic_candidates": [
 
       ]
+    },
+    {
+      "report": "01_Index/Auditdaten/Import/20261129_ae_2lj_kislik_skript_s63_63.json",
+      "scope": "GoodNotes-Import: 02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md (Seiten 63–63)",
+      "coverage": null,
+      "counts": null,
+      "validation": null,
+      "critical_findings": [
+
+      ],
+      "text_issues": [
+
+      ],
+      "mapping_issues": [
+
+      ],
+      "canonical_topic_candidates": [
+
+      ]
+    },
+    {
+      "report": "01_Index/Auditdaten/Import/20261129_fu_it_2lj_ott_osi_modell_s38_43.json",
+      "scope": "GoodNotes-Import: 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md (Seiten 38–43)",
+      "coverage": null,
+      "counts": null,
+      "validation": null,
+      "critical_findings": [
+
+      ],
+      "text_issues": [
+
+      ],
+      "mapping_issues": [
+
+      ],
+      "canonical_topic_candidates": [
+
+      ]
     }
   ],
   "pages": [
@@ -13395,7 +13433,7 @@
       "pdf_path": "99_Originale/Berufsschule/AE/1_LJ/01_Algorithmus_Programm_Software_EVA.pdf",
       "page": 99,
       "source_text_status": "text",
-      "source_section_chars": 4129,
+      "source_section_chars": 4298,
       "previous_modules": [
 
       ],
@@ -13909,7 +13947,7 @@
       "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Eix/Mitschrift_AE_Eix.pdf",
       "page": 11,
       "source_text_status": "text",
-      "source_section_chars": 2242,
+      "source_section_chars": 2391,
       "previous_modules": [
 
       ],
@@ -14250,7 +14288,7 @@
       "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Eix/Mitschrift_AE_Eix.pdf",
       "page": 19,
       "source_text_status": "text",
-      "source_section_chars": 2582,
+      "source_section_chars": 2836,
       "previous_modules": [
 
       ],
@@ -16986,7 +17024,7 @@
       "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kis_Mitschrift.pdf",
       "page": 39,
       "source_text_status": "ocr",
-      "source_section_chars": 1528,
+      "source_section_chars": 1862,
       "previous_modules": [
 
       ],
@@ -19654,7 +19692,7 @@
       "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf",
       "page": 62,
       "source_text_status": "ocr",
-      "source_section_chars": 2514,
+      "source_section_chars": 2515,
       "previous_modules": [
 
       ],
@@ -19683,6 +19721,45 @@
         "support_only": false,
         "sensitive": false,
         "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=63",
+      "subject": "AE_Anwendungsentwicklung",
+      "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf",
+      "page": 63,
+      "source_text_status": "text",
+      "source_section_chars": 1389,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Datenbankmodellierung und ER-Modell",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "ok",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Datenbankmodellierung und ER-Modell"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-11-29",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
         "visual_checked": true
       }
     },
@@ -44835,7 +44912,7 @@
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
       "page": 37,
       "source_text_status": "ocr",
-      "source_section_chars": 2605,
+      "source_section_chars": 2606,
       "previous_modules": [
 
       ],
@@ -44865,6 +44942,240 @@
         "support_only": false,
         "sensitive": false,
         "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=38",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 38,
+      "source_text_status": "text",
+      "source_section_chars": 2906,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "audit": {
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [
+
+        ],
+        "content_type": "theorie",
+        "source_text_match": "ok",
+        "mapping_status": "ok",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-11-29",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=39",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 39,
+      "source_text_status": "text",
+      "source_section_chars": 1439,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "ok",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-11-29",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=40",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 40,
+      "source_text_status": "text",
+      "source_section_chars": 1250,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "ok",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-11-29",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=41",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 41,
+      "source_text_status": "text",
+      "source_section_chars": 999,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "ok",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-11-29",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=42",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 42,
+      "source_text_status": "text",
+      "source_section_chars": 907,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "ok",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-11-29",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=43",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 43,
+      "source_text_status": "text",
+      "source_section_chars": 1047,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "ok",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-11-29",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
         "visual_checked": true
       }
     },
@@ -58708,7 +59019,7 @@
       "pdf_path": "99_Originale/Berufsschule/ITT/1_LJ/Otma/Netzwerkt.pdf",
       "page": 9,
       "source_text_status": "text",
-      "source_section_chars": 3908,
+      "source_section_chars": 4133,
       "previous_modules": [
 
       ],
@@ -64130,7 +64441,7 @@
       "pdf_path": "99_Originale/Berufsschule/Religion/2_LJ/01_Skript_Gewissen.pdf",
       "page": 6,
       "source_text_status": "ocr",
-      "source_section_chars": 1469,
+      "source_section_chars": 1729,
       "previous_modules": [
 
       ],
@@ -64979,6 +65290,7 @@
     "Direkter und indirekter Vertrieb": "Wirtschaft_und_Recht",
     "Business Process Model and Notation BPMN": "Wirtschaft_und_Recht",
     "Totalitäre Systeme und Diktatur": "Wirtschaft_und_Recht",
-    "IT-Servicearten und Service-Management": "Wirtschaft_und_Recht"
+    "IT-Servicearten und Service-Management": "Wirtschaft_und_Recht",
+    "IPv6-Adressierung und Subnetting": "IT_Technik_und_Sicherheit"
   }
 }

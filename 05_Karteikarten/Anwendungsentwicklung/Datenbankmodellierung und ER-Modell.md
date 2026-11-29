@@ -5,10 +5,10 @@ kategorie: Anwendungsentwicklung
 pruefung: AP1/AP2
 thema_quelle: 03_Themen/Visuell_geprueft/Anwendungsentwicklung/Datenbankmodellierung
   und ER-Modell.md
-stand_karten: '2026-11-26'
-stand_quelle: '2026-11-26'
-quellseiten_anzahl: 35
-quellseiten_hash: bb2ed6f87d9c
+stand_karten: '2026-11-29'
+stand_quelle: '2026-11-29'
+quellseiten_anzahl: 36
+quellseiten_hash: f4b7f267219c
 quellseiten:
 - 02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift#page=14
 - 02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift#page=15
@@ -44,6 +44,7 @@ quellseiten:
 - 02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=60
 - 02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=61
 - 02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=62
+- 02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=63
 - 02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=7
 rag_include: false
 canonical_evidence: false
@@ -54,7 +55,7 @@ tags:
 # 🗂️ Karteikarten: Datenbankmodellierung und ER-Modell
 
 > [!tip] Quellenbasis
-> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/Anwendungsentwicklung/Datenbankmodellierung und ER-Modell|Datenbankmodellierung und ER-Modell]] (**35 visuell geprüfte Seiten**).
+> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/Anwendungsentwicklung/Datenbankmodellierung und ER-Modell|Datenbankmodellierung und ER-Modell]] (**36 visuell geprüfte Seiten**).
 
 ---
 
@@ -143,3 +144,11 @@ Die **Entitätsmenge** (`Lehrer`) wird über **beide Kanten** mit derselben **Be
 ?
 Da `Startdatum` und `Enddatum` nicht einen Arzt dauerhaft beschreiben, sondern den konkreten **Vertretungsvorgang**, hängen die Attribute als **Ovale direkt an der Beziehungsraute `<vertritt>`**. Da sich Ärzte gegenseitig mehrfach vertreten können, bildet `<vertritt>` eine **rekursive `m:n`-Beziehung** am Entitätstyp `Arzt`.
 *Quelle: AE Anwendungsentwicklung (2. LJ) · [AE_Kislik.pdf · S. 62](<99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf#page=62>) (von 62) · [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript|Quellnotiz]]*
+
+---
+
+<!-- card-id: datenbankmodellierung-und-er-modell-12 | typ: anwendung | pruefung: AP1/AP2 -->
+**Wie werden im ER-Modell „Obst- und Gemüsebau“ `Zone`, `Dünger` sowie `Datum` und `Menge` eines Düngereinsatzes modelliert?**
+?
+Zwischen `Zone` und `Dünger` besteht eine **`n:m`-Beziehung** (z. B. `<eingesetzt_in>`), da in einer Zone mehrere Dünger eingesetzt werden und ein Dünger in mehreren Zonen genutzt werden kann. **`Datum`** und **`Menge`** beschreiben genau diesen konkreten Düngereinsatz und hängen als **Beziehungsattribute (Ovale)** direkt an der Raute `<eingesetzt_in>`.
+*Quelle: AE Anwendungsentwicklung (2. LJ) · [AE_Kislik.pdf · S. 63](<99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf#page=63>) (von 63) · [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript|Quellnotiz]]*

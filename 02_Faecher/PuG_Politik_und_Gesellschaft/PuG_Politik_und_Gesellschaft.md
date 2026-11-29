@@ -2,7 +2,7 @@
 typ: fach_index
 fach: "PuG_Politik_und_Gesellschaft"
 status: "visuell_geprueft"
-stand: 2026-11-26
+stand: 2026-11-29
 rag_include: false
 ---
 # PuG Politik und Gesellschaft

@@ -20,7 +20,7 @@ ki_exclude_seiten: [1,2]
 ki_exclude_grund: "Siehe vollständigen visuellen Seitenaudit und neutrale Sperrnotizen in den betroffenen Seitenabschnitten"
 lernstatus: "aktiv"
 textstatus: "gemischt: visuell geprüft (ok=4, ocr_verified=8)"
-textzeichen: 10980
+textzeichen: 11240
 ---
 # 📄 01 Skript Gewissen
 > [!quelle] Quellenstatus

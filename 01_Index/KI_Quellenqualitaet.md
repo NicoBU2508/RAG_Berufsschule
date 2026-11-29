@@ -2,7 +2,7 @@
 id: vault.index.ki-quellenqualitaet
 typ: qualitaetsbericht
 status: abgeschlossen
-stand: 2026-11-26
+stand: 2026-11-29
 rag_include: false
 tags:
   - seitenaudit
@@ -14,11 +14,11 @@ tags:
 
 ## Ergebnis
 
-- **53 nicht-private PDFs / 1403 Seiten** vollständig berücksichtigt.
-- **53 aktive PDFs / 1403 Seiten** seitenweise visuell geprüft.
+- **53 nicht-private PDFs / 1410 Seiten** vollständig berücksichtigt.
+- **53 aktive PDFs / 1410 Seiten** seitenweise visuell geprüft.
 - **0 inaktive PDFs / 0 Seiten** als pixelidentische Dubletten nachgewiesen.
-- **140 kanonische Themen** mit exakten Seitenbelegen erzeugt.
-- **1136 Evidenzseiten**, **11 nur unterstützende Fragmentseiten**, **256 ausgeschlossene aktive Seiten**.
+- **141 kanonische Themen** mit exakten Seitenbelegen erzeugt.
+- **1143 Evidenzseiten**, **11 nur unterstützende Fragmentseiten**, **256 ausgeschlossene aktive Seiten**.
 - Der private Notenbereich und seine PDF wurden nicht geöffnet, gerendert, geOCRt oder inhaltlich inventarisiert.
 
 ## Ausschlussgründe
@@ -100,7 +100,7 @@ tags:
 | Anwendungsentwicklung | 30 |
 | Deutsch Englisch Kommunikation | 22 |
 | Elektrotechnik | 15 |
-| IT Technik und Sicherheit | 29 |
+| IT Technik und Sicherheit | 30 |
 | Religion Ethik | 6 |
 | Wirtschaft und Recht | 38 |
 

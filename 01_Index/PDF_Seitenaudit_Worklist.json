@@ -3,9 +3,9 @@
   "scope": "Alle aktiven, nichtprivaten Quell-PDFs; private Inhalte werden nicht gelesen.",
   "totals": {
     "source_notes": 53,
-    "pages": 1403,
+    "pages": 1410,
     "pages_with_modules": 0,
-    "pages_with_curated_topics": 220
+    "pages_with_curated_topics": 221
   },
   "audit_schema": {
     "visual_checked": "true erst nach Sichtprüfung der Originalseite",
@@ -3329,8 +3329,8 @@
     },
     {
       "page": 99,
-      "source_section_chars": 4129,
-      "source_text": "• Woher stammen die Daten? Möglichkeiten der Info-Beschaffung für Unternehmen:\nWelche Informationsquellen können Unternehmen nutzen? Wir unterscheiden sie in\ninterne und externe Informationsquellen.\nInterne Informationen sind bereits im Unternehmen vorhanden. Dazu zählen Kundendateien, Liefe-\nrantendateien, Artikeldateien, Auftrags- und Bestellstatistiken, Berichte von Außen- und Kunden-\ndienstmitarbeitern etc. Diese Daten sind in der Regel schnell verfügbar und der Zugriff auf sie ist\nkostenlos. Aber: Die Pflege dieser Daten kostet Geld und häufig sind diese Daten nicht auf dem neu-\nesten Stand.\nExterne Informationsquellen sind z.B. das Internet mit all seinen Such- und Recherchefunktionen,\nMessen, Ausstellungen, Besuche bei den Kunden und den Lieferanten vor Ort, Fachzeitschriften,\nKataloge etc. Dadurch lassen sich die internen Informationsquellen aktualisieren und ergänzen. Häufig\nsind diese Informationen kostenpflichtig und der Suchaufwand ist aufwendig. Zudem ist hier die Kor-\nrektheit der Daten besonders zu prüfen.\n• Primär- und Sekundärdaten – Was ist damit gemeint?\nPrimärdaten werden vom Unternehmen z.B. durch Befragungen, Interviews oder Beobachtungen er-\nhoben. Die benötigten Daten lagen bisher noch nicht vor und deshalb werden sie auf eine der beschrie-\nbenen Arten erhoben. Der Vorteil ist, dass genau die benötigten Daten gesammelt werden können.\nSekundärdaten dagegen sind Daten, die bereits zu einem früheren Zeitpunkt erhoben wurden und auf\ndie für die zu lösende Problemstellung ebenfalls zugegriffen werden kann. Dadurch, dass die Daten\nnicht aktuell erhoben wurden und damals für andere, wenn auch ähnliche Problemstellungen gewon-\nnen wurden, sind sie auch nur bedingt einsetzbar. Dafür sind sie schnell verfügbar und man spart sich\ndie Kosten für die Datenerhebungen. Beispiele von Quellen für solche Sekundärdaten sind oben sowohl\nbei den „internen“ als auch bei den „externen Informationsquellen“ zu finden.\n• Wie sieht es mit der Sicherheit von Daten aus?\nDer Umgang mit Daten erfordert auch das entsprechende Bewusstsein für Datenschutz, Datensicher-\nheit und Informationssicherheit. Was unterscheidet jetzt diese Begriffe voneinander?\nDer Datenschutz kümmert sich um den Schutz der Privatsphäre eines Menschen. In diesem Zusammen-\nhang hört man immer wieder vom „Recht auf informationelle Selbstbestimmung“ - Die entsprechen-\nden Vorgaben und Regeln finden sich im Bundesdatenschutzgesetz „BDSG“. Beim Datenschutz gilt es\nauch grundsätzlich zu klären, ob personenbezogene Daten überhaupt verarbeitet werden dürfen.\nDie Datensicherheit kümmert sich um den Schutz von Daten, und zwar unabhängig, ob bei den Daten\nein Personenbezug vorhanden ist oder nicht. Während beim Datenschutz zu klären ist, ob und welche\nDaten überhaupt erhoben und verarbeitet werden dürfen, ist hier zu klären, mit welchen Maßnahmen\ndie Sicherheit der Daten vor Datenverlust, Manipulation und unberechtigten Einblicken gewährleistet\nwerden kann.\nDie Informationssicherheit kümmert sich um den Schutz von Informationen. Ob diese in analoger oder\ndigitaler Form vorliegen, ob ein Personenbezug vorhanden ist oder nicht - das spielt hier keine Rolle.\nDie Vertraulichkeit der Daten ist ein wichtiger Punkt der Informationssicherheit: Mit entsprechenden\nMaßnahmen muss sichergestellt sein, dass nur der befugte Personenkreis auf diese Daten Zugriff und\nEinblick hat. Ein weiterer Punkt ist die Integrität: Sie ist dann gewährleistet, wenn die Daten vor Verlust\nund Manipulation geschützt sind. Die Verfügbarkeit ermöglicht den Zugriff auf die Daten für autori-\nsierte Personen über einen bestimmten Zeitraum.\n￼",
+      "source_section_chars": 4298,
+      "source_text": "• Woher stammen die Daten? Möglichkeiten der Info-Beschaffung für Unternehmen:\nWelche Informationsquellen können Unternehmen nutzen? Wir unterscheiden sie in\ninterne und externe Informationsquellen.\nInterne Informationen sind bereits im Unternehmen vorhanden. Dazu zählen Kundendateien, Liefe-\nrantendateien, Artikeldateien, Auftrags- und Bestellstatistiken, Berichte von Außen- und Kunden-\ndienstmitarbeitern etc. Diese Daten sind in der Regel schnell verfügbar und der Zugriff auf sie ist\nkostenlos. Aber: Die Pflege dieser Daten kostet Geld und häufig sind diese Daten nicht auf dem neu-\nesten Stand.\nExterne Informationsquellen sind z.B. das Internet mit all seinen Such- und Recherchefunktionen,\nMessen, Ausstellungen, Besuche bei den Kunden und den Lieferanten vor Ort, Fachzeitschriften,\nKataloge etc. Dadurch lassen sich die internen Informationsquellen aktualisieren und ergänzen. Häufig\nsind diese Informationen kostenpflichtig und der Suchaufwand ist aufwendig. Zudem ist hier die Kor-\nrektheit der Daten besonders zu prüfen.\n• Primär- und Sekundärdaten – Was ist damit gemeint?\nPrimärdaten werden vom Unternehmen z.B. durch Befragungen, Interviews oder Beobachtungen er-\nhoben. Die benötigten Daten lagen bisher noch nicht vor und deshalb werden sie auf eine der beschrie-\nbenen Arten erhoben. Der Vorteil ist, dass genau die benötigten Daten gesammelt werden können.\nSekundärdaten dagegen sind Daten, die bereits zu einem früheren Zeitpunkt erhoben wurden und auf\ndie für die zu lösende Problemstellung ebenfalls zugegriffen werden kann. Dadurch, dass die Daten\nnicht aktuell erhoben wurden und damals für andere, wenn auch ähnliche Problemstellungen gewon-\nnen wurden, sind sie auch nur bedingt einsetzbar. Dafür sind sie schnell verfügbar und man spart sich\ndie Kosten für die Datenerhebungen. Beispiele von Quellen für solche Sekundärdaten sind oben sowohl\nbei den „internen“ als auch bei den „externen Informationsquellen“ zu finden.\n• Wie sieht es mit der Sicherheit von Daten aus?\nDer Umgang mit Daten erfordert auch das entsprechende Bewusstsein für Datenschutz, Datensicher-\nheit und Informationssicherheit. Was unterscheidet jetzt diese Begriffe voneinander?\nDer Datenschutz kümmert sich um den Schutz der Privatsphäre eines Menschen. In diesem Zusammen-\nhang hört man immer wieder vom „Recht auf informationelle Selbstbestimmung“ - Die entsprechen-\nden Vorgaben und Regeln finden sich im Bundesdatenschutzgesetz „BDSG“. Beim Datenschutz gilt es\n[Prüfungshinweis: In IHK-Prüfungen (AP1/AP2) ist seit 2018 primär die EU-Datenschutz-Grundverordnung (**DSGVO**) i. V. m. dem BDSG (neu) als Rechtsgrundlage zu nennen.]\nauch grundsätzlich zu klären, ob personenbezogene Daten überhaupt verarbeitet werden dürfen.\nDie Datensicherheit kümmert sich um den Schutz von Daten, und zwar unabhängig, ob bei den Daten\nein Personenbezug vorhanden ist oder nicht. Während beim Datenschutz zu klären ist, ob und welche\nDaten überhaupt erhoben und verarbeitet werden dürfen, ist hier zu klären, mit welchen Maßnahmen\ndie Sicherheit der Daten vor Datenverlust, Manipulation und unberechtigten Einblicken gewährleistet\nwerden kann.\nDie Informationssicherheit kümmert sich um den Schutz von Informationen. Ob diese in analoger oder\ndigitaler Form vorliegen, ob ein Personenbezug vorhanden ist oder nicht - das spielt hier keine Rolle.\nDie Vertraulichkeit der Daten ist ein wichtiger Punkt der Informationssicherheit: Mit entsprechenden\nMaßnahmen muss sichergestellt sein, dass nur der befugte Personenkreis auf diese Daten Zugriff und\nEinblick hat. Ein weiterer Punkt ist die Integrität: Sie ist dann gewährleistet, wenn die Daten vor Verlust\nund Manipulation geschützt sind. Die Verfügbarkeit ermöglicht den Zugriff auf die Daten für autori-\nsierte Personen über einen bestimmten Zeitraum.\n￼",
       "source_text_status": "text",
       "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA#page=99",
       "subject": "AE_Anwendungsentwicklung",
@@ -3757,8 +3757,8 @@
     },
     {
       "page": 11,
-      "source_section_chars": 2242,
-      "source_text": "1. Grundlagen\n1.1 Programmierumgebung\nDatum:\nBS1 Ingolstadt (Quelle: BS3 Team Fürth) AEuP\n11 von 12 LS1_1_ProjErst_Komm_Ausg_Python_V01.docx\n1.1.4 Ausgaben in Python\nAusgabe von Text und Zeichen\nSollen Texte ausgegeben werden, so muss folgendermaßen vorgegangen werden:\n• Mit der Funktion print können Texte ausgegeben werden\n• Im Anschluss folgt dann der Text, der in Anführungszeichen/Gänsefüßchen \"…\" einzuschließen ist.\nMehrere Wörter können\nmit dem + Operator kom-\nbiniert werden.\nAm Ende einer print-An-\nweisung wird kein auto-\nmatischer Zeilenumbruch\neingefügt – dafür können\nSie u. A. \\n in den Ausga-\nbestream einfügen.\n￼\nentsprechende Konsolenausgabe\n￼\n￼\n￼\n￼\n\nCodebeispiele (HelloWorld_Code.py) und Konsolenausgabe zu 1.1.4 Ausgaben in Python:\n\n1. Einfache Ausgabe:\n   print(\"1. Hello World!\")\n   -> Ausgabe: 1. Hello World!\n\n2. Ausgabe mit einem + Operator:\n   print(\"2. Hello\" + \"World!\")\n   -> Ausgabe: 2. HelloWorld!\n\n3. Ausgabe ohne einen + Operator (direkt aufeinanderfolgende String-Literale):\n   print(\"3. Hello\" \"World!\")\n   -> Ausgabe: 3. HelloWorld!\n\n4. Verkettete Ausgaben mit Komma (automatisches Leerzeichen):\n   print(\"4. Hello\", \"World!\")\n   -> Ausgabe: 4. Hello World!\n\n5. Ausgabe mit Leerzeichen im String:\n   print(\"5. Hello \" \"World!\")\n   -> Ausgabe: 5. Hello World!\n\n6. Ausgabe mit Leerzeile dazwischen:\n   print(\"6. Hello World!\")\n   print()\n   print(\"Leerzeile davor\")\n   -> Ausgabe:\n      6. Hello World!\n      (Leerzeile)\n      Leerzeile davor\n\n7. Mehrzeilige String-Fortsetzung im Code:\n   print(\"7. Hello \"\n         \"World!\")\n   -> Ausgabe: 7. Hello World!\n\n8. Ausgabe mit Backslash / Zeilenumbruch (\\n):\n   print(\"8. Hello\\nWorld!\")\n   -> Ausgabe:\n      8. Hello\n      World!",
+      "source_section_chars": 2391,
+      "source_text": "1. Grundlagen\n1.1 Programmierumgebung\nDatum:\nBS1 Ingolstadt (Quelle: BS3 Team Fürth) AEuP\n11 von 12 LS1_1_ProjErst_Komm_Ausg_Python_V01.docx\n1.1.4 Ausgaben in Python\nAusgabe von Text und Zeichen\nSollen Texte ausgegeben werden, so muss folgendermaßen vorgegangen werden:\n• Mit der Funktion print können Texte ausgegeben werden\n• Im Anschluss folgt dann der Text, der in Anführungszeichen/Gänsefüßchen \"…\" einzuschließen ist.\nMehrere Wörter können\nmit dem + Operator kom-\nbiniert werden.\nAm Ende einer print-An-\nweisung wird kein auto-\nmatischer Zeilenumbruch\neingefügt – dafür können\nSie u. A. \\n in den Ausga-\nbestream einfügen.\n[Korrekturhinweis zur Druckvorlage: In Python 3 fügt `print()` standardmäßig `end=\"\\n\"` (automatischen Zeilenumbruch) an; `end=\"\"` unterdrückt ihn.]\n￼\nentsprechende Konsolenausgabe\n￼\n￼\n￼\n￼\n\nCodebeispiele (HelloWorld_Code.py) und Konsolenausgabe zu 1.1.4 Ausgaben in Python:\n\n1. Einfache Ausgabe:\n   print(\"1. Hello World!\")\n   -> Ausgabe: 1. Hello World!\n\n2. Ausgabe mit einem + Operator:\n   print(\"2. Hello\" + \"World!\")\n   -> Ausgabe: 2. HelloWorld!\n\n3. Ausgabe ohne einen + Operator (direkt aufeinanderfolgende String-Literale):\n   print(\"3. Hello\" \"World!\")\n   -> Ausgabe: 3. HelloWorld!\n\n4. Verkettete Ausgaben mit Komma (automatisches Leerzeichen):\n   print(\"4. Hello\", \"World!\")\n   -> Ausgabe: 4. Hello World!\n\n5. Ausgabe mit Leerzeichen im String:\n   print(\"5. Hello \" \"World!\")\n   -> Ausgabe: 5. Hello World!\n\n6. Ausgabe mit Leerzeile dazwischen:\n   print(\"6. Hello World!\")\n   print()\n   print(\"Leerzeile davor\")\n   -> Ausgabe:\n      6. Hello World!\n      (Leerzeile)\n      Leerzeile davor\n\n7. Mehrzeilige String-Fortsetzung im Code:\n   print(\"7. Hello \"\n         \"World!\")\n   -> Ausgabe: 7. Hello World!\n\n8. Ausgabe mit Backslash / Zeilenumbruch (\\n):\n   print(\"8. Hello\\nWorld!\")\n   -> Ausgabe:\n      8. Hello\n      World!",
       "source_text_status": "text",
       "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Eix_Mitschrift#page=11",
       "subject": "AE_Anwendungsentwicklung",
@@ -4033,8 +4033,8 @@
     },
     {
       "page": 19,
-      "source_section_chars": 2582,
-      "source_text": "1. Grundlagen\n1.2 – 1.4 Variablen, EVA, Casting, Debugging\nDatum:\nBS1 Ingolstadt (Quelle: B3 Team Fürth) AEuP\n7 von 14 LS1_2_Variablen^J EVA^J Casting^J\nDebugging_V01.docx\n￼\nLS1.2.9 Casting\nIn Python gibt es zwei Arten von arithmetischen Datentypen:\n• ganzzahlige Typen, z.B.\n• Gleitkommatypen, z.B.\nAutomatische Typumwandlung\nBei Berechnungen in Programmen gelten folgende Regeln:\n• Wenn verschiedene Datentypen beteiligt sind, wird das Ergebnis automatisch in den leistungsfä-\nhigeren Typ umgewandelt. (=implizites Casting)\nBeispiel:\ni_zahl1 = 5\nf_zahl2 = 7.5\nc_zahl3 = 1j\nergebnis = i_zahl1 * f_zahl2 // Ergebnis: Typ:\nergebnis = f_zahl2 + c_zahl3 // Ergebnis: Typ:\nErzwungene Typumwandlung\nWenn man einen bestimmten Datentyp erzwingen möchte, schreibt man diesen Typ in Klammern vor\nden Ausdruck, der berechnet wird. (=explizites Casting)\nBeispiel:\ni_zahl1 = 5\ni_zahl2 = 6\ni_ergebnis = i_zahl1 / i_zahl2 // Ergebnis: Typ:\nDiese erzwungene Umwandlungsoperation nennt man auch\n￼\n￼\n￼\n￼\nint (long\n,\nshort\n,\nchar\n,\nuint\n,bytel\nfloat (double)\n-complex\nint float\nΛ Λ 了7\n,\n5 float\n(7\n.\n557j complex)\nㆁ int\nint (5/6)0\n,\n05 float\n- Type Cast\n- Typumwandlung\n\nLS1.2.9 Casting – Verifizierte handschriftliche Ergänzungen und Lösungen:\n\nArithmetische Datentypen in Python (und Vergleich zu anderen Sprachen):\n- ganzzahlige Typen, z. B.: int (in anderen Sprachen auch: long, short, char, uint, byte)\n- Gleitkommatypen, z. B.: float (in anderen Sprachen auch: double)\n\nAutomatische Typumwandlung (= implizites Casting):\nGegeben: i_zahl1 = 5 (int), f_zahl2 = 7.5 (float), c_zahl3 = 1j (complex)\n- ergebnis = i_zahl1 * f_zahl2   -> Ergebnis: 37,5 | Typ: float\n- ergebnis = f_zahl2 + c_zahl3   -> Ergebnis: 7.5 + 1j | Typ: complex\n\nErzwungene Typumwandlung (= explizites Casting):\nGegeben: i_zahl1 = 5, i_zahl2 = 6\n- Ohne Cast: i_zahl1 / i_zahl2 (5 / 6) -> Ergebnis: 0,83 (Periode 3) | Typ: float\n- Mit explizitem Cast: i_ergebnis = int(i_zahl1 / i_zahl2) -> Ergebnis: 0 | Typ: int\n\nBezeichnungen für diese erzwungene Umwandlungsoperation:\n- Type Cast\n- Typumwandlung",
+      "source_section_chars": 2836,
+      "source_text": "1. Grundlagen\n1.2 – 1.4 Variablen, EVA, Casting, Debugging\nDatum:\nBS1 Ingolstadt (Quelle: B3 Team Fürth) AEuP\n7 von 14 LS1_2_Variablen^J EVA^J Casting^J\nDebugging_V01.docx\n￼\nLS1.2.9 Casting\nIn Python gibt es zwei Arten von arithmetischen Datentypen:\n• ganzzahlige Typen, z.B.\n• Gleitkommatypen, z.B.\nAutomatische Typumwandlung\nBei Berechnungen in Programmen gelten folgende Regeln:\n• Wenn verschiedene Datentypen beteiligt sind, wird das Ergebnis automatisch in den leistungsfä-\nhigeren Typ umgewandelt. (=implizites Casting)\nBeispiel:\ni_zahl1 = 5\nf_zahl2 = 7.5\nc_zahl3 = 1j\nergebnis = i_zahl1 * f_zahl2 // Ergebnis: Typ:\nergebnis = f_zahl2 + c_zahl3 // Ergebnis: Typ:\nErzwungene Typumwandlung\nWenn man einen bestimmten Datentyp erzwingen möchte, schreibt man diesen Typ in Klammern vor\nden Ausdruck, der berechnet wird. (=explizites Casting)\n[Korrekturhinweis zur Druckvorlage (C/Java-Vorlagenfehler): In Python erfolgt explizites Casting über Konstruktor-Funktionen `int(ausdruck)`, `float(ausdruck)`, `str(ausdruck)` — die Schreibweise `(int) ausdruck` führt in Python zu einem `SyntaxError`.]\nBeispiel:\ni_zahl1 = 5\ni_zahl2 = 6\ni_ergebnis = i_zahl1 / i_zahl2 // Ergebnis: Typ:\nDiese erzwungene Umwandlungsoperation nennt man auch\n￼\n￼\n￼\n￼\nint (long\n,\nshort\n,\nchar\n,\nuint\n,bytel\nfloat (double)\n-complex\nint float\nΛ Λ 了7\n,\n5 float\n(7\n.\n557j complex)\nㆁ int\nint (5/6)0\n,\n05 float\n- Type Cast\n- Typumwandlung\n\nLS1.2.9 Casting – Verifizierte handschriftliche Ergänzungen und Lösungen:\n\nArithmetische Datentypen in Python (und Vergleich zu anderen Sprachen):\n- ganzzahlige Typen, z. B.: int (in anderen Sprachen auch: long, short, char, uint, byte)\n- Gleitkommatypen, z. B.: float (in anderen Sprachen auch: double)\n\nAutomatische Typumwandlung (= implizites Casting):\nGegeben: i_zahl1 = 5 (int), f_zahl2 = 7.5 (float), c_zahl3 = 1j (complex)\n- ergebnis = i_zahl1 * f_zahl2   -> Ergebnis: 37,5 | Typ: float\n- ergebnis = f_zahl2 + c_zahl3   -> Ergebnis: 7.5 + 1j | Typ: complex\n\nErzwungene Typumwandlung (= explizites Casting):\nGegeben: i_zahl1 = 5, i_zahl2 = 6\n- Ohne Cast: i_zahl1 / i_zahl2 (5 / 6) -> Ergebnis: 0,83 (Periode 3) | Typ: float\n- Mit explizitem Cast: i_ergebnis = int(i_zahl1 / i_zahl2) -> Ergebnis: 0 | Typ: int\n\nBezeichnungen für diese erzwungene Umwandlungsoperation:\n- Type Cast\n- Typumwandlung",
       "source_text_status": "text",
       "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Eix_Mitschrift#page=19",
       "subject": "AE_Anwendungsentwicklung",
@@ -6291,8 +6291,8 @@
     },
     {
       "page": 39,
-      "source_section_chars": 1528,
-      "source_text": "SQL-Unternehmenswiki-LF1-Stand2026Sep16 35\n6. Wie hoch ist der gesamte Umsatz auf Grund der Fahrstunden, wenn pro Fahr-\nstunde mit 30 € gerechnet wird?\n5.1.4.5 Daten mit SQL abfragen - Group by\nDie GROUP BY – Klausel fasst Datensätze, die dieselben Werte enthalten, zu einer\nZeile zusammen.\nGROUP BY ohne Funktionen\n1. Liste aller Orte mit Postleitzahl. Gleiche Orte werden nur einmal angezeigt.\nSELECT ort, plz\nFROM fahrschueler\nGROUP BY ort;\n￼\n￼\n￼\n￼\n\n6. Gesamter Umsatz aus Fahrstunden (30 € pro Fahrstunde):\nVariante 1:\nSELECT SUM(fahrstundenzahl) * 30 AS Umsatzsumme_aus_Fahrstunden_in_€\nFROM fahrschueler;\n-> Ergebnis: Umsatzsumme_aus_Fahrstunden_in_€ = 4170\n\nVariante 2 (Alias mit Leerzeichen in Hochkommas):\nSELECT SUM(fahrstundenzahl * 30) AS 'Umsatzsumme aus Fahrstunden in €'\nFROM fahrschueler;\n-> Ergebnis im Screenshot: Umsatzsumme aus Fahrstunden in € = 4260",
+      "source_section_chars": 1862,
+      "source_text": "SQL-Unternehmenswiki-LF1-Stand2026Sep16 35\n6. Wie hoch ist der gesamte Umsatz auf Grund der Fahrstunden, wenn pro Fahr-\nstunde mit 30 € gerechnet wird?\n5.1.4.5 Daten mit SQL abfragen - Group by\nDie GROUP BY – Klausel fasst Datensätze, die dieselben Werte enthalten, zu einer\nZeile zusammen.\nGROUP BY ohne Funktionen\n1. Liste aller Orte mit Postleitzahl. Gleiche Orte werden nur einmal angezeigt.\nSELECT ort, plz\nFROM fahrschueler\nGROUP BY ort;\n[Korrekturhinweis (vgl. Kislik S. 51 / ANSI-SQL & MySQL 8.0+): Bei `GROUP BY` müssen aktuell alle nicht-aggregierten `SELECT`-Attribute im `GROUP BY` stehen (`GROUP BY ort, plz` bzw. `SELECT DISTINCT ort, plz`); außerdem garantiert `GROUP BY` keine Sortierung — für garantierte Sortierung in IHK-Prüfungen stets `ORDER BY` ergänzen.]\n￼\n￼\n￼\n￼\n\n6. Gesamter Umsatz aus Fahrstunden (30 € pro Fahrstunde):\nVariante 1:\nSELECT SUM(fahrstundenzahl) * 30 AS Umsatzsumme_aus_Fahrstunden_in_€\nFROM fahrschueler;\n-> Ergebnis: Umsatzsumme_aus_Fahrstunden_in_€ = 4170\n\nVariante 2 (Alias mit Leerzeichen in Hochkommas):\nSELECT SUM(fahrstundenzahl * 30) AS 'Umsatzsumme aus Fahrstunden in €'\nFROM fahrschueler;\n-> Ergebnis im Screenshot: Umsatzsumme aus Fahrstunden in € = 4260",
       "source_text_status": "ocr",
       "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift#page=39",
       "subject": "AE_Anwendungsentwicklung",
@@ -8555,10 +8555,43 @@
     },
     {
       "page": 62,
-      "source_section_chars": 2514,
+      "source_section_chars": 2515,
       "source_text": "Aufgabe: ER-Modell Gemeinschaftspraxis (16 Punkte)\n\nSituationsbeschreibung:\nFür die Terminverwaltung soll ein Datenbankmodell verwendet werden. Dazu soll zuerst die Terminbuchung dargestellt werden. Folgende Situationsbeschreibung liegt Ihnen vor:\nIn einer Gemeinschaftspraxis arbeiten Ärzte, von denen jeder die Betreuung mehrerer Patienten übernimmt. Dabei hat jeder Patient einen Arzt, der ihn für gewöhnlich betreut. Ärzte können sich gegenseitig vertreten. Für eine Vertretung wird das Start- und das Enddatum erfasst.\nEin Patient kann mehrere Termine vereinbaren, wobei zu einem Termin immer genau ein Patient zugeordnet wird. Zu einem geplanten Termin eines Patienten wird ein beliebiger Arzt zugewiesen. Generell kann ein Arzt aber mehrere Termine zugewiesen bekommen. Zu einem Termin wird die benötigte Terminart gespeichert. Eine Terminart kann mehreren Terminen zugewiesen werden. Zu jeder Terminart werden die entsprechenden Ressourcen hinterlegt. Dabei kann eine Ressource bei mehreren Terminarten ausgewählt werden.\n\nArbeitsauftrag:\nErstellen Sie ein ER-Modell für die Gemeinschaftspraxis. Verzichten Sie auf weitere Attribute außer den genannten.\n\nHandschriftliches ER-Modell (Chen-Notation):\n- Entitätsmengen (Rechtecke): Arzt, Patient, Termin, Terminart, Ressourcen\n- Beziehungen & Kardinalitäten:\n  - Rekursive Beziehung an Arzt: [Arzt] — n — <vertritt> — m — [Arzt] (m:n)\n    - Attribute an <vertritt>: Startdatum, Enddatum\n  - [Arzt] — 1 — <betreut> — n — [Patient] (1:n)\n  - [Patient] — 1 — <vereinbaren> — n — [Termin] (1:n)\n  - [Arzt] — 1 — <zugewiesen> — n — [Termin] (1:n)\n  - [Termin] — n — <zugewiesen> — 1 — [Terminart] (n:1)\n  - [Ressourcen] — n — <hat> — 1 — [Terminart] (gezeichnet als n:1)\n    [Hinweis: Fachlich laut Text („zu jeder Terminart die entsprechenden Ressourcen“, „eine Ressource bei mehreren Terminarten auswählbar“) eine m:n-Beziehung zwischen Terminart und Ressource.]",
       "source_text_status": "ocr",
       "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=62",
+      "subject": "AE_Anwendungsentwicklung",
+      "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 63,
+      "source_section_chars": 1389,
+      "source_text": "Aufgabe zu ER-Diagrammen:\nIm Obst- und Gemüsebau für eine Region sollen die entsprechenden\nAnforderungen in einem ER-Diagramm dargestellt werden. Jede Groß-\ngärtnerei - von ihnen sind jeweils Name, Mail-Adresse, Telefonnum-\nmer und Homepage erfasst - hat eine Vielzahl von Anbauflächen, die\njeweils in Zonen unterteilt sind. In jeder Zone wächst eine bestimmte\nTomatensorte, deren Name und Farbe erfasst wird. Von jeder Zone\nsind die Nummer und die Lage bekannt. Die Anbauflächen sind eben-\nfalls bezeichnet. Damit die Tomaten einen maximalen Ertrag liefern,\nwerden in den Zonen Düngemittel eingesetzt, wobei in einer Zone\nauch mehrere Dünger zum Einsatz kommen können. Jeder Düngerein-\nsatz wird mit Datum und Menge dokumentiert. Der Dünger hat einen\nNamen und es gibt dafür die zugehörige Dosierungsanleitung sowie\nentsprechende Gefahrenhinweise.\nErstelle nun das zugehörige ER-Modell, wobei die Angabe der Primär-\nschlüssel hier nicht erforderlich ist!\nLösung:",
+      "source_text_status": "text",
+      "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=63",
       "subject": "AE_Anwendungsentwicklung",
       "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
       "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf",
@@ -29904,10 +29937,212 @@
     },
     {
       "page": 37,
-      "source_section_chars": 2605,
+      "source_section_chars": 2606,
       "source_text": "Staatliche Berufsschule 1 Ingolstadt – Elektrotechnik/IT (24.11.2026, otma, Seite 4/4)\nAnwendungsschicht (engl. Application Layer)\n\n9. Erläutern Sie wofür und wie der Befehl nslookup verwendet wird!\nnslookup (Name Server Lookup) ist ein Kommandozeilen-Tool zur Abfrage von DNS-Servern und zur Diagnose von DNS-Problemen. Es löst Domainnamen in IP-Adressen auf (und umgekehrt). Verwendung in der Konsole: z. B. „nslookup www.beispiel.de“ oder gezielt nach Record-Typen mit „nslookup -type=MX beispiel.de“.\n\n10. Wofür wird SMB / CIFS verwendet und was bedeuten die Abkürzungen?\nSMB (Server Message Block) und CIFS (Common Internet File System, ältere SMB-Version) sind Netzwerkprotokolle für die Datei-, Ordner- und Druckerfreigabe im lokalen Netzwerk. Sie ermöglichen in Windows-Netzwerken sowie unter Linux (über Samba) den gemeinsamen Zugriff auf Netzwerkressourcen.\n\n11. Was ist SFTP(S)?\n- Handschriftliche Notiz: File Transfer Protocol überträgt Daten über IT-Netzwerke\n- Lösung: SFTP (SSH File Transfer Protocol) überträgt Dateien verschlüsselt über SSH (Port 22); FTPS nutzt FTP mit TLS/SSL.\n\n12. Welche Verbesserungen hat HTTP/2 eingeführt?\n• Binäres Protokoll: Daten werden binär statt als Klartext übertragen (schnelleres, fehlerfreieres Parsen).\n• Multiplexing: Mehrere Anfragen und Antworten laufen gleichzeitig über eine einzige TCP-Verbindung (beseitigt das Head-of-Line-Blocking auf HTTP-Ebene).\n• Header-Komprimierung (HPACK): Komprimiert wiederkehrende HTTP-Header und reduziert den Daten-Overhead.\n• Server Push: Der Server kann benötigte Ressourcen (z. B. CSS, JavaScript) proaktiv an den Client senden, noch bevor dieser sie explizit anfordert.\n• Stream-Priorisierung: Clients können festlegen, welche Ressourcen vorrangig übertragen werden sollen.\n• Höhere Geschwindigkeit & geringere Latenz: Durch weniger Verbindungsaufbauten und parallele Streams laden Webseiten deutlich schneller (in der Praxis meist kombiniert mit TLS/HTTPS).",
       "source_text_status": "ocr",
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=37",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 38,
+      "source_section_chars": 2906,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 3 / 16 Pt\n4. A Recommendation for IPv6 Text Representation (RFC5952 IPv6 Text Rep.\n082010))\nA recommendation for a canonical text representation format of\nIPv6addresses is presented in this section. The recommendation in\nthisdocument is one that complies fully with [RFC4291], is implemented\nbyvarious operating systems, and is human friendly. The recommendation in\nthis section SHOULD be followed by systems when generating an address to be\nrepresented as text, but all implementations MUST accept and be able to\nhandle any legitimate [RFC4291] format.\nIt isadvised that humans also follow these recommendations when spelling an\naddress.\n4.1. Handling Leading Zeros in a 16-Bit Field\nLeading zeros MUST be suppressed. For example, 2001:0db8::0001 isnot\nacceptable and must be represented as 2001:db8::1. A single 16-bit 0000\nfield MUST be represented as 0.\n4.2. \"::\" Usage\n4.2.1. Shorten as Much as Possible\nThe use of the symbol \"::\" MUST be used to its maximum capability. For\nexample, 2001:db8:0:0:0:0:2:1 must be shortened to 2001:db8::2:1.Likewise,\n2001:db8::0:1 is not acceptable, because the symbol \"::\"could have been\nused to produce a shorter representation 2001:db8::1.\n4.2.2. Handling One 16-Bit 0 Field\nThe symbol \"::\" MUST NOT be used to shorten just one 16-bit 0 field.For\nexample, the representation 2001:db8:0:1:1:1:1:1 is correct, but\n2001:db8::1:1:1:1:1 is not correct.\n4.2.3. Choice in Placement of \"::\"\nWhen there is an alternative choice in the placement of a \"::\", the longest\nrun of consecutive 16-bit 0 fields MUST be shortened (i.e., he sequence\nwith three consecutive zero fields is shortened in 2001:0:0:1:0:0:0:1).\nWhen the length of the consecutive 16-bit 0 fields are equal (i.e.,\n2001:db8:0:0:1:0:0:1), the first sequence of zero bits MUST be shortened.\nFor example, 2001:db8::1:0:0:1 is correct representation.\n4.3. Lowercase\nThe characters \"a\", \"b\", \"c\", \"d\", \"e\", and \"f\" in an IPv6 address MUST be\nrepresented in lowercase.\nGeben Sie den Inhalt der einzelnen Kapitel in Stichpunkten wieder\n____________________________________________________________________\n____________________________________________________________________\n____________________________________________________________________\n____________________________________________________________________\n____________________________________________________________________",
+      "source_text_status": "text",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=38",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+        {
+          "title": "IPv6-Adressierung und Subnetting",
+          "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting.md",
+          "role": "topic"
+        }
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 39,
+      "source_section_chars": 1439,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 4 / 16 Pt\n____________________________________________________________________\nAn example of a written IPv6 address is:\n3ffe:1944:0100:000a:0000:00bc:2500:0d0b\n___________________________________________(Kurzschreibweise)\nVereinfachen Sie die unten stehenden IPv6-Adressen soweit möglich.\nff02 : 0000 : 0000 : 0000 : 0000 : 0000 : 0000 : 0005\n____________________________________________________________________\n3ffe : 0000 : 010d : 000a : 00dd : c000 : e000 : 0001\n____________________________________________________________________\nff02 : 0fe0 : 0000 : 0001 : 0010 : 0000 : 0000 : 0005\n____________________________________________________________________\n2000 : 0000 : 0000 : 0101 : 0000 : 0000 : 1234 : abcd\n____________________________________________________________________\n3333 : 0000 : 0101 : 0020 : 0000 : 0000 : 5678 : ef00\n____________________________________________________________________",
+      "source_text_status": "text",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=39",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 40,
+      "source_section_chars": 1250,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 5 / 16 Pt\nGeben sie die „Prefix-Adressen“ für die angegebenen IPv6-Adressen an.\nffff:: /3 : ___________________________________________________________________\nf:: /15: ____________________________________________________________________\ndead:beef:coed:1434::/48: ____________________________________________________\ndead::bef:4:3:2:1 /57: ________________________________________________________\n1:0:3:333::1 /64: ____________________________________________________________\nfe80::1:0:341/118: ___________________________________________________________\nacad:beef:ada:bee::1:0 /43:\n___________________________________________________\nacad:beef:ada:bee::cd:0 /106:\n_________________________________________________",
+      "source_text_status": "text",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=40",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 41,
+      "source_section_chars": 999,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 6 / 16 Pt\nAufgaben:\n1. Ein ISP bekommt /32 IPv6-Adressen. Er verteilt diese an Firmenkunden mit einer\n/48er Subnetzmaske. Wie oft kann er das mit seiner erhaltenen tun?\n2. Wieviele Subnetze kann eine Firma mit IPv6-Adressen bedienen?\n3. Wieviele Subnetze für Privatpersonen?\n4. Wieviele ISPs kann eine Registry mit IPv6-Adressen bedienen?\n5. Wie oft kann eine Registry bei der IANA einen IPv6-Block beantragen?\n6. Wie oft kann die IANA weitere Bereiche freigeben?",
+      "source_text_status": "text",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=41",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 42,
+      "source_section_chars": 907,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 7 / 16 Pt\nSie erhalten von Ihrem ISP die IPv6 Prefix-Adresse 2000:1234:5678:100:: /56. Sie benötigen\n7 interne Netzwerke für je maximal 63 PC´s. Welches Adressschema schlagen Sie vor?\nNotieren Sie für das 2. Netz Prefix-, 1. und letzte Host-ID.\nVariante 1: 7 aufeinander folgende Netzwerke mit /64\nVariante 2: /122\nVariante 3: Netzbereich in 4 gleichgroße Netze aufteilen",
+      "source_text_status": "text",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=42",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 43,
+      "source_section_chars": 1047,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 8 / 16 Pt\nSie erhalten von Ihrem ISP die IPv6 Prefix-Adresse 2000:1234:5678:: /48. Sie benötigen\n100 interne Netzwerke für je maximal 256 PC´s. Welches Adressschema schlagen Sie\nvor? Notieren Sie für das 2. Netz Prefix-, 1. und letzte Interface-ID.\nVariante 1:\nVariante 2 (Schlagen Sie ein Adressierungsschema vor bei dem möglichst wenige\nungenutzte IPv6 Hostadressen entstehen.):\nVariante 3 (16 Prefixbereiche – Sie sollen nun, den Adressbereich in 16 gleich große\nTeile teilen für Ihre vorhandenen Standorte.):",
+      "source_text_status": "text",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=43",
       "subject": "ITT_IT_Technik",
       "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
@@ -42040,8 +42275,8 @@
     },
     {
       "page": 9,
-      "source_section_chars": 3908,
-      "source_text": "ITS:  \nIPv4-Adressen \nBS1 IN \notma (wo) \n20.03.2024 \nIP-Adressklassen \n \n   \nKlasse IP-Adressbereich (binär) von - bis \nIP-Adressbereich \n(dezimal) von - bis \nStandard Subnet-\nMaske \nA \n00000000 00000000 00000000 00000000 - \n01111111 11111111 11111111 11111111 \n \n255.0.0.0 (/       ) \nB \n10000000 00000000 00000000 00000000 - \n10111111 11111111 11111111 11111111 \n \n255.255.0.0 (/       ) \nC \n11000000 00000000 00000000 00000000 - \n11011111 11111111 11111111 11111111 \n \n255.255.255.0(/    ) \nD \n11100000 00000000 00000000 00000000 - \n11101111 11111111 11111111 11111111 \n \nMulticastbereich \n(/      ) \nE \n11110000 00000000 00000000 00000000 - \n11111111 11111111 11111111 11111111 \n \nExperimentell (/    )  \n1.) Ergänzen Sie die Adressbereiche der einzelnen Klassen in gepunkteter Dezimaldarstellung. \n2.) Geben Sie soweit möglich die angegebenen Standard-Subnetmasken in „/“-Darstellung an. \n \nReservierte (nicht öffentliche) IP-Adressbereiche \n \n0.0.0.0/0 (/0 default route, /32 unknown address): \n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n10.0.0.0/8 (1 privates Netz in Klasse A): \n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n127.0.0.1/8 (Loopback/Localhost): \n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n169.254.0.0/16 (APIPA-Bereich): \n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n172.16.0.0/16 - 172.31.0.0/16 (16 private Netze in Klasse B) s.o., 192.168.0.0/24 - 192.168.255.0/24 (256 \nprivate Netze in Klasse C) s.o. \n255.255.255.255 (Broadcastadresse in allen Netzwerken) \n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n \nRichtlinien zur Adressvergabe \n \n- Eindeutigkeit - d.h. es gibt keine mehrfach vergebenen IP-Adressen in einem LAN \n- keine Sonderadressen an Hosts vergeben \n- IP-Adressen von Rechnern die sich direkt, d.h. ohne Router erreichen sollen, müssen aus dem selben   \n  Netz stammen (d.h. mit gleicher Netz-ID). \n- keine privaten IP-Adressen im öffentlichen Netz \n \nTypische Fehler bei der Adressvergabe \n \nmehrfach vergebene Adressen, Gatewayadresse falsch oder nicht eingetragen, Adresse aus anderem \nNetz, Sonderadressen benutzt, falsche Subnetzmaske, private Adressen im öffentlichen Netz verwendet,... \nJeder PC hat diese IP Konfiguriert. Das Netzwerk ist lokal\nauf einen PC beschränkt\nZimmer\nBlöcke umrechnen\nda in\nI\n0\n. 0\n. 0 . 0 -\n1255\n177\n. 255 . 755\n.255\n&\n& einse\n128 . 0 . 0\n.0\n-\nsind\n191\n, 255 . 255\n. 255\n16\n192\n. 0\n.0\n.0\n-\n239\n. 255\n. 255 . 255\n24\n224\n. 00 . 0\n239\n.255\n. 255. 255\n32\n240 . 0\n. 0\n.0\n6\n255. 255. 255: 255\nFür alle unbekannten Netzwerkadressen beim Routing\nund falls\nseine\nHostadresse einem\nHust nicht bekannt ist (DHCP)\nDieser\nAdressbereich darf nicht im\nInternet genutzt\nweder\nHostadressen\naus diesem\nBereich\nweisen heute\nauf ein\nProblem\nin\nder Netzwekkonfiguration\nhin. Nur\nim\nlokalen\nNetzwerk gültig\nSuperbroadcast\"\nwird\nin allen\nNetzwerken ab Broadcist\nerkant",
+      "source_section_chars": 4133,
+      "source_text": "ITS:  \nIPv4-Adressen \nBS1 IN \notma (wo) \n20.03.2024 \nIP-Adressklassen \n \n   \nKlasse IP-Adressbereich (binär) von - bis \nIP-Adressbereich \n(dezimal) von - bis \nStandard Subnet-\nMaske \nA \n00000000 00000000 00000000 00000000 - \n01111111 11111111 11111111 11111111 \n \n255.0.0.0 (/       ) \nB \n10000000 00000000 00000000 00000000 - \n10111111 11111111 11111111 11111111 \n \n255.255.0.0 (/       ) \nC \n11000000 00000000 00000000 00000000 - \n11011111 11111111 11111111 11111111 \n \n255.255.255.0(/    ) \nD \n11100000 00000000 00000000 00000000 - \n11101111 11111111 11111111 11111111 \n \nMulticastbereich \n(/      ) \nE \n11110000 00000000 00000000 00000000 - \n11111111 11111111 11111111 11111111 \n \nExperimentell (/    )  \n1.) Ergänzen Sie die Adressbereiche der einzelnen Klassen in gepunkteter Dezimaldarstellung. \n2.) Geben Sie soweit möglich die angegebenen Standard-Subnetmasken in „/“-Darstellung an. \n \nReservierte (nicht öffentliche) IP-Adressbereiche \n \n0.0.0.0/0 (/0 default route, /32 unknown address): \n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n10.0.0.0/8 (1 privates Netz in Klasse A): \n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n127.0.0.1/8 (Loopback/Localhost): \n[Korrekturhinweis: Der reservierte Loopback-Netzbereich lautet korrekt `127.0.0.0/8` (RFC 1122/6890); `127.0.0.1` ist eine einzelne Hostadresse darin. RFC-1918-Sammelpräfixe: `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`.]\n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n169.254.0.0/16 (APIPA-Bereich): \n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n172.16.0.0/16 - 172.31.0.0/16 (16 private Netze in Klasse B) s.o., 192.168.0.0/24 - 192.168.255.0/24 (256 \nprivate Netze in Klasse C) s.o. \n255.255.255.255 (Broadcastadresse in allen Netzwerken) \n \n_____________________________________________________________________________________ \n \n_____________________________________________________________________________________ \n \n \nRichtlinien zur Adressvergabe \n \n- Eindeutigkeit - d.h. es gibt keine mehrfach vergebenen IP-Adressen in einem LAN \n- keine Sonderadressen an Hosts vergeben \n- IP-Adressen von Rechnern die sich direkt, d.h. ohne Router erreichen sollen, müssen aus dem selben   \n  Netz stammen (d.h. mit gleicher Netz-ID). \n- keine privaten IP-Adressen im öffentlichen Netz \n \nTypische Fehler bei der Adressvergabe \n \nmehrfach vergebene Adressen, Gatewayadresse falsch oder nicht eingetragen, Adresse aus anderem \nNetz, Sonderadressen benutzt, falsche Subnetzmaske, private Adressen im öffentlichen Netz verwendet,... \nJeder PC hat diese IP Konfiguriert. Das Netzwerk ist lokal\nauf einen PC beschränkt\nZimmer\nBlöcke umrechnen\nda in\nI\n0\n. 0\n. 0 . 0 -\n1255\n177\n. 255 . 755\n.255\n&\n& einse\n128 . 0 . 0\n.0\n-\nsind\n191\n, 255 . 255\n. 255\n16\n192\n. 0\n.0\n.0\n-\n239\n. 255\n. 255 . 255\n24\n224\n. 00 . 0\n239\n.255\n. 255. 255\n32\n240 . 0\n. 0\n.0\n6\n255. 255. 255: 255\nFür alle unbekannten Netzwerkadressen beim Routing\nund falls\nseine\nHostadresse einem\nHust nicht bekannt ist (DHCP)\nDieser\nAdressbereich darf nicht im\nInternet genutzt\nweder\nHostadressen\naus diesem\nBereich\nweisen heute\nauf ein\nProblem\nin\nder Netzwekkonfiguration\nhin. Nur\nim\nlokalen\nNetzwerk gültig\nSuperbroadcast\"\nwird\nin allen\nNetzwerken ab Broadcist\nerkant",
       "source_text_status": "text",
       "id": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt#page=9",
       "subject": "ITT_IT_Technik",
@@ -46853,8 +47088,8 @@
     },
     {
       "page": 6,
-      "source_section_chars": 1469,
-      "source_text": "Ethik – Verantwortung und Gewissen (Seite 6)\n\nPsychologie:\n- Vertreter: S. Freud (Sigmund Freud)\n- Definition vom Gewissen: Seele des Menschen in 3 Bereiche, die oft im Konflikt stehen:\n  1. Über-Ich: Was uns in der Kindheit anerzogen wurde. Es wird nicht mehr hinterfragt und als Norm angesehen.\n  2. Es: Es beschreibt die Triebe, die wir als Mensch von Natur ausleben möchten.\n  3. Ich: Was gesunde Menschen für sich selbst definieren und wodurch dann Schuldgefühle, schlechtes Gewissen entstehen.\n  => Das Gewissen gehört damit zum Ich\n\nReligion:\n- Vertreter: Thomas von Aquin (roter Pfeil zum Porträt)\n  - Das Gewissen verwendet Gottes moralische Grundregeln\n- Vertreter: Martin Luther (roter Pfeil zum Porträt)\n  - das Gewissen ist an Gottes Wort gebunden\n  - Man sollte nichts gegen sein Gewissen tun",
+      "source_section_chars": 1729,
+      "source_text": "Ethik – Verantwortung und Gewissen (Seite 6)\n\nPsychologie:\n- Vertreter: S. Freud (Sigmund Freud)\n- Definition vom Gewissen: Seele des Menschen in 3 Bereiche, die oft im Konflikt stehen:\n  1. Über-Ich: Was uns in der Kindheit anerzogen wurde. Es wird nicht mehr hinterfragt und als Norm angesehen.\n  2. Es: Es beschreibt die Triebe, die wir als Mensch von Natur ausleben möchten.\n  3. Ich: Was gesunde Menschen für sich selbst definieren und wodurch dann Schuldgefühle, schlechtes Gewissen entstehen.\n  => Das Gewissen gehört damit zum Ich\n  [Korrekturhinweis zur Schüler-Mitschrift: In Sigmund Freuds klassischem Instanzenmodell ist das **Über-Ich** Sitz des moralischen Gewissens und der Schuldgefühle, während das **Ich** nach dem Realitätsprinzip zwischen Es, Über-Ich und Außenwelt vermittelt.]\n\nReligion:\n- Vertreter: Thomas von Aquin (roter Pfeil zum Porträt)\n  - Das Gewissen verwendet Gottes moralische Grundregeln\n- Vertreter: Martin Luther (roter Pfeil zum Porträt)\n  - das Gewissen ist an Gottes Wort gebunden\n  - Man sollte nichts gegen sein Gewissen tun",
       "source_text_status": "ocr",
       "id": "02_Faecher/Religion/Quellen/Ethik_2LJ_Skript_Gewissen#page=6",
       "subject": "Religion",

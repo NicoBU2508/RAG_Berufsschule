@@ -2,7 +2,7 @@
 id: vault.ki.quellenmanifest
 typ: ki_quellenmanifest
 status: generiert
-stand: 2026-11-26
+stand: 2026-11-29
 ki_prioritaet: 1
 tags:
   - ki_quelle
@@ -19,23 +19,23 @@ Dieses Manifest klassifiziert jede Projektdatei nach ihrer Rolle für GPT-, RAG-
 
 ## Abdeckung
 
-- Dateien insgesamt: **541**
-- Stand: **2026-11-26**
+- Dateien insgesamt: **547**
+- Stand: **2026-11-29**
 - Generator: `ruby 01_Index/Tools/build_ki_manifest.rb`
 
 | KI-Nutzung | Dateien |
 |---|---:|
-| `excluded` | 193 |
-| `navigation` | 82 |
+| `excluded` | 194 |
+| `navigation` | 86 |
 | `operational` | 25 |
-| `primary` | 188 |
+| `primary` | 189 |
 | `verify_only` | 53 |
 
 | Rolle | Dateien |
 |---|---:|
 | `agent_customization` | 10 |
 | `copilot_prompt` | 1 |
-| `curated_topic` | 140 |
+| `curated_topic` | 141 |
 | `entrypoint` | 2 |
 | `exam_archive` | 1 |
 | `excluded_source_note` | 7 |
@@ -46,8 +46,8 @@ Dieses Manifest klassifiziert jede Projektdatei nach ihrer Rolle für GPT-, RAG-
 | `obsidian_configuration` | 16 |
 | `original_pdf` | 53 |
 | `private_or_archive` | 2 |
-| `project_metadata` | 3 |
-| `quality_or_navigation` | 71 |
+| `project_metadata` | 4 |
+| `quality_or_navigation` | 75 |
 | `source_note` | 46 |
 | `subject_index` | 9 |
 | `topic_index` | 1 |

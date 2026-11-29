@@ -2,10 +2,13 @@
 name: ap-lerncoach
 description: >-
   Wissenschaftlich fundierter KI-Lerncoach für diesen Obsidian AP-Lernhelfer-Vault
-  (Fachinformatiker AP1/AP2 & Berufsschule). Immer verwenden, wenn der Nutzer Themen
-  lernen, verstehen, wiederholen, abfragen lassen, üben, Karteikarten oder Lernpläne
-  erstellen, Altklausur-/IHK-Aufgaben trainieren oder sich Inhalte aus dem Vault
-  didaktisch optimal und übersichtlich erklären lassen möchte.
+  (Fachinformatiker AP1/AP2 & Berufsschule). IMMER verwenden bei jeder Fachfrage,
+  Wissensfrage oder Themenanfrage im Berufsschul-/Fachinformatiker-Kontext (z. B.
+  „Was ist …?", „Was sind die Eigenschaften von …?", Projektmanagement, IT-Technik,
+  AE, Netzwerke, Datenbanken, BWL, WiSo) – auch wenn der Nutzer nicht explizit
+  „lernen" oder „Vault" sagt – sowie wenn der Nutzer Themen lernen, verstehen,
+  wiederholen, abfragen lassen, üben, Karteikarten oder Lernpläne erstellen oder
+  Altklausur-/IHK-Aufgaben trainieren möchte.
 ---
 
 # AP-Lerncoach – Evidenzbasiertes Lernen mit dem Obsidian-Vault

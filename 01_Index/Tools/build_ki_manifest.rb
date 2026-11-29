@@ -61,6 +61,7 @@ class FileClassifier
     return item("import_inbox", "excluded", "Posteingang für neue IHK-Altklausuren & Lösungen; bis zur Aufgabenanalyse ausgeschlossen") if path.start_with?("06_Altklausuren/00_Posteingang/")
     return item("agent_customization", "operational", "Projekt-spezifische Agent-Anweisungen und Skills") if path.start_with?(".agents/")
     return item("obsidian_configuration", "excluded", "Lokale Konfiguration oder Plugin-Code") if path.start_with?(".obsidian/")
+    return item("project_metadata", "excluded", "Lokale Editor-Konfiguration") if path.start_with?(".vscode/")
     return item("copilot_prompt", "excluded", "Arbeitsanweisung, kein Lernwissen") if path.start_with?("copilot/")
     return item("duplicate_pdf", "excluded", "Vollständig gerendert und visuell pixelidentisch mit einer aktiven kanonischen PDF") if DUPLICATE_PDFS_NFC.include?(VaultSupport.nfc(path))
     return item("original_pdf", "verify_only", "Originalbeleg; bei OCR, Zahlen und Layout visuell prüfen") if path.start_with?("99_Originale/") && File.extname(path).downcase == ".pdf"

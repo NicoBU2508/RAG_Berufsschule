@@ -2,7 +2,7 @@
 typ: fach_index
 fach: "Allgemein_Berufsschule"
 status: "visuell_geprueft"
-stand: 2026-11-26
+stand: 2026-11-29
 rag_include: false
 ---
 # Allgemein Berufsschule

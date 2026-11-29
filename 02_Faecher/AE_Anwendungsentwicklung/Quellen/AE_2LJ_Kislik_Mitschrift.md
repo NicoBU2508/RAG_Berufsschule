@@ -20,7 +20,7 @@ ki_exclude_seiten: [1,2,3]
 ki_exclude_grund: "Siehe vollständigen visuellen Seitenaudit und neutrale Sperrnotizen in den betroffenen Seitenabschnitten"
 lernstatus: "aktiv"
 textstatus: "gemischt: visuell geprüft (ok=31, ocr_verified=11)"
-textzeichen: 46408
+textzeichen: 46742
 ---
 # 📄 AE Kis Mitschrift
 > [!quelle] Quellenstatus

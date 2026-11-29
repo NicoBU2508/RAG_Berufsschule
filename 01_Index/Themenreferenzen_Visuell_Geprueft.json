@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "audit_date": "2026-11-26",
+  "audit_date": "2026-11-29",
   "basis": "01_Index/PDF_Seitenaudit.json",
   "privacy": "Der private Notenbereich wurde nicht gelesen. Personenbilder in aktiven Quellen wurden aus indexierbaren Seitenblöcken entfernt.",
   "totals": {
     "audited_active_pdfs": 53,
-    "audited_active_pages": 1403,
-    "canonical_topics": 140,
-    "canonical_evidence_pages": 1136,
+    "audited_active_pages": 1410,
+    "canonical_topics": 141,
+    "canonical_evidence_pages": 1143,
     "support_only_pages": 11,
     "excluded_active_pages": 256,
     "proven_duplicate_pdfs": 0,
@@ -116,8 +116,8 @@
       ]
     },
     "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md": {
-      "pages": 62,
-      "canonical_pages": 60,
+      "pages": 63,
+      "canonical_pages": 61,
       "excluded_pages": [
         1,
         2
@@ -667,8 +667,8 @@
       ]
     },
     "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md": {
-      "pages": 37,
-      "canonical_pages": 31,
+      "pages": 43,
+      "canonical_pages": 37,
       "excluded_pages": [
         12,
         26,
@@ -683,6 +683,7 @@
       "topics": [
         "Binärzahlen",
         "Hexadezimalsystem",
+        "IPv6-Adressierung und Subnetting",
         "Netzwerktechnik und Netzplan",
         "OSI-Schichtenmodell",
         "SI- und IEC-Dateneinheiten",
@@ -1596,6 +1597,7 @@
         "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=60",
         "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=61",
         "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=62",
+        "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=63",
         "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=7"
       ]
     },
@@ -2027,6 +2029,18 @@
         "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt#page=7",
         "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt#page=8",
         "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt#page=9"
+      ]
+    },
+    "IPv6-Adressierung und Subnetting": {
+      "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting.md",
+      "category": "IT_Technik_und_Sicherheit",
+      "pages": [
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=38",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=39",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=40",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=41",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=42",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=43"
       ]
     },
     "IT Jobs and Roles": {
@@ -6632,6 +6646,17 @@
       ],
       "source_text_status": "ocr_verified",
       "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=63",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "Datenbankmodellierung und ER-Modell",
+      "canonical_topics": [
+        "Datenbankmodellierung und ER-Modell"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
     },
     {
       "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/JAVA_Java_Basics#page=1",
@@ -13856,6 +13881,72 @@
       ],
       "source_text_status": "ocr_verified",
       "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=38",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "IPv6-Adressierung und Subnetting",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=39",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "IPv6-Adressierung und Subnetting",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=40",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "IPv6-Adressierung und Subnetting",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=41",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "IPv6-Adressierung und Subnetting",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=42",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "IPv6-Adressierung und Subnetting",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=43",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "IPv6-Adressierung und Subnetting",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
     },
     {
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung#page=1",

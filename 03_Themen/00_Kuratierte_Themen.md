@@ -2,8 +2,8 @@
 id: vault.themen.kuratierter-index
 typ: themenindex
 status: visuell_geprueft
-stand: 2026-11-26
-reviewed_on: 2026-11-26
+stand: 2026-11-29
+reviewed_on: 2026-11-29
 generated_by: build_verified_topics.rb
 ki_prioritaet: 1
 canonical_evidence: false
@@ -17,7 +17,7 @@ tags:
 
 # Visuell geprüfte Themen
 
-Dieser Index enthält **140 kanonische Themen**. Jede Zuordnung beruht auf der Sichtprüfung der konkreten PDF-Seite. Themenseiten navigieren; Quellnotiz und Original-PDF belegen.
+Dieser Index enthält **141 kanonische Themen**. Jede Zuordnung beruht auf der Sichtprüfung der konkreten PDF-Seite. Themenseiten navigieren; Quellnotiz und Original-PDF belegen.
 
 ## Anwendungsentwicklung
 
@@ -108,6 +108,7 @@ Dieser Index enthält **140 kanonische Themen**. Jede Zuordnung beruht auf der S
 - [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Hexadezimalsystem|Hexadezimalsystem]]
 - [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Hochverfügbarkeit und Redundanz|Hochverfügbarkeit und Redundanz]]
 - [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv4-Adressierung und Subnetting|IPv4-Adressierung und Subnetting]]
+- [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting|IPv6-Adressierung und Subnetting]]
 - [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen|IT-Sicherheit Grundlagen]]
 - [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Kryptografie Hash und Signatur|Kryptografie, Hash und Signatur]]
 - [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Künstliche Intelligenz und Prompting|Künstliche Intelligenz und Prompting]]

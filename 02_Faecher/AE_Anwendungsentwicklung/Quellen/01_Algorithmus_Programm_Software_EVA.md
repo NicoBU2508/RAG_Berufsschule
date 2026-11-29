@@ -21,7 +21,7 @@ ki_exclude_grund: "Siehe vollständigen visuellen Seitenaudit und neutrale Sperr
 ki_support_seiten: [11]
 lernstatus: "aktiv"
 textstatus: "gemischt: visuell geprüft (ok=86, ocr_verified=12, ocr_error=1)"
-textzeichen: 188418
+textzeichen: 188587
 ---
 # 📄 01 Algorithmus Programm Software EVA
 > [!quelle] Quellenstatus

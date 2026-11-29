@@ -1,6 +1,6 @@
 ---
 typ: karteikarten_index
-stand: 2026-11-26
+stand: 2026-11-29
 rag_include: false
 canonical_evidence: false
 ---
@@ -9,11 +9,11 @@ canonical_evidence: false
 > [!tip] Single Source of Truth
 > Alle Karteikarten unter `05_Karteikarten/` basieren ausschließlich auf den **visuell geprüften Themen** (`03_Themen/Visuell_geprueft/`). Sie funktionieren direkt mit **Obsidian Spaced Repetition**, dem **Antigravity Karteikarten-Modus** sowie per Export mit **Anki** und **NotebookLM**.
 
-## Überblick (Stand 2026-11-26)
+## Überblick (Stand 2026-11-29)
 
-- **Aktive Decks:** **140** von **140** kanonischen Themen (**915** Karten gesamt)
-- **Prüfungsverteilung:** 🎯 **AP1-Fokus: 497 Karten** (`AP1`: 287 · `AP1/AP2`: 210) · 📘 `AP2`: 241 · 🏫 `BS` (Berufsschule): 177
-- **Aktuell:** 140 · **Update nötig (neue PDF-Seiten):** 0 · **Noch ohne Deck:** 0
+- **Aktive Decks:** **141** von **141** kanonischen Themen (**922** Karten gesamt)
+- **Prüfungsverteilung:** 🎯 **AP1-Fokus: 504 Karten** (`AP1`: 287 · `AP1/AP2`: 217) · 📘 `AP2`: 241 · 🏫 `BS` (Berufsschule): 177
+- **Aktuell:** 141 · **Update nötig (neue PDF-Seiten):** 0 · **Noch ohne Deck:** 0
 
 ### Schnellbefehle
 
@@ -32,7 +32,7 @@ ruby 01_Index/Tools/sync_karteikarten.rb export-notebooklm --exam AP1
 - [[05_Karteikarten/Anwendungsentwicklung/Arrays und Datenstrukturen|Arrays und Datenstrukturen]] — **7 Karten** (🟢 AP1+AP2 · 25 S. · aktuell)
 - [[05_Karteikarten/Anwendungsentwicklung/Barrierefreies Arbeiten und digitale Barrierefreiheit|Barrierefreies Arbeiten und digitale Barrierefreiheit]] — **6 Karten** (🟢 AP1 · 5 S. · aktuell)
 - [[05_Karteikarten/Anwendungsentwicklung/Datenbankgrundlagen und Datenbankentwicklung|Datenbankgrundlagen und Datenbankentwicklung]] — **6 Karten** (🟢 AP1+AP2 · 18 S. · aktuell)
-- [[05_Karteikarten/Anwendungsentwicklung/Datenbankmodellierung und ER-Modell|Datenbankmodellierung und ER-Modell]] — **11 Karten** (🟢 AP1+AP2 · 35 S. · aktuell)
+- [[05_Karteikarten/Anwendungsentwicklung/Datenbankmodellierung und ER-Modell|Datenbankmodellierung und ER-Modell]] — **12 Karten** (🟢 AP1+AP2 · 36 S. · aktuell)
 - [[05_Karteikarten/Anwendungsentwicklung/Datenherkunft und Informationsbeschaffung|Datenherkunft und Informationsbeschaffung]] — **4 Karten** (🟢 AP1 · 2 S. · aktuell)
 - [[05_Karteikarten/Anwendungsentwicklung/Entwicklungswerkzeuge und Debugging|Entwicklungswerkzeuge und Debugging]] — **6 Karten** (🟢 AP1+AP2 · 38 S. · aktuell)
 - [[05_Karteikarten/Anwendungsentwicklung/EVA-Prinzip|EVA-Prinzip]] — **5 Karten** (🟢 AP1 · 5 S. · aktuell)
@@ -72,6 +72,7 @@ ruby 01_Index/Tools/sync_karteikarten.rb export-notebooklm --exam AP1
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Hexadezimalsystem|Hexadezimalsystem]] — **7 Karten** (🟢 AP1 · 3 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Hochverfügbarkeit und Redundanz|Hochverfügbarkeit und Redundanz]] — **4 Karten** (🟢 AP1+AP2 · 14 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/IPv4-Adressierung und Subnetting|IPv4-Adressierung und Subnetting]] — **12 Karten** (🟢 AP1 · 21 S. · aktuell)
+- [[05_Karteikarten/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting|IPv6-Adressierung und Subnetting]] — **6 Karten** (🟢 AP1+AP2 · 6 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen|IT-Sicherheit Grundlagen]] — **6 Karten** (🟢 AP1+AP2 · 11 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Kryptografie Hash und Signatur|Kryptografie, Hash und Signatur]] — **7 Karten** (🟢 AP1+AP2 · 20 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Künstliche Intelligenz und Prompting|Künstliche Intelligenz und Prompting]] — **4 Karten** (🟢 AP1 · 1 S. · aktuell)

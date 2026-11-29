@@ -3,7 +3,7 @@ typ: quelle
 fach: "ITT_IT_Technik"
 fach_anzeige: "ITT IT-Technik"
 original_pfad: "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf"
-seiten: 37
+seiten: 43
 pruefung: "AP1, AP2"
 cssclasses:
   - lernquelle
@@ -12,23 +12,23 @@ tags:
   - quelle
   - itt_it_technik
 seitenaudit: "visuell_vollstaendig"
-seitenaudit_datum: "2026-11-24"
+seitenaudit_datum: "2026-11-29"
 kanonische_referenzen: true
-kanonische_themen: 6
-seiten_mit_kanonischem_thema: 31
+kanonische_themen: 7
+seiten_mit_kanonischem_thema: 37
 ki_exclude_seiten: [12,26,30,31,32,33]
 ki_exclude_grund: "Siehe vollständigen visuellen Seitenaudit und neutrale Sperrnotizen in den betroffenen Seitenabschnitten"
 ki_support_seiten: [14]
 lernstatus: "aktiv"
-textstatus: "gemischt: visuell geprüft (ok=10, ocr_verified=19, partial=2)"
-textzeichen: 29015
+textstatus: "gemischt: visuell geprüft (ok=16, ocr_verified=19, partial=2)"
+textzeichen: 34696
 ---
 # 📄 Einf Funktsw OSI 23-3
 > [!quelle] Quellenstatus
 > - **Fach:** [[02_Faecher/ITT_IT_Technik/ITT_IT_Technik|ITT IT-Technik]]
 > - **Original-PDF:** [Einf Funktsw OSI 23-3.pdf](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf>)
-> - **Seiten:** 37
-> - **KI-Lesbarkeit:** gemischt: visuell geprüft (ok=10, ocr_verified=19, partial=2)
+> - **Seiten:** 43
+> - **KI-Lesbarkeit:** gemischt: visuell geprüft (ok=16, ocr_verified=19, partial=2)
 > - **Aktive Lernquelle:** ja
 
 ## 🎯 Geprüfte und sinnvolle Referenzen
@@ -37,6 +37,7 @@ textzeichen: 29015
 |---|---|---:|---|
 | [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Binärzahlen\|Binärzahlen]] | Prüfungsrahmen der Quelle | 27 | Visuell bestätigt auf 1 Seite(n). |
 | [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Hexadezimalsystem\|Hexadezimalsystem]] | Prüfungsrahmen der Quelle | 27 | Visuell bestätigt auf 1 Seite(n). |
+| [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting\|IPv6-Adressierung und Subnetting]] | Prüfungsrahmen der Quelle | 38–43 | Visuell bestätigt auf 6 Seite(n). |
 | [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Netzwerktechnik und Netzplan\|Netzwerktechnik und Netzplan]] | Prüfungsrahmen der Quelle | 1, 3–11, 13, 15–16, 19, 22, 24–25, 28, 34–37 | Visuell bestätigt auf 22 Seite(n); bei 16 Seite(n) OCR/Original für exakte Zitate prüfen. |
 | [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/OSI-Schichtenmodell\|OSI-Schichtenmodell]] | Prüfungsrahmen der Quelle | 1, 3–6, 10–11, 13–25, 28–29, 34–37 | Visuell bestätigt auf 26 Seite(n); 1 Fragmentseite(n) nur unterstützend; bei 18 Seite(n) OCR/Original für exakte Zitate prüfen. |
 | [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/SI- und IEC-Dateneinheiten\|SI- und IEC-Dateneinheiten]] | Prüfungsrahmen der Quelle | 6–9 | Visuell bestätigt auf 4 Seite(n); bei 4 Seite(n) OCR/Original für exakte Zitate prüfen. |
@@ -1082,4 +1083,195 @@ SMB (Server Message Block) und CIFS (Common Internet File System, ältere SMB-Ve
 • Server Push: Der Server kann benötigte Ressourcen (z. B. CSS, JavaScript) proaktiv an den Client senden, noch bevor dieser sie explizit anfordert.
 • Stream-Priorisierung: Clients können festlegen, welche Ressourcen vorrangig übertragen werden sollen.
 • Höhere Geschwindigkeit & geringere Latenz: Durch weniger Verbindungsaufbauten und parallele Streams laden Webseiten deutlich schneller (in der Praxis meist kombiniert mit TLS/HTTPS).
+```
+
+### Seite 38
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Einf Funktsw OSI 23-3.pdf Seite 38](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=38>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=38]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=38]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+IPv6 Staatliche Berufsschule 1
+Vernetzte Systeme
+04.02.26 3 / 16 Pt
+4. A Recommendation for IPv6 Text Representation (RFC5952 IPv6 Text Rep.
+082010))
+A recommendation for a canonical text representation format of
+IPv6addresses is presented in this section. The recommendation in
+thisdocument is one that complies fully with [RFC4291], is implemented
+byvarious operating systems, and is human friendly. The recommendation in
+this section SHOULD be followed by systems when generating an address to be
+represented as text, but all implementations MUST accept and be able to
+handle any legitimate [RFC4291] format.
+It isadvised that humans also follow these recommendations when spelling an
+address.
+4.1. Handling Leading Zeros in a 16-Bit Field
+Leading zeros MUST be suppressed. For example, 2001:0db8::0001 isnot
+acceptable and must be represented as 2001:db8::1. A single 16-bit 0000
+field MUST be represented as 0.
+4.2. "::" Usage
+4.2.1. Shorten as Much as Possible
+The use of the symbol "::" MUST be used to its maximum capability. For
+example, 2001:db8:0:0:0:0:2:1 must be shortened to 2001:db8::2:1.Likewise,
+2001:db8::0:1 is not acceptable, because the symbol "::"could have been
+used to produce a shorter representation 2001:db8::1.
+4.2.2. Handling One 16-Bit 0 Field
+The symbol "::" MUST NOT be used to shorten just one 16-bit 0 field.For
+example, the representation 2001:db8:0:1:1:1:1:1 is correct, but
+2001:db8::1:1:1:1:1 is not correct.
+4.2.3. Choice in Placement of "::"
+When there is an alternative choice in the placement of a "::", the longest
+run of consecutive 16-bit 0 fields MUST be shortened (i.e., he sequence
+with three consecutive zero fields is shortened in 2001:0:0:1:0:0:0:1).
+When the length of the consecutive 16-bit 0 fields are equal (i.e.,
+2001:db8:0:0:1:0:0:1), the first sequence of zero bits MUST be shortened.
+For example, 2001:db8::1:0:0:1 is correct representation.
+4.3. Lowercase
+The characters "a", "b", "c", "d", "e", and "f" in an IPv6 address MUST be
+represented in lowercase.
+Geben Sie den Inhalt der einzelnen Kapitel in Stichpunkten wieder
+____________________________________________________________________
+____________________________________________________________________
+____________________________________________________________________
+____________________________________________________________________
+____________________________________________________________________
+```
+
+### Seite 39
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Einf Funktsw OSI 23-3.pdf Seite 39](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=39>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=39]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=39]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+IPv6 Staatliche Berufsschule 1
+Vernetzte Systeme
+04.02.26 4 / 16 Pt
+____________________________________________________________________
+An example of a written IPv6 address is:
+3ffe:1944:0100:000a:0000:00bc:2500:0d0b
+___________________________________________(Kurzschreibweise)
+Vereinfachen Sie die unten stehenden IPv6-Adressen soweit möglich.
+ff02 : 0000 : 0000 : 0000 : 0000 : 0000 : 0000 : 0005
+____________________________________________________________________
+3ffe : 0000 : 010d : 000a : 00dd : c000 : e000 : 0001
+____________________________________________________________________
+ff02 : 0fe0 : 0000 : 0001 : 0010 : 0000 : 0000 : 0005
+____________________________________________________________________
+2000 : 0000 : 0000 : 0101 : 0000 : 0000 : 1234 : abcd
+____________________________________________________________________
+3333 : 0000 : 0101 : 0020 : 0000 : 0000 : 5678 : ef00
+____________________________________________________________________
+```
+
+### Seite 40
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Einf Funktsw OSI 23-3.pdf Seite 40](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=40>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=40]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=40]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+IPv6 Staatliche Berufsschule 1
+Vernetzte Systeme
+04.02.26 5 / 16 Pt
+Geben sie die „Prefix-Adressen“ für die angegebenen IPv6-Adressen an.
+ffff:: /3 : ___________________________________________________________________
+f:: /15: ____________________________________________________________________
+dead:beef:coed:1434::/48: ____________________________________________________
+dead::bef:4:3:2:1 /57: ________________________________________________________
+1:0:3:333::1 /64: ____________________________________________________________
+fe80::1:0:341/118: ___________________________________________________________
+acad:beef:ada:bee::1:0 /43:
+___________________________________________________
+acad:beef:ada:bee::cd:0 /106:
+_________________________________________________
+```
+
+### Seite 41
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Einf Funktsw OSI 23-3.pdf Seite 41](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=41>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=41]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=41]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+IPv6 Staatliche Berufsschule 1
+Vernetzte Systeme
+04.02.26 6 / 16 Pt
+Aufgaben:
+1. Ein ISP bekommt /32 IPv6-Adressen. Er verteilt diese an Firmenkunden mit einer
+/48er Subnetzmaske. Wie oft kann er das mit seiner erhaltenen tun?
+2. Wieviele Subnetze kann eine Firma mit IPv6-Adressen bedienen?
+3. Wieviele Subnetze für Privatpersonen?
+4. Wieviele ISPs kann eine Registry mit IPv6-Adressen bedienen?
+5. Wie oft kann eine Registry bei der IANA einen IPv6-Block beantragen?
+6. Wie oft kann die IANA weitere Bereiche freigeben?
+```
+
+### Seite 42
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Einf Funktsw OSI 23-3.pdf Seite 42](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=42>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=42]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=42]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+IPv6 Staatliche Berufsschule 1
+Vernetzte Systeme
+04.02.26 7 / 16 Pt
+Sie erhalten von Ihrem ISP die IPv6 Prefix-Adresse 2000:1234:5678:100:: /56. Sie benötigen
+7 interne Netzwerke für je maximal 63 PC´s. Welches Adressschema schlagen Sie vor?
+Notieren Sie für das 2. Netz Prefix-, 1. und letzte Host-ID.
+Variante 1: 7 aufeinander folgende Netzwerke mit /64
+Variante 2: /122
+Variante 3: Netzbereich in 4 gleichgroße Netze aufteilen
+```
+
+### Seite 43
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Einf Funktsw OSI 23-3.pdf Seite 43](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=43>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=43]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=43]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+IPv6 Staatliche Berufsschule 1
+Vernetzte Systeme
+04.02.26 8 / 16 Pt
+Sie erhalten von Ihrem ISP die IPv6 Prefix-Adresse 2000:1234:5678:: /48. Sie benötigen
+100 interne Netzwerke für je maximal 256 PC´s. Welches Adressschema schlagen Sie
+vor? Notieren Sie für das 2. Netz Prefix-, 1. und letzte Interface-ID.
+Variante 1:
+Variante 2 (Schlagen Sie ein Adressierungsschema vor bei dem möglichst wenige
+ungenutzte IPv6 Hostadressen entstehen.):
+Variante 3 (16 Prefixbereiche – Sie sollen nun, den Adressbereich in 16 gleich große
+Teile teilen für Ihre vorhandenen Standorte.):
 ```

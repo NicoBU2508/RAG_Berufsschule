@@ -3,7 +3,7 @@ typ: quelle
 fach: "AE_Anwendungsentwicklung"
 fach_anzeige: "AE Anwendungsentwicklung"
 original_pfad: "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf"
-seiten: 62
+seiten: 63
 pruefung: "AP1, AP2"
 cssclasses:
   - lernquelle
@@ -12,22 +12,22 @@ tags:
   - quelle
   - ae_anwendungsentwicklung
 seitenaudit: "visuell_vollstaendig"
-seitenaudit_datum: "2026-11-26"
+seitenaudit_datum: "2026-11-29"
 kanonische_referenzen: true
 kanonische_themen: 5
-seiten_mit_kanonischem_thema: 60
+seiten_mit_kanonischem_thema: 61
 ki_exclude_seiten: [1,2]
 ki_exclude_grund: "Siehe vollständigen visuellen Seitenaudit und neutrale Sperrnotizen in den betroffenen Seitenabschnitten"
 lernstatus: "aktiv"
-textstatus: "gemischt: visuell geprüft (ok=44, ocr_verified=16)"
-textzeichen: 58925
+textstatus: "gemischt: visuell geprüft (ok=45, ocr_verified=16)"
+textzeichen: 59888
 ---
 # 📄 AE Kislik
 > [!quelle] Quellenstatus
 > - **Fach:** [[02_Faecher/AE_Anwendungsentwicklung/AE_Anwendungsentwicklung|AE Anwendungsentwicklung]]
 > - **Original-PDF:** [AE_Kislik.pdf](<99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf>)
-> - **Seiten:** 62
-> - **KI-Lesbarkeit:** gemischt: visuell geprüft (ok=44, ocr_verified=16)
+> - **Seiten:** 63
+> - **KI-Lesbarkeit:** gemischt: visuell geprüft (ok=45, ocr_verified=16)
 > - **Aktive Lernquelle:** ja
 
 ## 🎯 Geprüfte und sinnvolle Referenzen
@@ -35,7 +35,7 @@ textzeichen: 58925
 | Thema | Prüfung | Seiten | Warum die Referenz sinnvoll ist |
 |---|---|---:|---|
 | [[03_Themen/Visuell_geprueft/Anwendungsentwicklung/Datenbankgrundlagen und Datenbankentwicklung\|Datenbankgrundlagen und Datenbankentwicklung]] | Prüfungsrahmen der Quelle | 3–8, 12 | Visuell bestätigt auf 7 Seite(n). |
-| [[03_Themen/Visuell_geprueft/Anwendungsentwicklung/Datenbankmodellierung und ER-Modell\|Datenbankmodellierung und ER-Modell]] | Prüfungsrahmen der Quelle | 6–7, 10–22, 58–62 | Visuell bestätigt auf 20 Seite(n); bei 4 Seite(n) OCR/Original für exakte Zitate prüfen. |
+| [[03_Themen/Visuell_geprueft/Anwendungsentwicklung/Datenbankmodellierung und ER-Modell\|Datenbankmodellierung und ER-Modell]] | Prüfungsrahmen der Quelle | 6–7, 10–22, 58–63 | Visuell bestätigt auf 21 Seite(n); bei 4 Seite(n) OCR/Original für exakte Zitate prüfen. |
 | [[03_Themen/Visuell_geprueft/Anwendungsentwicklung/SQL-Aggregatfunktionen und Gruppierung\|SQL-Aggregatfunktionen und Gruppierung]] | Prüfungsrahmen der Quelle | 33–37, 48–51 | Visuell bestätigt auf 9 Seite(n); bei 3 Seite(n) OCR/Original für exakte Zitate prüfen. |
 | [[03_Themen/Visuell_geprueft/Anwendungsentwicklung/SQL-Datenmanipulation INSERT UPDATE DELETE\|SQL-Datenmanipulation INSERT UPDATE DELETE]] | Prüfungsrahmen der Quelle | 23, 38–41, 52–57 | Visuell bestätigt auf 11 Seite(n); bei 6 Seite(n) OCR/Original für exakte Zitate prüfen. |
 | [[03_Themen/Visuell_geprueft/Anwendungsentwicklung/SQL-Grundlagen und SELECT-Abfragen\|SQL-Grundlagen und SELECT-Abfragen]] | Prüfungsrahmen der Quelle | 9, 22–32, 42–47 | Visuell bestätigt auf 18 Seite(n); bei 5 Seite(n) OCR/Original für exakte Zitate prüfen. |
@@ -2436,4 +2436,35 @@ Handschriftliches ER-Modell (Chen-Notation):
   - [Termin] — n — <zugewiesen> — 1 — [Terminart] (n:1)
   - [Ressourcen] — n — <hat> — 1 — [Terminart] (gezeichnet als n:1)
     [Hinweis: Fachlich laut Text („zu jeder Terminart die entsprechenden Ressourcen“, „eine Ressource bei mehreren Terminarten auswählbar“) eine m:n-Beziehung zwischen Terminart und Ressource.]
+```
+
+### Seite 63
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [AE_Kislik.pdf Seite 63](<99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf#page=63>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf#page=63]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf#page=63]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+Aufgabe zu ER-Diagrammen:
+Im Obst- und Gemüsebau für eine Region sollen die entsprechenden
+Anforderungen in einem ER-Diagramm dargestellt werden. Jede Groß-
+gärtnerei - von ihnen sind jeweils Name, Mail-Adresse, Telefonnum-
+mer und Homepage erfasst - hat eine Vielzahl von Anbauflächen, die
+jeweils in Zonen unterteilt sind. In jeder Zone wächst eine bestimmte
+Tomatensorte, deren Name und Farbe erfasst wird. Von jeder Zone
+sind die Nummer und die Lage bekannt. Die Anbauflächen sind eben-
+falls bezeichnet. Damit die Tomaten einen maximalen Ertrag liefern,
+werden in den Zonen Düngemittel eingesetzt, wobei in einer Zone
+auch mehrere Dünger zum Einsatz kommen können. Jeder Düngerein-
+satz wird mit Datum und Menge dokumentiert. Der Dünger hat einen
+Namen und es gibt dafür die zugehörige Dosierungsanleitung sowie
+entsprechende Gefahrenhinweise.
+Erstelle nun das zugehörige ER-Modell, wobei die Angabe der Primär-
+schlüssel hier nicht erforderlich ist!
+Lösung:
 ```

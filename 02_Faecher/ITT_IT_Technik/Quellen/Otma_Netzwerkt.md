@@ -20,7 +20,7 @@ ki_exclude_seiten: [1,6]
 ki_exclude_grund: "Siehe vollständigen visuellen Seitenaudit und neutrale Sperrnotizen in den betroffenen Seitenabschnitten"
 lernstatus: "aktiv"
 textstatus: "eingeschränkt: visuell geprüft (ocr_verified=1, partial=10)"
-textzeichen: 19488
+textzeichen: 19713
 ---
 # 📄 Otma Netzwerkt
 > [!quelle] Quellenstatus
