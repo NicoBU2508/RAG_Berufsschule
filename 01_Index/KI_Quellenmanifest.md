@@ -19,14 +19,14 @@ Dieses Manifest klassifiziert jede Projektdatei nach ihrer Rolle für GPT-, RAG-
 
 ## Abdeckung
 
-- Dateien insgesamt: **547**
+- Dateien insgesamt: **587**
 - Stand: **2026-11-29**
 - Generator: `ruby 01_Index/Tools/build_ki_manifest.rb`
 
 | KI-Nutzung | Dateien |
 |---|---:|
-| `excluded` | 194 |
-| `navigation` | 86 |
+| `excluded` | 224 |
+| `navigation` | 96 |
 | `operational` | 25 |
 | `primary` | 189 |
 | `verify_only` | 53 |
@@ -37,9 +37,9 @@ Dieses Manifest klassifiziert jede Projektdatei nach ihrer Rolle für GPT-, RAG-
 | `copilot_prompt` | 1 |
 | `curated_topic` | 141 |
 | `entrypoint` | 2 |
-| `exam_archive` | 1 |
+| `exam_archive` | 30 |
 | `excluded_source_note` | 7 |
-| `flashcard_index` | 141 |
+| `flashcard_index` | 142 |
 | `import_inbox` | 2 |
 | `learner_state` | 1 |
 | `maintenance_tool` | 15 |
@@ -47,7 +47,7 @@ Dieses Manifest klassifiziert jede Projektdatei nach ihrer Rolle für GPT-, RAG-
 | `original_pdf` | 53 |
 | `private_or_archive` | 2 |
 | `project_metadata` | 4 |
-| `quality_or_navigation` | 75 |
+| `quality_or_navigation` | 85 |
 | `source_note` | 46 |
 | `subject_index` | 9 |
 | `topic_index` | 1 |

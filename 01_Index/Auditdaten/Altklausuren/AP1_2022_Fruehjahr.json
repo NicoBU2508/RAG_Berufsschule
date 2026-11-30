@@ -1,0 +1,851 @@
+{
+  "schema_version": 1,
+  "exam_id": "AP1_2022_Fruehjahr",
+  "pruefung": "AP1",
+  "jahr": 2022,
+  "termin": "Fruehjahr",
+  "titel": "AP1 Frühjahr 2022 (Einrichten eines IT-gestützten Arbeitsplatzes)",
+  "klausur_pdf": "06_Altklausuren/AP1/AP1_2022_Fruehjahr_Aufgaben.pdf",
+  "klausur_sha256": "8cd1a4652b8d3465c68bea1deb9ea83de990090fe6380307c5129f3021d31c4f",
+  "klausur_seiten_gesamt": 14,
+  "loesung_pdf": "06_Altklausuren/Loesungen/AP1_2022_Fruehjahr_Loesung.pdf",
+  "loesung_sha256": "7ff4bc1e0b179325d71136fbfc0fd6ceb9c656178a2cfe1d2c9b5fc481cccb93",
+  "loesung_seiten_gesamt": 6,
+  "gesamt_punkte": 100,
+  "visual_checked": true,
+  "audit_date": "2026-11-30",
+  "review_paths": {
+    "klausur_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2022_Fruehjahr/klausur",
+    "klausur_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2022_Fruehjahr/klausur_extract.json",
+    "loesung_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2022_Fruehjahr/loesung",
+    "loesung_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2022_Fruehjahr/loesung_extract.json"
+  },
+  "tasks": [
+    {
+      "aufgabe": "1aa",
+      "punkte": 6,
+      "operator": "Vermerken",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [2],
+      "loesung_seiten": [2],
+      "handlungsfeld_kontext": "Die AllRound AG (1985 gegründet, 720 Mitarbeitende, weltweite Niederlassungen, Wechsel in der Geschäftsführung und Neuausrichtung nach Krise) bereitet ein Erstgespräch mit dem potenziellen Neukunden Rullix GmbH vor.",
+      "fragestellung_kurz": "Drei inhaltliche Botschaften aus der Situationsbeschreibung im Notizbereich der Präsentationsfolie zur allgemeinen Unternehmensdarstellung der AllRound AG vermerken (ergänzend zum Beispiel 'Seit 1985 am Markt').",
+      "canonical_topics": [
+        "Unternehmensleitbild Corporate Identity",
+        "Introducing a Company"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Deutsch/Quellen/Deutsch.md",
+          "pages": [6, 7, 9]
+        },
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [6, 11, 14]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "3 Botschaften im Notizbereich (3 × 2 P. = 6 P.), z. B. zu '720 Mitarbeiterinnen und Mitarbeiter' (fristgerechte Bewältigung auch personalintensiver Aufträge), 'Weltweite Niederlassungen' (Support vor Ort international möglich), 'Kundenreferenzen in allen Branchen' (branchenübergreifender Kundenstamm/Kundenzufriedenheit), 'Zertifizierte Kompetenzen' (nachgewiesene Standards) oder 'Anbieter für große und internationale IT-Projekte' (interkulturelle Kompetenzen)."
+      ],
+      "typische_fallen": [
+        "Negative Fakten aus der Situation ('Krisensituation', 'Wechsel in der Geschäftsführung') ohne überzeugende positive Begründung für die Kundengewinnung wählen",
+        "Nur Stichpunkte ohne ausformulierte Botschaft in den Notizbereich schreiben"
+      ]
+    },
+    {
+      "aufgabe": "1ab",
+      "punkte": 3,
+      "operator": "Ergänzen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [2],
+      "loesung_seiten": [2],
+      "handlungsfeld_kontext": "Präsentationsfolie zur allgemeinen Unternehmensdarstellung der AllRound AG für das Erstgespräch mit der Rullix GmbH.",
+      "fragestellung_kurz": "Den Folienbereich um drei zu den jeweiligen Botschaften aus 1aa passende, präsentationsgeeignete Aufzählungspunkte ergänzen (Beispiel: '- Seit 1985 am Markt').",
+      "canonical_topics": [
+        "Unternehmensleitbild Corporate Identity",
+        "Introducing a Company"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Deutsch/Quellen/Deutsch.md",
+          "pages": [6, 7]
+        },
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [6, 11]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "3 kurze, präsentationsgeeignete Stichpunkte auf der Folie passend zu den 3 Botschaften (3 × 1 P. = 3 P.), z. B. '720 Mitarbeiterinnen und Mitarbeiter', 'Weltweite Niederlassungen', 'Anbieter für große und internationale IT-Projekte'."
+      ],
+      "typische_fallen": [
+        "Ganze Fließsätze auf die Folie schreiben statt knapper Stichpunkte",
+        "Stichpunkte auf der Folie passen inhaltlich nicht zu den Botschaften im Notizbereich"
+      ]
+    },
+    {
+      "aufgabe": "1b",
+      "punkte": 9,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [3],
+      "loesung_seiten": [3],
+      "handlungsfeld_kontext": "Vorstellung des Leistungsportfolios der AllRound AG beim Kunden Rullix GmbH (Auswahl aus: Support in den Bereichen Prozess- und IT-Management, Migrationsunterstützung, Big Data, Cloud-Hosting in allen Varianten, Beratung im Hinblick auf DSGVO und BDSG, Webhosting, Remarketing von IT-Geräten).",
+      "fragestellung_kurz": "Drei Leistungsangebote aus der vorgegebenen Liste auswählen und jeweils in ganzen Sätzen auftrags- und nutzenbezogen für den Kunden erläutern.",
+      "canonical_topics": [
+        "IT-Servicearten und Service-Management",
+        "Unternehmensziele"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md",
+          "pages": [31, 32]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je Leistungsangebot 3 P. (3 × 3 P. = 9 P.): jeweils 2 P. für den fachlich passenden Inhalt und 1 P. für überzeugende, treffende Formulierung in ganzen Sätzen.",
+        "Kundennutzen klar herausstellen (z. B. Prozess-/IT-Management: reibungslose, flexible Abläufe; Migrationsunterstützung: rasche Wiederherstellung der Funktionsfähigkeit; Big Data: sichere, datenschutzkonforme Analyse; Cloud-Hosting: skalierbare Ressourcen und Konzentration auf Kernaufgaben; DSGVO/BDSG-Beratung: Vermeidung von Strafen/Schäden; Remarketing: umweltgerechte Verwertung mit Zusatzeinnahmen)."
+      ],
+      "typische_fallen": [
+        "Nur Stichpunkte statt ganzer Sätze verwenden (Abzug beim Sprachpunkt)",
+        "Rein technische Definition ohne Kunden- und Auftragsnutzen formulieren"
+      ]
+    },
+    {
+      "aufgabe": "1ca",
+      "punkte": 6,
+      "operator": "Schildern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [4],
+      "loesung_seiten": [3],
+      "handlungsfeld_kontext": "Die AllRound AG soll ein Angebot für die komplette Neuorganisation der Verwaltung und IT-Gesamtkonzeption der Rullix GmbH erstellen.",
+      "fragestellung_kurz": "Analog zum Beispiel ('Räumliche Gegebenheiten') erläutern, warum die drei Informationen 'Lastenheft', 'Geplanter Zeitrahmen' und 'Ergebnisse der Ist-Analyse' für die Angebotserstellung benötigt werden.",
+      "canonical_topics": [
+        "Projektmanagement Lastenheft Pflichtenheft",
+        "Geschäftsbrief"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Deutsch/Quellen/Deutsch.md",
+          "pages": [24, 25, 26]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Lastenheft: Beschreibung aller vom Kunden gewünschten Anforderungen; bildet die Grundlage für eine spätere Kalkulation (2 P.).",
+        "Geplanter Zeitrahmen: Terminierung des Projekts zur rechtzeitigen Bereitstellung der Ressourcen (2 P.).",
+        "Ergebnisse der Ist-Analyse: Festlegung der Ausgangslage (2 P.)."
+      ],
+      "typische_fallen": [
+        "Lastenheft mit Pflichtenheft verwechseln",
+        "Nur definieren, was die Begriffe sind, statt zu erklären, wofür sie bei der Angebotserstellung benötigt werden"
+      ]
+    },
+    {
+      "aufgabe": "1cb",
+      "punkte": 1,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [4],
+      "loesung_seiten": [3],
+      "handlungsfeld_kontext": "Angebotserstellung der AllRound AG für die Rullix GmbH.",
+      "fragestellung_kurz": "Eine weitere formale Information neben der Adresse nennen, die für die Erstellung eines Angebots erforderlich sein kann.",
+      "canonical_topics": [
+        "Geschäftsbrief",
+        "Projektmanagement Lastenheft Pflichtenheft"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Deutsch/Quellen/Deutsch.md",
+          "pages": [1, 2, 5]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Eine korrekte formale Angabe (1 P.), z. B. Ansprechpartner mit Kontaktdaten, Bindungsfrist des Angebots oder Datum der Anfrage."
+      ],
+      "typische_fallen": [
+        "Die bereits genannte Adresse wiederholen oder inhaltliche Projektanforderungen statt formaler Angebotsangaben nennen"
+      ]
+    },
+    {
+      "aufgabe": "2aa",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [5],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Nach Angebotsannahme und Beschaffung werden Standardarbeitsplätze konfiguriert; Einbau der CPU anhand einer englischsprachigen Anleitung mit 3 Abbildungen.",
+      "fragestellung_kurz": "Anhand der englischen Anleitung ('lift the lever', 'push the processor into place', 'push the lever down') und den drei nummerierten Bildern die drei Schritte für den Einbau der CPU auf Deutsch nennen.",
+      "canonical_topics": [
+        "IT Vocabulary and Hardware",
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [40, 41]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Schritt 1: Hebel öffnen (1 P.).",
+        "Schritt 2: CPU vorsichtig einsetzen (1 P.).",
+        "Schritt 3: Hebel schließen (1 P.)."
+      ],
+      "typische_fallen": [
+        "Reihenfolge der Schritte vertauschen oder den Verriegelungshebel vergessen"
+      ]
+    },
+    {
+      "aufgabe": "2ab",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [5],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Einbau der CPU in den Mainboard-Sockel gemäß der englischen Montageanleitung.",
+      "fragestellung_kurz": "Die beiden Punkte beschreiben, die bei Schritt 2 (Einsetzen der CPU) laut englischer Anleitung ('arrow on top of the processor', 'Do not force') besonders zu beachten sind.",
+      "canonical_topics": [
+        "IT Vocabulary and Hardware",
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [40, 41]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Die CPU nicht mit Gewalt einsetzen (um Pins/Kontakte und CPU nicht zu beschädigen) (1 P.).",
+        "Der Pfeil auf der Oberseite des Prozessors muss mit dem Pfeil auf dem Prozessorsockel übereinstimmen (richtige Orientierung) (1 P.)."
+      ],
+      "typische_fallen": [
+        "Nur einen der beiden Hinweise aus dem englischen Text übersetzen/nennen"
+      ]
+    },
+    {
+      "aufgabe": "2b",
+      "punkte": 2,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [5],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Montage des CPU-Kühlers nach dem Einsetzen der CPU.",
+      "fragestellung_kurz": "Erläutern, welche Aufgabe die dem CPU-Kühler beiliegende Wärmeleitpaste hat.",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "IT Vocabulary and Hardware"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [40, 41]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Ausgleichen kleiner/mikroskopischer Unebenheiten auf den Kontaktflächen zwischen CPU und Kühler (1 P.).",
+        "Verdrängen von Luft, da Luft ein schlechter Wärmeleiter ist / Verbesserung der Wärmeübertragung an den Kühler (1 P.)."
+      ],
+      "typische_fallen": [
+        "Fälschlich behaupten, die Wärmeleitpaste selbst kühle die CPU oder diene als Klebstoff"
+      ]
+    },
+    {
+      "aufgabe": "2c",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Einbau von zwei DDR4-RAM-Riegeln in ein Motherboard mit vier Slots (DIMM B1, DIMM B2, DIMM A1, DIMM A2) für den Dual-Channel-Modus.",
+      "fragestellung_kurz": "Erläutern, was beim Einsetzen der beiden DDR4-Speicherriegel in die Slots DIMM A1/A2/B1/B2 zu beachten ist, damit der RAM im Dual-Channel-Modus arbeitet.",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "IT Vocabulary and Hardware"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [40, 41]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Im Handbuch des Motherboards nachschauen, wie die Kanalbelegung vorgesehen ist (1 P.).",
+        "Riegel in zusammengehörige Dual-Channel-Slots verschiedener Kanäle einsetzen, z. B. A1 und B1 oder A2 und B2 (1 P.).",
+        "Die beiden RAM-Riegel (Kanäle) müssen die gleiche Speichergröße (idealerweise gleiche Spezifikation/Taktung) haben (1 P.)."
+      ],
+      "typische_fallen": [
+        "Beide Riegel in denselben Kanal (z. B. A1 und A2) stecken — dann läuft nur Single Channel"
+      ]
+    },
+    {
+      "aufgabe": "2d",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Auswahl des Datenspeichers für die Standardarbeitsplätze (M.2 SSD vs. SATA SSD).",
+      "fragestellung_kurz": "Je einen Vorteil und einen Nachteil einer M.2 SSD gegenüber einer SATA SSD nennen.",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "IT Vocabulary and Hardware"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [40, 41]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteil (1 P.): z. B. höhere Übertragungsgeschwindigkeit/schneller (über PCIe/NVMe) oder kompakte Bauweise (kein Kabel nötig).",
+        "Nachteil (1 P.): z. B. teurer oder meist nur ein bzw. zwei M.2-Anschlüsse auf dem Motherboard vorhanden."
+      ],
+      "typische_fallen": [
+        "Nur Vor- oder nur Nachteile nennen"
+      ]
+    },
+    {
+      "aufgabe": "2e",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "zuordnung",
+      "klausur_seiten": [6],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Anschluss des Monitors an die Grafikkarte des fertig zusammengebauten PCs anhand eines Fotos mit markierten Buchsen A, B und C.",
+      "fragestellung_kurz": "Die drei auf dem Foto der Grafikkarte mit A, B und C markierten Monitor-Schnittstellen mit ihren korrekten Bezeichnungen/Abkürzungen benennen.",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "IT Vocabulary and Hardware"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [40, 41]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "A: DisplayPort (1 P.).",
+        "B: HDMI (1 P.).",
+        "C: DVI (1 P.)."
+      ],
+      "typische_fallen": [
+        "DisplayPort (eine abgeschrägte Ecke) und HDMI (beidseitig abgeschrägt/trapezförmig) verwechseln",
+        "DVI mit VGA verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "2fa",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [7],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Inspektion der Rückseite des PC-Mainboards anhand eines Fotos des I/O-Panels (umrahmter USB-Port mit Beschriftung 'BIOS' und darüber 'BIOS FLBK'-Taster).",
+      "fragestellung_kurz": "Beschreiben, welche Besonderheit der auf dem Mainboard-Foto mit 'BIOS' umrahmte USB-Anschluss hat.",
+      "canonical_topics": [
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [8]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Dieser USB-Anschluss wird speziell für das BIOS- bzw. UEFI-Update (BIOS Flashback) benutzt (2 P.)."
+      ],
+      "typische_fallen": [
+        "Den Port nur allgemein als 'schneller USB-Anschluss' beschreiben, ohne den BIOS-/UEFI-Update-Zweck zu nennen"
+      ]
+    },
+    {
+      "aufgabe": "2fb",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [7],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Vergleich der USB-Anschlüsse am PC-Gehäuse/Mainboard.",
+      "fragestellung_kurz": "Zwei Vorteile des USB-C-Anschlusses gegenüber dem herkömmlichen USB-3-Anschluss (Typ A) nennen.",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "IT Vocabulary and Hardware"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [8]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Zwei Vorteile nennen (je 1 P., max. 2 P.): z. B. beidseitig steckbar (verdrehsicher), höhere Datenübertragungsrate, höhere Stromversorgung/Ladeleistung (USB Power Delivery)."
+      ],
+      "typische_fallen": [
+        "Nur 'kleiner' nennen ohne funktionale/technische Vorteile oder nur einen Vorteil angeben"
+      ]
+    },
+    {
+      "aufgabe": "2ga",
+      "punkte": 2,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [7],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Test des konfigurierten PCs im Windows-Taskmanager (Basisgeschwindigkeit: 3,40 GHz, Sockets: 1, Kerne: 16, Logische Prozessoren: 32, Virtualisierung: Aktiviert, L1/L2/L3-Cache: 1,0 MB / 8,0 MB / 64,0 MB).",
+      "fragestellung_kurz": "Den im Taskmanager angezeigten Begriff 'Logische Prozessoren' (hier 32 bei 16 Kernen) erläutern.",
+      "canonical_topics": [
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [8]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Logische Prozessoren sind eine virtuelle Teilung der physikalischen CPU-Kerne (1 P.).",
+        "Sie dienen dazu, mehrere Threads gleichzeitig auf einem Prozessorkern auszuführen (Hyperthreading / Simultaneous Multithreading) (1 P.)."
+      ],
+      "typische_fallen": [
+        "Logische Prozessoren mit physikalischen CPU-Kernen gleichsetzen"
+      ]
+    },
+    {
+      "aufgabe": "2gb",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [7],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Auswertung der CPU-Daten aus dem Windows-Taskmanager (L1-Cache 1,0 MB, L2-Cache 8,0 MB, L3-Cache 64,0 MB).",
+      "fragestellung_kurz": "Allgemein die Aufgabe eines 'Cache'-Speichers beschreiben.",
+      "canonical_topics": [
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [8]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Ein Cache-Speicher ist ein sehr schneller Zwischenspeicher (Pufferspeicher) (1 P.).",
+        "Er reduziert die Anzahl der Zugriffe auf ein langsameres Speichermedium (z. B. Arbeitsspeicher/RAM) und beschleunigt so den Datenzugriff (1 P.)."
+      ],
+      "typische_fallen": [
+        "Cache mit dauerhaftem Massenspeicher verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "2gc",
+      "punkte": 1,
+      "operator": "Geben an",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [7],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Auswertung der CPU-Basisgeschwindigkeit aus dem Windows-Taskmanager (3,40 GHz).",
+      "fragestellung_kurz": "Die Taktfrequenz von 3,4 GHz in Hertz (Hz) angeben.",
+      "canonical_topics": [
+        "SI-Vorsätze und Einheitenumrechnung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Vertretung/Quellen/Untitled.md",
+          "pages": [2, 3, 4]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "3.400.000.000 Hz (bzw. 3,4 × 10^9 Hz) (1 P.)."
+      ],
+      "typische_fallen": [
+        "Faktor 10^6 (Mega) statt 10^9 (Giga) verwenden oder Nullen verzählen"
+      ]
+    },
+    {
+      "aufgabe": "3a",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [8],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Einrichtung eines Netzwerkzugriffs für ein Notebook ins Firmen-WLAN mit WPA-PSK (WPA Personal).",
+      "fragestellung_kurz": "Zwei wesentliche Informationen nennen, die vom Administrator erfragt werden müssen, um das Notebook im WPA-PSK-WLAN anmelden zu können.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "IT-Sicherheit Grundlagen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [12, 14]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "SSID (Netzwerkname) des WLAN-Netzes (1 P.).",
+        "Pre-Shared-Key (PSK) bzw. WLAN-Passwort (1 P.)."
+      ],
+      "typische_fallen": [
+        "IP-Adresse oder Benutzername nennen, obwohl bei WPA-PSK per gemeinsamem Schlüssel und SSID verbunden wird"
+      ]
+    },
+    {
+      "aufgabe": "3b",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [8],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Vergleich von WPA-PSK und EAP (WPA-Enterprise-RADIUS) zur WLAN-Authentifizierung.",
+      "fragestellung_kurz": "In der Vergleichstabelle für EAP/WPA-Enterprise-RADIUS jeweils einen Vorteil, einen Nachteil und eine Empfehlung zur Unternehmensgröße (analog zu WPA-PSK) angeben.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "IT-Sicherheit Grundlagen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": [8, 9]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteil: Sehr viel sicherer, da jeder Benutzer seine eigene Benutzername-/Passwort-Kombination (oder Zertifikat) hat (1 P.).",
+        "Nachteil: Komplizierter umzusetzen / höherer Administrationsaufwand, RADIUS-Server erforderlich (1 P.).",
+        "Unternehmensgröße: Mittlere und große Unternehmen (1 P.)."
+      ],
+      "typische_fallen": [
+        "Nur 'sicherer' schreiben ohne Begründung (individuelle Zugangsdaten statt ein Schlüssel für alle)"
+      ]
+    },
+    {
+      "aufgabe": "3c",
+      "punkte": 6,
+      "operator": "Ergänzen",
+      "aufgabentyp": "zuordnung",
+      "klausur_seiten": [8],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Vorbereitung einer Fehleranalyse bei fehlgeschlagener WLAN-Verbindung anhand des OSI-Modells.",
+      "fragestellung_kurz": "Die leeren Felder der OSI-Tabelle für die Schichten 7, 3, 2 und 1 (OSI-Schicht Name, Verwendete Protokolle, Verwendete Adressen, Möglicher Fehler; jeweils ein passendes Beispiel) ergänzen.",
+      "canonical_topics": [
+        "OSI-Schichtenmodell"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [23, 24, 25]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Schicht 7: Anwendung(sschicht), Protokolle z. B. DNS/DHCP/HTTP, möglicher Fehler z. B. Serverkonfiguration fehlerhaft (1,5 P.).",
+        "Schicht 3: Vermittlung(sschicht), Protokolle z. B. IPv4/IPv6/ICMP, Adressen: IP-Adressen, möglicher Fehler z. B. falsche IP-Adresse vergeben (2 P.).",
+        "Schicht 2: Sicherung(sschicht), Protokolle z. B. Ethernet/WLAN (802.11), Adressen: MAC-Adressen, möglicher Fehler z. B. Netzwerkkarte defekt (2 P.).",
+        "Schicht 1: Bitübertragung(sschicht) (0,5 P.; je richtig ausgefülltem Feld 0,5 P., 12 leere Felder = 6 P.)."
+      ],
+      "typische_fallen": [
+        "Schicht 2 (Sicherung/MAC) und Schicht 3 (Vermittlung/IP) verwechseln",
+        "Protokolle auf Schicht 1 oder Adressen auf Schicht 7 eintragen, obwohl diese Felder als '—' vorgegeben sind"
+      ]
+    },
+    {
+      "aufgabe": "3d",
+      "punkte": 4,
+      "operator": "Benennen und interpretieren",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [9],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Bottom-up-Fehlersuche ab OSI-Schicht 1 anhand des Windows-Dialogs 'Status von WLAN' (Medienstatus: Aktiviert, Übertragungsrate: 144,0 MBit/s, Signalqualität: voll/hoch, IPv4-/IPv6-Konnektivität: Kein Netzwerkzugriff).",
+      "fragestellung_kurz": "Einen Wert aus dem WLAN-Statusfenster benennen, der der OSI-Schicht 1 zuzuordnen ist, und diesen bezüglich seiner Funktionalität interpretieren.",
+      "canonical_topics": [
+        "OSI-Schichtenmodell",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [23, 24]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Wert (max. 2 P., pro korrektem Wert 1 P.): Medienstatus vorhanden/Aktiviert, Signalqualität hoch, Aktivität (gesendete/empfangene Bytes) oder Datenübertragungsrate hoch (144,0 MBit/s).",
+        "Interpretation (2 P.): OSI-Schicht 1 (Bitübertragungsschicht) arbeitet fehlerfrei (physische Funkverbindung besteht), der Fehler liegt in einer höheren OSI-Schicht."
+      ],
+      "typische_fallen": [
+        "'Kein Netzwerkzugriff' bei IPv4/IPv6-Konnektivität nennen — das gehört zu Schicht 3, nicht Schicht 1",
+        "Den Wert nur nennen ohne die Schlussfolgerung (Schicht 1 OK, Fehler in höherer Schicht)"
+      ]
+    },
+    {
+      "aufgabe": "3ea",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [9],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Konsolenausgabe von ipconfig für den 'Drahtlos-LAN-Adapter WLAN' (Physische Adresse: 50-1A-C5-F2-38-B7, DHCP aktiviert: Ja, Verbindungslokale IPv6-Adresse: fe80::85e1:1ec1:c9e2:3cbb%5).",
+      "fragestellung_kurz": "Die Herkunft der angezeigten Adresse 50-1A-C5-F2-38-B7 ('Physische Adresse') beschreiben.",
+      "canonical_topics": [
+        "OSI-Schichtenmodell",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [15, 19, 24]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Es handelt sich um die MAC-Adresse der Netzwerkkarte (1 P.).",
+        "Sie wurde der Netzwerkkarte vom Hersteller fest zugeordnet / eingebrannt (1 P.)."
+      ],
+      "typische_fallen": [
+        "Behaupten, die MAC-Adresse werde vom Router oder DHCP-Server vergeben"
+      ]
+    },
+    {
+      "aufgabe": "3eb",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [9],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Konsolenausgabe von ipconfig ohne Netzwerkzugriff.",
+      "fragestellung_kurz": "Die Herkunft der angezeigten Adresse fe80::85e1:1ec1:c9e2:3cbb beschreiben.",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [38, 39]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Es handelt sich um eine link-lokale IPv6-Adresse (Link-Local-Adresse) (1 P.).",
+        "Diese hat sich der Rechner unabhängig vom Netz (über Autokonfiguration/SLAAC) selbst zugewiesen (1 P.)."
+      ],
+      "typische_fallen": [
+        "Annehmen, die Adresse stamme von einem DHCPv6-Server oder Router"
+      ]
+    },
+    {
+      "aufgabe": "3fa",
+      "punkte": 1,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [10],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Nach dem Befehl zur Erneuerung der IP-Adresse zeigt ipconfig IPv4-Adresse 192.168.0.52, Subnetzmaske 255.255.255.0 und Standardgateway 192.168.0.1 an.",
+      "fragestellung_kurz": "Die Bezeichnung des Servers nennen, der durch den Befehl zur Erneuerung der IP-Adresse kontaktiert wurde.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [25, 36]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "DHCP-Server (Dynamic Host Configuration Protocol Server) (1 P.)."
+      ],
+      "typische_fallen": [
+        "DNS-Server oder Standardgateway statt DHCP-Server nennen"
+      ]
+    },
+    {
+      "aufgabe": "3fb",
+      "punkte": 3,
+      "operator": "Geben an",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [10],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Konfiguration des Hosts aus 3f: IPv4-Adresse 192.168.0.52, Subnetzmaske 255.255.255.0.",
+      "fragestellung_kurz": "Für den Host 192.168.0.52 / 255.255.255.0 die Netzadresse, Hostadresse und Broadcastadresse angeben.",
+      "canonical_topics": [
+        "IPv4-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": [1, 4, 14]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Netzadresse: 192.168.0.0/24 (bzw. 192.168.0.0) (1 P.).",
+        "Hostadresse: 0.0.0.52 oder 192.168.0.52 (1 P.).",
+        "Broadcastadresse: 192.168.0.255 (1 P.)."
+      ],
+      "typische_fallen": [
+        "Erste nutzbare Host-IP (.1) mit der Netzadresse (.0) verwechseln",
+        "Hostanteil bei Subnetzmaske /24 falsch ablesen"
+      ]
+    },
+    {
+      "aufgabe": "3fc",
+      "punkte": 2,
+      "operator": "Benennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [10],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Nach der IP-Erneuerung ist 'ping 192.168.0.1' mit 4 von 4 Paketen erfolgreich (0 % Verlust, Mittelwert 8 ms).",
+      "fragestellung_kurz": "Nach Analyse der gesamten Fehlersuche (Schicht 1 OK, vorher keine IPv4-Adresse, nach IP-Erneuerung erfolgreicher Ping ans Standardgateway) den ermittelten Fehler benennen.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "IPv4-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": [5]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Fehlerursache war die fehlende Zuteilung einer IP-Adresse (IPv4-Adresse) (2 P.)."
+      ],
+      "typische_fallen": [
+        "Einen Fehler auf Schicht 1/2 oder einen Ausfall des Gateways vermuten, obwohl der Ping danach funktioniert"
+      ]
+    },
+    {
+      "aufgabe": "4a",
+      "punkte": 4,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [11],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Die AllRound AG plant den Einsatz einer Workspace-Management-Software zur automatisierten Konfiguration der Standardarbeitsplätze und informiert sich anhand eines englischen Fachtextes.",
+      "fragestellung_kurz": "Vier Leistungsmerkmale einer Workspace-Management-Software anhand des englischsprachigen Informationstextes (installation/configuration, customized setups, patch management, license management, remote inventory) auf Deutsch nennen.",
+      "canonical_topics": [
+        "Reading Comprehension and Case Studies",
+        "IT-Servicearten und Service-Management"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [46, 48]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vier Leistungsmerkmale aus dem Text (4 × 1 P. = 4 P.): z. B. Softwareverteilung (Softwarekonfiguration/automatisierte Installation), Updatemanagement, Patchmanagement, Lizenzmanagement, (automatische Remote-)Inventur."
+      ],
+      "typische_fallen": [
+        "Eigene Merkmale erfinden statt sie aus dem zitierten englischen Text zu entnehmen"
+      ]
+    },
+    {
+      "aufgabe": "4b",
+      "punkte": 4,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [11],
+      "loesung_seiten": [6],
+      "handlungsfeld_kontext": "Auswahl zwischen cloudbasierter und On-Premises-Workspace-Management-Software.",
+      "fragestellung_kurz": "Je zwei Vor- und Nachteile einer cloudbasierten Software gegenüber einer On-Premises-Lösung nennen.",
+      "canonical_topics": [
+        "IT-Servicearten und Service-Management",
+        "IT-Sicherheit Grundlagen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md",
+          "pages": [31, 32]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Zwei Vorteile (2 × 1 P. = 2 P.): z. B. Kosteneinsparung durch geringere Investitionskosten, stets aktuelle Software, bessere Skalierbarkeit, Anbieter übernimmt ggf. Datensicherung.",
+        "Zwei Nachteile (2 × 1 P. = 2 P.): z. B. fehlende Verfügbarkeit bei Störung des Internetzugangs, Abhängigkeit vom Cloud-Anbieter, mögliche Speicherung der Daten im Ausland (Datenschutz), Ziel für Hackerangriffe."
+      ],
+      "typische_fallen": [
+        "Perspektive verwechseln und Vor-/Nachteile von On-Premises statt Cloud nennen"
+      ]
+    },
+    {
+      "aufgabe": "4c",
+      "punkte": 5,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [11],
+      "loesung_seiten": [6],
+      "handlungsfeld_kontext": "Make-or-Buy-Entscheidung für die Workspace-Management-Software: Fremdbezug 25,00 EUR/Lizenz/Jahr vs. Eigenentwicklung (12.000 h Personalaufwand, 140 h/Jahr Wartung über 10 Jahre, Stundensatz 75 EUR).",
+      "fragestellung_kurz": "Berechnen, ab welcher Lizenzanzahl die Eigenentwicklung (12.000 h + 10 × 140 h zu 75 EUR/h) über 10 Jahre günstiger ist als der Fremdbezug (25,00 EUR je Lizenz und Jahr).",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [16, 17]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Entwicklungskosten Eigenfertigung: 12.000 h × 75,00 EUR = 900.000,00 EUR (1 P.).",
+        "Wartungskosten über 10 Jahre: 10 × 140 h × 75,00 EUR = 105.000,00 EUR (1 P.).",
+        "Gesamtkosten Eigenentwicklung: 1.005.000,00 EUR bzw. 100.500,00 EUR pro Jahr (1 P.).",
+        "Lizenzzahl: 100.500,00 EUR / 25,00 EUR = 4.020 Lizenzen (bzw. 1.005.000 / 250 = 4.020) -> ab 4.020 (bzw. > 4.020 für echt günstiger) Lizenzen (2 P.)."
+      ],
+      "typische_fallen": [
+        "Wartungskosten (140 h/Jahr) nur für 1 Jahr statt für 10 Jahre ansetzen",
+        "Bei den Lizenzkosten den 10-Jahres-Zeitraum (25 EUR × 10 = 250 EUR/Lizenz) vergessen"
+      ]
+    },
+    {
+      "aufgabe": "4d",
+      "punkte": 9,
+      "operator": "Tragen ein",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [12, 13],
+      "loesung_seiten": [6],
+      "handlungsfeld_kontext": "Programmierung einer eigenen Lösung zur automatisierten PC-Konfiguration mittels zweier verschachtelter Schleifen über PCListe[] und SoftwareListe[].",
+      "fragestellung_kurz": "Die 9 vorgegebenen Anweisungen (PCNr = 0, PCListe[] = getPC(), Solange PCNr < Anzahl der Elemente in PCListe[], SoftwareListe[] = getSoftware(PCListe[PCNr]), SoftwareNr = 0, Solange SoftwareNr < Anzahl der Elemente in SoftwareListe[], installSoftware(SoftwareListe[SoftwareNr], PCListe[PCNr]), SoftwareNr = SoftwareNr + 1, PCNr = PCNr + 1) folgerichtig in das Struktogramm eintragen.",
+      "canonical_topics": [
+        "Schleifen",
+        "Arrays und Datenstrukturen",
+        "Programmablaufdarstellungen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [5, 17, 32]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je korrekt platziertem Baustein im Struktogramm 1 P. (9 × 1 P. = 9 P.):",
+        "1. PCNr = 0 | 2. PCListe[] = getPC() | 3. Äußere Schleife: Solange PCNr < Anzahl der Elemente in PCListe[]",
+        "In äußerer Schleife: 4. SoftwareListe[] = getSoftware(PCListe[PCNr]) | 5. SoftwareNr = 0 | 6. Innere Schleife: Solange SoftwareNr < Anzahl der Elemente in SoftwareListe[]",
+        "In innerer Schleife: 7. installSoftware(SoftwareListe[SoftwareNr], PCListe[PCNr]) | 8. SoftwareNr = SoftwareNr + 1 | Nach innerer Schleife: 9. PCNr = PCNr + 1."
+      ],
+      "typische_fallen": [
+        "SoftwareNr = 0 vor der äußeren Schleife initialisieren statt bei jedem PC neu auf 0 zu setzen",
+        "PCNr = PCNr + 1 in die innere Schleife setzen oder Inkrement vergessen"
+      ]
+    },
+    {
+      "aufgabe": "4e",
+      "punkte": 4,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [14],
+      "loesung_seiten": [6],
+      "handlungsfeld_kontext": "Cloud-Backup der Datenbank über eine VDSL-Leitung mit 100 Mbit/s Download und 40 Mbit/s Upload.",
+      "fragestellung_kurz": "Die Übertragungszeit in Minuten für eine 100 MiByte große Datei über eine VDSL-Leitung (100 Mbit/s Download, 40 Mbit/s Upload) mit Rechenweg berechnen und auf volle Sekunden aufrunden.",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [6, 7, 8]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Upload-Geschwindigkeit wählen: 40 Mbit/s = 40.000 kbit/s = 40.000.000 bit/s (1 P.).",
+        "Dateigröße in Bit umrechnen: 100 MiByte × 1.024 × 1.024 × 8 Bit/Byte = 838.860.800 Bit (1 P.).",
+        "Übertragungszeit berechnen: 838.860.800 Bit / 40.000.000 bit/s = 20,97152 s ≈ 21 s (bzw. 0,35 min / 21 s aufgerundet) (2 P.)."
+      ],
+      "typische_fallen": [
+        "Download-Rate (100 Mbit/s) statt Upload-Rate (40 Mbit/s) für eine Cloud-Sicherung verwenden",
+        "MiByte (Faktor 1.024) mit MByte (Faktor 1.000) verwechseln oder Byte-zu-Bit-Umrechnung (× 8) vergessen"
+      ]
+    }
+  ]
+}

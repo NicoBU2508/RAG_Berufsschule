@@ -138,19 +138,33 @@ Nach **jeder** Antwort des Nutzers verwenden — präzise, farbcodiert, ohne Flo
 
 ---
 
-## Layout 5: IHK-Prüfungssimulation (AP1 / AP2)
+## Layout 5: IHK-Prüfungssimulation (AP1 / AP2 — 1:1 wie in der Originalprüfung!)
+
+**Pflicht bei Original-IHK-Aufgaben:** Immer die **gesamte Aufgabenstellung 1:1** (exakter Wortlaut aus der Klausur-PDF, komplette Handlungssituation, alle originalen Konsolen-/Code-/Tabellen-Blöcke, alle Teilaufgaben und Punktzahlen) wiedergeben. Bei einfachen Antwortzeilen (z. B. *Netzadresse / Hostadresse / Broadcastadresse*) genügt eine normale, übersichtliche Auflistung ohne künstliche `____`-Ausfülltabellen — entscheidend ist, dass **alle Vorgaben und der Sinn 1:1 wie in der Prüfung** erhalten bleiben (**ohne** Lösungs-Spoiler!).
 
 ```markdown
-## IHK-Übungsaufgabe · <AP1 / AP2 – Bereich>
-[<Dateiname.pdf> · S. <X>](file:///.../99_Originale/.../<Dateiname.pdf>#page=<X>)
+## IHK-Übungsaufgabe · <AP1 / AP2 – Jahr · Aufgabe X>
+[<Klausur.pdf> · S. <X>](file:///.../06_Altklausuren/.../<Klausur.pdf>#page=<X>)
 
-**Handlungssituation:** 2–3 Sätze realistischer Betriebskontext.
+**<Teilaufgabe / Situation exakt 1:1 wie in der IHK-Prüfung>**
 
-### 🟡 Aufgabe (<X> Punkte) · Operator: **<Nennen | Erläutern | Berechnen | Begründen | Bewerten>**
-**<Klare Aufgabenstellung im IHK-Stil>**
+> **Handlungssituation / Ausgangslage (1:1):**
+> <Vollständiger Originaltext der Situation inkl. aller Vorgaben, IP-Adressen, Konsolenausgaben, Tabellen oder Codeblöcke>
+
+### 🟡 <Aufgabennummer> *(Operator: **<Operator>** · <X> Punkte)*
+
+**<Exakte 1:1-Aufgabenstellung aus der IHK-Prüfung>**
+
+- `<Geforderter Punkt 1>`
+- `<Geforderter Punkt 2>`
+
+*(Echte inhaltliche Lückentabellen aus der Klausur als Tabelle übernehmen; bei einfachen Antwortzeilen reicht eine normale Liste.)*
 
 > [!WARNING]
 > **Operator-Hilfe:** <1-Zeilen-Regel, z. B. „Erläutern = ganze Sätze mit Ursache-Wirkungs-Zusammenhang, keine bloßen Stichpunkte“>
+
+---
+**Quellen:** **IHK-Altklausur** · [<Klausur.pdf>](file:///.../06_Altklausuren/.../<Klausur.pdf>#page=<X>) · **S. <X>** · **Lösung:** [<Loesung.pdf>](file:///.../06_Altklausuren/Loesungen/<Loesung.pdf>#page=<Y>) · **S. <Y>**
 ```
 
 ---
@@ -295,7 +309,7 @@ Beim Start von Layout 10 zuerst zwingend `vault_lookup.rb tasks "<anfrage>"` aus
 *Schreib deine Lösung (Code / Rechenweg / Antwort) direkt in den Chat — oder tippe **„Hinweis“** / **„Lösung“** / **„Stufe 4 (IHK)“**.*
 
 ---
-**Aufgabenbasis:** **<Fach (Lehrjahr)>** · [<Dateiname.pdf>](file:///.../<Dateiname.pdf>#page=<X>) · **S. <X> (von <N> Seiten)** *(Vorlage: <Übung/Kapitel im Skript bzw. Original-Altklausur AP1/AP2 Jahr Aufg. Y>)*
+**Aufgabenbasis:** **<Fach (Lehrjahr)>** · [<Dateiname.pdf>](file:///.../<Dateiname.pdf>#page=<X>) · **S. <X> (von <N> Seiten)** *(Vorlage: <Übung/Kapitel im Skript bzw. Original-Altklausur AP1/AP2 Jahr Aufg. Y>)* · **Lösung:** [<Loesung.pdf>](file:///.../<Loesung.pdf>#page=<Y>) · **S. <Y>**
 ````
 
 **Schritt B – Auswertung nach Nutzerversuch + direkt nächste Aufgabe stellen:**
@@ -312,7 +326,7 @@ Beim Start von Layout 10 zuerst zwingend `vault_lookup.rb tasks "<anfrage>"` aus
 <Saubere, kompakte Musterlösung exakt nach Skript-Konventionen (bzw. offizieller IHK-Erwartungshorizont mit Teilpunkten)>
 ```
 
-**Quellenbeleg:** **<Fach (Lehrjahr)>** · [<Dateiname.pdf>](file:///.../<Dateiname.pdf>#page=<X>) · **S. <X> (von <N> Seiten)** *(ggf. + Original-IHK-Lösung [<Loesung.pdf>](file:///...#page=<Y>))*
+**Quellenbeleg:** **<Fach (Lehrjahr)>** · [<Dateiname.pdf>](file:///.../<Dateiname.pdf>#page=<X>) · **S. <X> (von <N> Seiten)** · **Lösung:** [<Loesung.pdf>](file:///.../<Loesung.pdf>#page=<Y>) · **S. <Y>** *(wenn eigene Lösungs-PDF vorhanden)*
 
 ---
 
@@ -326,7 +340,7 @@ Beim Start von Layout 10 zuerst zwingend `vault_lookup.rb tasks "<anfrage>"` aus
 ## Regeln für visuell perfekte & token-sparende Antworten (Checkliste)
 
 1. **Größere Schriftwirkung & klare Hierarchie:** Immer `#` (Haupttitel) und `##` (Sektionen) statt kleiner `###`/`####`-Überschriften verwenden; wichtige Begriffe in größeren Texten konsequent **fett** hervorheben.
-2. **Kompakter Original-PDF-Link oben (ohne Text!) + Quellentext unten:** Direkt unter dem Haupttitel **immer** pro PDF nur **einen** kurzen klickbaren Link mit kompaktem Seitenbereich (`[<Dateiname.pdf> · S. <X–Y>](file:///.../99_Originale/.../<Dateiname.pdf>#page=<X>)`, keine einzelnen `[S. 7] · [S. 8]`-Links) setzen — **ohne** erklärenden Text; der vollständige Quellenblock (Fach, Gesamtseitenzahl, OCR-Status, Ergänzungen) bleibt unten am Ende.
+2. **Kompakter Original-PDF-Link oben (ohne Text!) + Quellentext unten:** Direkt unter dem Haupttitel **immer** pro PDF nur **einen** kurzen klickbaren Link mit kompaktem Seitenbereich (`[<Dateiname.pdf> · S. <X–Y>](file:///.../99_Originale/.../<Dateiname.pdf>#page=<X>)`, keine einzelnen `[S. 7] · [S. 8]`-Links) setzen — **ohne** erklärenden Text; der vollständige Quellenblock (Fach, Gesamtseitenzahl, bei Aufgaben/Altklausuren auch die **Lösungs-Original-PDF** mit Seitenzahl, OCR-Status, Ergänzungen) bleibt unten am Ende.
 3. **Definitionen markieren & fett setzen:** Jede Definition mit `📌 **Definition (<Begriff>):** **<Text>**` sichtbar hervorheben.
 4. **Rückfragen kompakt halten:** Bei Nachfragen zu einem laufenden Thema **Layout 7** nutzen — niemals das gesamte Voll-Layout neu aufbauen.
 5. **Kurz-Antwort ganz oben & fett:** Nie mit `[!info]` oder `[!abstract]` beginnen — direkt unter der oberen PDF-Linkzeile 1–2 dicke, klare Kernsätze setzen.

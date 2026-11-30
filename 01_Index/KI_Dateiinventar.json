@@ -54,15 +54,15 @@
     ]
   },
   "totals": {
-    "files": 547,
+    "files": 587,
     "by_extension": {
       "css": 2,
       "js": 2,
-      "json": 84,
+      "json": 94,
       "m": 1,
-      "md": 387,
+      "md": 398,
       "none": 1,
-      "pdf": 54,
+      "pdf": 73,
       "rb": 15,
       "swift": 1
     },
@@ -71,9 +71,9 @@
       "copilot_prompt": 1,
       "curated_topic": 141,
       "entrypoint": 2,
-      "exam_archive": 1,
+      "exam_archive": 30,
       "excluded_source_note": 7,
-      "flashcard_index": 141,
+      "flashcard_index": 142,
       "import_inbox": 2,
       "learner_state": 1,
       "maintenance_tool": 15,
@@ -81,7 +81,7 @@
       "original_pdf": 53,
       "private_or_archive": 2,
       "project_metadata": 4,
-      "quality_or_navigation": 75,
+      "quality_or_navigation": 85,
       "source_note": 46,
       "subject_index": 9,
       "topic_index": 1,
@@ -89,8 +89,8 @@
       "workflow_guide": 1
     },
     "by_ai_use": {
-      "excluded": 194,
-      "navigation": 86,
+      "excluded": 224,
+      "navigation": 96,
       "operational": 25,
       "primary": 189,
       "verify_only": 53
@@ -308,7 +308,7 @@
     {
       "path": ".obsidian/workspace.json",
       "extension": "json",
-      "bytes": 8532,
+      "bytes": 8535,
       "role": "obsidian_configuration",
       "ai_use": "excluded",
       "reason": "Lokale Konfiguration oder Plugin-Code"
@@ -364,7 +364,7 @@
     {
       "path": "01_Index/Abschlussvalidierung_Visuelle_Quellen.json",
       "extension": "json",
-      "bytes": 6296,
+      "bytes": 6271,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -372,7 +372,87 @@
     {
       "path": "01_Index/Altklausuren_Index.json",
       "extension": "json",
-      "bytes": 407,
+      "bytes": 524540,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2021_Herbst.json",
+      "extension": "json",
+      "bytes": 39123,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2022_Fruehjahr.json",
+      "extension": "json",
+      "bytes": 39170,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2022_Herbst.json",
+      "extension": "json",
+      "bytes": 41899,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2023_Fruehjahr.json",
+      "extension": "json",
+      "bytes": 37005,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2023_Herbst.json",
+      "extension": "json",
+      "bytes": 43243,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2024_Fruehjahr.json",
+      "extension": "json",
+      "bytes": 44412,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2024_Herbst.json",
+      "extension": "json",
+      "bytes": 42389,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2025_Fruehjahr.json",
+      "extension": "json",
+      "bytes": 41517,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2025_Herbst.json",
+      "extension": "json",
+      "bytes": 47069,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Altklausuren/AP1_2026_Fruehjahr.json",
+      "extension": "json",
+      "bytes": 42065,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -828,7 +908,7 @@
     {
       "path": "01_Index/BM25_Seitenindex.json",
       "extension": "json",
-      "bytes": 4392047,
+      "bytes": 4408991,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -889,7 +969,7 @@
     {
       "path": "01_Index/Karteikarten_Status.json",
       "extension": "json",
-      "bytes": 282097,
+      "bytes": 283896,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -3417,12 +3497,12 @@
     {
       "path": "04_Pruefung/Haeufigkeitsanalyse.md",
       "extension": "md",
-      "bytes": 426,
+      "bytes": 10747,
       "role": "unverified_exam_material",
       "ai_use": "excluded",
       "reason": "Planungs- oder Prüfungsschicht ohne gleichwertige seitenweise Quellenprüfung",
       "typ": "haeufigkeitsanalyse",
-      "status": "wartet_auf_altklausuren"
+      "status": "aktiv"
     },
     {
       "path": "04_Pruefung/Lernstand_Dashboard.md",
@@ -3454,17 +3534,17 @@
     {
       "path": "04_Pruefung/Referenzmatrix Altklausuren.md",
       "extension": "md",
-      "bytes": 501,
+      "bytes": 118679,
       "role": "unverified_exam_material",
       "ai_use": "excluded",
       "reason": "Planungs- oder Prüfungsschicht ohne gleichwertige seitenweise Quellenprüfung",
       "typ": "referenzmatrix",
-      "status": "vorbereitet"
+      "status": "aktiv"
     },
     {
       "path": "05_Karteikarten/00_Karteikarten_Index.md",
       "extension": "md",
-      "bytes": 23284,
+      "bytes": 22709,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -3513,7 +3593,7 @@
     {
       "path": "05_Karteikarten/Anwendungsentwicklung/Datenbankmodellierung und ER-Modell.md",
       "extension": "md",
-      "bytes": 11695,
+      "bytes": 12599,
       "role": "flashcard_index",
       "ai_use": "excluded",
       "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
@@ -4251,6 +4331,16 @@
       "thema": "IPv4-Adressierung und Subnetting"
     },
     {
+      "path": "05_Karteikarten/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting.md",
+      "extension": "md",
+      "bytes": 5575,
+      "role": "flashcard_index",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Wiederholungsschicht",
+      "typ": "karteikarten_deck",
+      "thema": "IPv6-Adressierung und Subnetting"
+    },
+    {
       "path": "05_Karteikarten/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen.md",
       "extension": "md",
       "bytes": 6461,
@@ -4879,6 +4969,258 @@
       "reason": "Posteingang für neue IHK-Altklausuren & Lösungen; bis zur Aufgabenanalyse ausgeschlossen",
       "typ": "posteingang",
       "status": "aktiv"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2021_Herbst_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 17081630,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2022_Fruehjahr_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 27891154,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2022_Herbst_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 23914409,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2023_Fruehjahr_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 33273344,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2023_Herbst_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 28607022,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2024_Fruehjahr_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 24388739,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2024_Herbst_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 23738366,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2025_Fruehjahr_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 32520135,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2025_Herbst_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 46533200,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/AP1/AP1_2026_Fruehjahr_Aufgaben.pdf",
+      "extension": "pdf",
+      "bytes": 43883305,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2021_Herbst.md",
+      "extension": "md",
+      "bytes": 41345,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2022_Fruehjahr.md",
+      "extension": "md",
+      "bytes": 43724,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2022_Herbst.md",
+      "extension": "md",
+      "bytes": 42033,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2023_Fruehjahr.md",
+      "extension": "md",
+      "bytes": 39493,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2023_Herbst.md",
+      "extension": "md",
+      "bytes": 44848,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2024_Fruehjahr.md",
+      "extension": "md",
+      "bytes": 47596,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2024_Herbst.md",
+      "extension": "md",
+      "bytes": 45142,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2025_Fruehjahr.md",
+      "extension": "md",
+      "bytes": 44273,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2025_Herbst.md",
+      "extension": "md",
+      "bytes": 48514,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Aufgabenanalysen/AP1_2026_Fruehjahr.md",
+      "extension": "md",
+      "bytes": 40392,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur",
+      "typ": "aufgabenanalyse",
+      "status": "visuell_geprueft"
+    },
+    {
+      "path": "06_Altklausuren/Loesungen/AP1_2021_Herbst_Loesung.pdf",
+      "extension": "pdf",
+      "bytes": 39489626,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/Loesungen/AP1_2022_Fruehjahr_Loesung.pdf",
+      "extension": "pdf",
+      "bytes": 11456139,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/Loesungen/AP1_2022_Herbst_Loesung.pdf",
+      "extension": "pdf",
+      "bytes": 26145603,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/Loesungen/AP1_2023_Fruehjahr_Loesung.pdf",
+      "extension": "pdf",
+      "bytes": 11923116,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/Loesungen/AP1_2023_Herbst_Loesung.pdf",
+      "extension": "pdf",
+      "bytes": 12535605,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/Loesungen/AP1_2024_Fruehjahr_Loesung.pdf",
+      "extension": "pdf",
+      "bytes": 41707916,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/Loesungen/AP1_2024_Herbst_Loesung.pdf",
+      "extension": "pdf",
+      "bytes": 35664305,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/Loesungen/AP1_2025_Fruehjahr_Loesung.pdf",
+      "extension": "pdf",
+      "bytes": 39884519,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
+    },
+    {
+      "path": "06_Altklausuren/Loesungen/AP1_2025_Herbst_Loesung.pdf",
+      "extension": "pdf",
+      "bytes": 27009399,
+      "role": "exam_archive",
+      "ai_use": "excluded",
+      "reason": "Nicht gleichwertig visuell geprüfte Altklausurstruktur"
     },
     {
       "path": "06_Altklausuren/README.md",

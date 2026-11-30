@@ -1,0 +1,1237 @@
+{
+  "schema_version": 1,
+  "exam_id": "AP1_2025_Herbst",
+  "pruefung": "AP1",
+  "jahr": 2025,
+  "termin": "Herbst",
+  "titel": "AP1 Herbst 2025 – Einrichten eines IT-gestützten Arbeitsplatzes (Apothekengruppe Curatia)",
+  "klausur_pdf": "06_Altklausuren/AP1/AP1_2025_Herbst_Aufgaben.pdf",
+  "klausur_sha256": "6646668716818527c8a68aadee3f10287071c5303b1c7e7a64be5867c0416c5d",
+  "klausur_seiten_gesamt": 15,
+  "loesung_pdf": "06_Altklausuren/Loesungen/AP1_2025_Herbst_Loesung.pdf",
+  "loesung_sha256": "04e17704286526a0b924da5fde9f2d3d71be6f7155894cb7c9ec4eea35dd16d8",
+  "loesung_seiten_gesamt": 8,
+  "gesamt_punkte": 100,
+  "visual_checked": true,
+  "audit_date": "2026-11-30",
+  "review_paths": {
+    "klausur_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2025_Herbst/klausur",
+    "klausur_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2025_Herbst/klausur_extract.json",
+    "loesung_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2025_Herbst/loesung",
+    "loesung_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2025_Herbst/loesung_extract.json"
+  },
+  "tasks": [
+    {
+      "aufgabe": "1a",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        2,
+        3
+      ],
+      "loesung_seiten": [
+        1
+      ],
+      "handlungsfeld_kontext": "Die Apothekengruppe Curatia eröffnet eine neue Filiale und beschafft Kassensysteme; auf Seite 3 liegt die Rechnung R20250815 der RofoFix AG vor.",
+      "fragestellung_kurz": "Auf der Rechnung R20250815 sind Bestelldatum (05. Sept. 2025), Lieferdatum (10. Sept. 2025), Rechnungsdatum (11. Sept. 2025) sowie das Zahlungsziel (30. Sept. 2025 mit 2 % Skonto bzw. 31. Okt. 2025 netto) vermerkt. Nennen Sie unter Angabe des Datums die Vorgänge, die bereits stattgefunden haben.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen",
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": [
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Bestellung der Ware: 05.09.2025 (1 P.)",
+        "Lieferung der Ware: 10.09.2025 (1 P.)",
+        "Rechnungsstellung: 11.09.2025 (1 P.)"
+      ],
+      "typische_fallen": [
+        "Zahlungsziel-Daten (30.09.2025 / 31.10.2025) fälschlich als bereits stattgefundene Vorgänge mit nennen",
+        "Datum weglassen, obwohl explizit 'unter Angabe des Datums' gefordert ist"
+      ]
+    },
+    {
+      "aufgabe": "1b",
+      "punkte": 6,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        2,
+        3
+      ],
+      "loesung_seiten": [
+        1
+      ],
+      "handlungsfeld_kontext": "Rechnungsprüfung der Eingangsrechnung R20250815 (Pos. 01 Scanstift M193, Pos. 02 Papierrollen Kasse, Pos. 03 Dragees Pfefferminz) bei der Curatia.",
+      "fragestellung_kurz": "Sie gleichen die Rechnungspositionen der Rechnung R20250815 ab. Beschreiben Sie dazu drei mögliche Kontrollvorgänge.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen",
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": [
+            47,
+            48,
+            49
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Prüfung der Artikelbezeichnungen gegen die Bestellung (2 P.)",
+        "Prüfung der Mengen/Einheiten gegen Bestellung bzw. Lieferschein (2 P.)",
+        "Abgleich der Einzelpreise mit den vereinbarten Preisen / Nachrechnung der Gesamtpreise je Position / Prüfung des USt-Satzes 19 % vs. 7 % (2 P.; insgesamt 3 Kontrollvorgänge à 2 P.)"
+      ],
+      "typische_fallen": [
+        "Nur Stichworte nennen statt zu beschreiben (Operator 'Beschreiben')",
+        "Allgemeine formale Rechnungsangaben (Adresse, Steuernummer) nennen, obwohl explizit nach dem Abgleich der Rechnungspositionen gefragt ist"
+      ]
+    },
+    {
+      "aufgabe": "1ca",
+      "punkte": 2,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        2,
+        3
+      ],
+      "loesung_seiten": [
+        1
+      ],
+      "handlungsfeld_kontext": "Zahlungskonditionen der Rechnung R20250815: Bruttobetrag 1.130,20 EUR, Zahlungsziel bis 30. Sept. 2025 mit 2 % Skonto.",
+      "fragestellung_kurz": "Berechnen Sie den Skontobetrag (2 % von 1.130,20 EUR Bruttobetrag) und runden Sie das Ergebnis kaufmännisch auf zwei Stellen hinter dem Komma.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen",
+        "Bezugskalkulation und Verkaufskalkulation"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": [
+            30,
+            31,
+            48,
+            52
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Rechenansatz: 1.130,20 EUR * 0,02 = 22,604 EUR (1 P.)",
+        "Kaufmännisch gerundetes Ergebnis: 22,60 EUR (1 P.)"
+      ],
+      "typische_fallen": [
+        "Skonto fälschlich vom Nettobetrag (980,00 EUR -> 19,60 EUR) statt vom Bruttobetrag (1.130,20 EUR) berechnen",
+        "Überweisungsbetrag (1.107,60 EUR) statt nur des abziehbaren Skontobetrags angeben"
+      ]
+    },
+    {
+      "aufgabe": "1cb",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        2
+      ],
+      "loesung_seiten": [
+        1
+      ],
+      "handlungsfeld_kontext": "Preisnachlässe bei der Beschaffung von Kassensystemen und Waren für die Curatia.",
+      "fragestellung_kurz": "Neben Skonto gibt es als Preisnachlass auch noch den Rabatt. Beschreiben Sie zwei mögliche Gründe, einen Rabatt zu erhalten.",
+      "canonical_topics": [
+        "Bezugskalkulation und Verkaufskalkulation",
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": [
+            48,
+            50
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erster Rabattgrund benannt und beschrieben, z. B. Mengenrabatt (Preisnachlass bei Abnahme größerer Stückzahl) oder Treuerabatt/Stammkundenrabatt (2 P.)",
+        "Zweiter Rabattgrund benannt und beschrieben, z. B. Neukundenrabatt, Einführungsrabatt, Messe-/Aktionsrabatt oder Mitarbeiterrabatt (2 P.)"
+      ],
+      "typische_fallen": [
+        "Skonto (Zahlungsfrist) mit Rabatt verwechseln",
+        "Nur Rabattarten aufzählen ohne kurze Beschreibung (Operator 'Beschreiben')"
+      ]
+    },
+    {
+      "aufgabe": "1da",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        3,
+        4
+      ],
+      "loesung_seiten": [
+        1
+      ],
+      "handlungsfeld_kontext": "Auf der Rechnung R20250815 ist im unteren Bereich ein GiroCode (QR-Code) zur Bezahlung abgebildet.",
+      "fragestellung_kurz": "Nennen Sie zwei mögliche Informationen, die sich hinter einem QR-Code (GiroCode) auf einer Rechnung verbergen können.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erste Information (z. B. Empfängername, IBAN oder BIC) (1 P.)",
+        "Zweite Information (z. B. Rechnungsbetrag, Verwendungszweck oder Zahlungsreferenz) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Allgemeine QR-Code-Inhalte (z. B. Website-URL) statt spezifischer GiroCode-/SEPA-Überweisungsdaten nennen"
+      ]
+    },
+    {
+      "aufgabe": "1db",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        2
+      ],
+      "handlungsfeld_kontext": "Nutzung des GiroCodes (QR-Code) bei der Bezahlung von Rechnungen.",
+      "fragestellung_kurz": "Nennen Sie zwei Erleichterungen, die die Nutzung des QR-Codes bei Bezahlung bietet.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erste Erleichterung, z. B. Zeitersparnis (1 P.)",
+        "Zweite Erleichterung, z. B. Vermeidung von Tippfehlern oder komfortable Nutzung per Smartphone (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur Vorteile für den Rechnungssteller statt Erleichterungen bei der Bezahlung nennen"
+      ]
+    },
+    {
+      "aufgabe": "1ea",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        2
+      ],
+      "handlungsfeld_kontext": "Einführung eines neuen automatisierten Verfahrens zur Rechnungsbearbeitung bei der Curatia; Bedenken der Beschäftigten.",
+      "fragestellung_kurz": "Nennen Sie zwei mögliche Ursachen für die Ablehnung der neuen automatisierten Prozesse durch die Beschäftigten.",
+      "canonical_topics": [
+        "Prozessmanagement und Geschäftsprozesse",
+        "Unternehmensziele"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md",
+          "pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erste Ursache, z. B. Angst vor Arbeitsplatzabbau und Jobverlust (1 P.)",
+        "Zweite Ursache, z. B. fehlende Bereitschaft zur Veränderung eigener Arbeitsabläufe oder Angst vor Überwachung/Auswertung (1 P.)"
+      ],
+      "typische_fallen": [
+        "Rein technische Fehler statt psychologischer/organisatorischer Ablehnungsgründe der Beschäftigten nennen"
+      ]
+    },
+    {
+      "aufgabe": "1eb",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        2
+      ],
+      "handlungsfeld_kontext": "Change Management bei der Einführung automatisierter Rechnungsbearbeitung bei der Curatia.",
+      "fragestellung_kurz": "Die Curatia nimmt die Befürchtungen der Beschäftigten ernst. Beschreiben Sie zwei Maßnahmen, den Bedenken der Beschäftigten entgegenzuwirken.",
+      "canonical_topics": [
+        "Prozessmanagement und Geschäftsprozesse",
+        "Unternehmensziele"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md",
+          "pages": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erste Maßnahme beschrieben, z. B. frühzeitige und umfassende Einbindung der Mitarbeitenden in den Veränderungsprozess (2 P.)",
+        "Zweite Maßnahme beschrieben, z. B. vollständige Transparenz/offene Kommunikation über Ziele und Nicht-Ziele oder Qualifizierungs-/Weiterbildungsangebote (2 P.)"
+      ],
+      "typische_fallen": [
+        "Nur Ein-Wort-Antworten wie 'Schulung' statt einer Beschreibung der Maßnahme (Operator 'Beschreiben')"
+      ]
+    },
+    {
+      "aufgabe": "2a",
+      "punkte": 4,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        2
+      ],
+      "handlungsfeld_kontext": "Die Geschäftsleitung lässt die Umstellung auf ein digitales Rechnungsmanagementsystem prüfen.",
+      "fragestellung_kurz": "Nennen Sie zwei Vorteile und zwei Nachteile der digitalen Rechnung innerhalb eines automatischen Rechnungsmanagementsystems.",
+      "canonical_topics": [
+        "Prozessmanagement und Geschäftsprozesse",
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md",
+          "pages": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteil 1, z. B. erhöhte Effizienz durch schnelle Bearbeitung/Erstellung (1 P.)",
+        "Vorteil 2, z. B. Kosteneinsparungen, weniger Medienbrüche oder umweltfreundlicher Prozess (1 P.)",
+        "Nachteil 1, z. B. hohe Anfangsinvestitionen oder Schulungsaufwand/-kosten (1 P.)",
+        "Nachteil 2, z. B. technische Abhängigkeit von stabiler IT-Infrastruktur oder rechtliche Anforderungen (1 P.)"
+      ],
+      "typische_fallen": [
+        "Redundante Punkte nennen (z. B. 'schneller' und 'weniger Zeit' als zwei getrennte Vorteile)"
+      ]
+    },
+    {
+      "aufgabe": "2ba",
+      "punkte": 9,
+      "operator": "Erstellen",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [
+        6,
+        7
+      ],
+      "loesung_seiten": [
+        3
+      ],
+      "handlungsfeld_kontext": "Modellierung des Rechnungseingangsprozesses gemeinsam mit der Buchhaltung (inkl. UML-Aktivitätsdiagramm-Legende auf S. 6 und Startknoten + Aktion 'Eingang' auf S. 7).",
+      "fragestellung_kurz": "Erstellen Sie ein UML-Aktivitätsdiagramm: Nach Eingang folgt automatische Prüfung; bei [nicht ok] Ablehnung und Ende; sonst Prüfung Betrag >= 1.000 EUR -> falls ja manuelle Prüfung -> bei [nicht ok] Ablehnung und Ende; bei Betrag < 1.000 EUR oder manueller Prüfung [ok] parallele Ausführung von 'Rechnung bezahlen' und 'Rechnung archivieren', danach Prozessende.",
+      "canonical_topics": [
+        "UML-Diagramme",
+        "Prozessmanagement und Geschäftsprozesse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Jac_Mitschrift.md",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md",
+          "pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Aktion 'automatische Prüfung' und erste Entscheidungsraute mit Guards [ok] / [nicht ok] (2 P.)",
+        "Zweite Entscheidungsraute mit Guards [Betrag >= 1000 €] -> Aktion 'manuelle Prüfung' und [Betrag < 1000 €] (2 P.)",
+        "Entscheidungsraute nach manueller Prüfung mit Guards [ok] / [nicht ok] sowie Zusammenführung in Aktion 'Ablehnung' (2 P.)",
+        "Zusammenführung (Oder-Raute) vor Parallelisierung, Split- und Synchronisationsbalken (Und) für 'Rechnung bezahlen' und 'Rechnung archivieren' (2 P.)",
+        "Korrekte Zusammenführung vor dem Endknoten (1 P.)"
+      ],
+      "typische_fallen": [
+        "Split-/Synchronisationsbalken (Fork/Join) für die gleichzeitige Bezahlung und Archivierung vergessen",
+        "Zusammenführungsraute (Merge) vergessen oder Endknoten vs. Ablaufende verwechseln",
+        "Fehlende Guard-Bedingungen in eckigen Klammern [...]"
+      ]
+    },
+    {
+      "aufgabe": "2bb",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [
+        4
+      ],
+      "handlungsfeld_kontext": "Einsatz von Künstlicher Intelligenz bei der automatischen Rechnungsprüfung im Rechnungsmanagementsystem.",
+      "fragestellung_kurz": "Beschreiben Sie zwei Argumente, die für einen möglichen Einsatz einer automatischen Rechnungsprüfung mit KI-Unterstützung sprechen.",
+      "canonical_topics": [
+        "Künstliche Intelligenz und Prompting",
+        "Prozessmanagement und Geschäftsprozesse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erstes Argument beschrieben, z. B. automatische Muster-/Verhaltenserkennung zur frühzeitigen Aufdeckung von Betrugsversuchen oder selbstständige Erkennung von Abweichungen/falschen Beträgen (2 P.)",
+        "Zweites Argument beschrieben, z. B. Zeitersparnis durch beschleunigte Prüfung oder Kosteneffizienz durch geringeren manuellen Aufwand (2 P.)"
+      ],
+      "typische_fallen": [
+        "Allgemeine Digitalisierungsvorteile ohne Bezug zu KI-Fähigkeiten (Mustererkennung, Lernfähigkeit, Anomalieerkennung) nennen"
+      ]
+    },
+    {
+      "aufgabe": "2ca",
+      "punkte": 3,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        4
+      ],
+      "handlungsfeld_kontext": "Speicherbedarfsberechnung für den Rechnungseingangsprozess der Apothekengruppe Curatia.",
+      "fragestellung_kurz": "Pro Stunde gehen durchschnittlich 14 Rechnungen rund um die Uhr (24 h) ein; jede benötigt 124 kB Speicherplatz. Ermitteln Sie den benötigten Speicherbedarf pro Tag in KiB (auf ganze KiB gerundet, mit Rechenweg).",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten",
+        "SI-Vorsätze und Einheitenumrechnung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Rechnungen pro Tag: 24 h * 14 = 336 Rechnungen/Tag und Gesamtgröße in kB: 336 * 124 kB = 41.664 kB (1 P.)",
+        "Umrechnung SI (kB = 1000 B) in IEC (KiB = 1024 B): 41.664 * 1000 / 1024 = 40.687,50 KiB (1 P.)",
+        "Rundung auf ganze KiB: 40.688 KiB (1 P.)"
+      ],
+      "typische_fallen": [
+        "kB (10^3) mit KiB (2^10) gleichsetzen und nicht umrechnen",
+        "Mit 8-Stunden-Arbeitstag statt 'rund um die Uhr' (24 h) rechnen"
+      ]
+    },
+    {
+      "aufgabe": "2cb",
+      "punkte": 3,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        4
+      ],
+      "handlungsfeld_kontext": "Jährliche Speicherbedarfsplanung bei Einsatz einer Komprimierungsmethode.",
+      "fragestellung_kurz": "Durch Komprimierung verringert sich der Speicherbedarf archivierter Rechnungen um 30 %. Ermitteln Sie den gesamten Speicherbedarf für ein Jahr (365 Tage) in GiB (auf zwei Nachkommastellen gerundet, mit Rechenweg; Ersatzwert 50.000 KiB/Tag).",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten",
+        "SI-Vorsätze und Einheitenumrechnung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+          "pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Jahresbedarf komprimiert in KiB: 40.688 KiB * 365 * 0,7 = 10.395.784 KiB (bzw. mit 50.000 KiB: 12.775.000 KiB) (1 P.)",
+        "Umrechnung KiB in GiB (/ 1024 / 1024): 9,9141921 GiB (bzw. 12,1831893 GiB) (1 P.)",
+        "Gerundetes Endergebnis (aufrunden/zwei Nachkommastellen): 9,92 GiB (bzw. 12,19 GiB) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Faktor 0,3 statt 0,7 verwenden (30 % Einsparung bedeutet 70 % Restbedarf)",
+        "Durch 1000^2 (GB) statt 1024^2 (GiB) teilen",
+        "Speicherbedarf abrunden (9,91) statt aufzurunden (9,92 GiB)"
+      ]
+    },
+    {
+      "aufgabe": "2cc",
+      "punkte": 2,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        4
+      ],
+      "handlungsfeld_kontext": "Kostenkalkulation für die externe Archivierung der Rechnungen über 10 Jahre.",
+      "fragestellung_kurz": "Ein externes Angebot kostet pro 5 GiB Speicherplatz 21,00 EUR jährlich. Ermitteln Sie die Gesamtkosten über 10 Jahre bei einem jährlichen Speicherbedarf von 15 GiB.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen",
+        "SI- und IEC-Dateneinheiten"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [
+            16,
+            17
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erforderliche 5-GiB-Einheiten pro Jahr: 15 GiB / 5 GiB = 3 (1 P.)",
+        "Gesamtkosten über 10 Jahre: 3 * 10 * 21,00 EUR = 630,00 EUR (1 P.)"
+      ],
+      "typische_fallen": [
+        "Mit 15 * 21,00 EUR rechnen und übersehen, dass 21,00 EUR bereits für 5 GiB gelten",
+        "Multiplikation mit 10 Jahren vergessen (nur Jahreskosten 63,00 EUR angeben)"
+      ]
+    },
+    {
+      "aufgabe": "3a",
+      "punkte": 3,
+      "operator": "Begründen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "Einrichtung eines Kartenterminals für die elektronische Gesundheitskarte in der Apotheke.",
+      "fragestellung_kurz": "Begründen Sie, inwiefern das Einlesen von Patientendaten mithilfe der elektronischen Gesundheitskarte erhöhten Sicherheitsanforderungen unterliegt, und nennen Sie dafür eine rechtliche Grundlage.",
+      "canonical_topics": [
+        "Datenschutz und Rollen",
+        "IT-Sicherheit Grundlagen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": [
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Begründung: Es handelt sich um äußerst sensible personenbezogene Daten bzw. Gesundheitsdaten (besondere Kategorie), die vor unbefugtem Zugriff und Missbrauch geschützt werden müssen (2 P.)",
+        "Eine rechtliche Grundlage genannt: DSGVO (insb. Art. 9 / Art. 32), BDSG (§ 22) oder SGB V (§ 291) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur 'Datenschutz' als Schlagwort nennen ohne konkreten Gesetzesnamen (DSGVO, BDSG, SGB V)"
+      ]
+    },
+    {
+      "aufgabe": "3b",
+      "punkte": 4,
+      "operator": "Ergänzen",
+      "aufgabentyp": "zuordnung",
+      "klausur_seiten": [
+        9
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "Vergleich von Authentifizierungsmitteln (Fingerabdrucksensor, Passwort, Chipkarte) für das Kartenterminal.",
+      "fragestellung_kurz": "Ergänzen Sie in der Tabelle jeweils Vorteil und Sicherheitsrisiko für Passwort (Methode: Wissen) und Chipkarte (Methode: Besitz).",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Physische Sicherheit und Infrastruktur"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Passwort – Vorteil: Keine weiteren Hilfsmittel/Geräte erforderlich, leicht umzusetzen (1 P.)",
+        "Passwort – Sicherheitsrisiko: Kann leicht erraten, ausgespäht oder mittels Phishing geknackt werden (1 P.)",
+        "Chipkarte – Vorteil: Kann zusätzliche Informationen speichern und einfach an berechtigte/pflegende Personen weitergegeben werden (1 P.)",
+        "Chipkarte – Sicherheitsrisiko: Kann leicht gestohlen/verloren und von Fremden missbräuchlich verwendet werden (1 P.)"
+      ],
+      "typische_fallen": [
+        "Vorteile und Risiken der Kategorien 'Wissen' und 'Besitz' vertauschen"
+      ]
+    },
+    {
+      "aufgabe": "3c",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        9
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "Vorbereitung der Inbetriebnahme des Kartenterminals in der Apotheke.",
+      "fragestellung_kurz": "Der Hersteller des Kartenterminals empfiehlt, vor der Inbetriebnahme ein Softwareupdate durchzuführen. Beschreiben Sie einen Grund für diese Maßnahme.",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Sicherheitsmanagement und Maßnahmen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [
+            70
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift.md",
+          "pages": [
+            5,
+            12
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Ein Grund nachvollziehbar beschrieben, z. B. Schließen bekannter Sicherheitslücken (Härtung vor Inbetriebnahme), Behebung bekannter Softwarefehler gegen Abstürze/Fehlfunktionen oder Berücksichtigung rechtlicher/regulatorischer Änderungen (2 P.)"
+      ],
+      "typische_fallen": [
+        "Nur 'damit es aktuell ist' schreiben ohne konkreten Nutzen (Sicherheitslücken schließen, Bugs beheben, Compliance)"
+      ]
+    },
+    {
+      "aufgabe": "3d",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        9
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "Sichere Lieferkette bei der Beschaffung des Kartenterminals.",
+      "fragestellung_kurz": "Eine Empfehlung des Terminal-Herstellers lautet, auf eine sichere Lieferkette zu achten, um Gerätemanipulationen zu verhindern. Beschreiben Sie ein mögliches Risiko manipulierter Geräte bezüglich der IT-Sicherheit.",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Malware und Angriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Ein IT-Sicherheitsrisiko beschrieben, z. B. unbemerktes Auslesen und Weitergeben sensibler Patientendaten, Einschleusen von Schadsoftware/Malware ins Netzwerk oder Umgehen/Außerkraftsetzen von Sicherheitsfunktionen (2 P.)"
+      ],
+      "typische_fallen": [
+        "Physischen Defekt oder Lieferverzögerung statt eines IT-Sicherheitsrisikos durch Manipulation nennen"
+      ]
+    },
+    {
+      "aufgabe": "3ea",
+      "punkte": 2,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        9
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Stromversorgung des Kartenterminals (Netzteil 24 V / 0,5 A vs. USB-Port mit 5 V).",
+      "fragestellung_kurz": "Das Netzteil liefert 24 V / 0,5 A; alternativ kann das Terminal über USB mit 5 V versorgt werden. Ermitteln Sie rechnerisch mit P = U * I, welcher Strom auf dem 5-V-USB-Anschluss für die gleiche Leistung zur Verfügung gestellt werden müsste.",
+      "canonical_topics": [
+        "Elektrische Leistung",
+        "Spannung, Strom und Widerstand"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/It_Elektro_Wild_01_AB_Ladung_Q.md",
+          "pages": [
+            28,
+            29,
+            44,
+            45,
+            48
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift.md",
+          "pages": [
+            16,
+            17
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Leistung des Netzteils berechnen: P = 24 V * 0,5 A = 12 W (1 P.)",
+        "Erforderlichen Strom bei 5 V berechnen: I = P / U = 12 W / 5 V = 2,4 A (1 P.)"
+      ],
+      "typische_fallen": [
+        "Formel falsch umstellen (U / P statt P / U)",
+        "Einheiten (W bzw. A) vergessen"
+      ]
+    },
+    {
+      "aufgabe": "3eb",
+      "punkte": 3,
+      "operator": "Begründen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        9
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Störungen beim Betrieb des Kartenterminals über den USB-Port eines PCs mit weiteren USB-Geräten.",
+      "fragestellung_kurz": "Beim Betrieb des Kartenterminals am USB-Port treten Störungen auf. Begründen Sie einen möglichen Zusammenhang zwischen den Störungen und der Stromversorgung über den USB-Port.",
+      "canonical_topics": [
+        "Elektrische Leistung",
+        "Spannung, Strom und Widerstand"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/It_Elektro_Wild_01_AB_Ladung_Q.md",
+          "pages": [
+            28,
+            30,
+            31
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erforderliche Stromstärke von 2,4 A kann je nach USB-Spezifikation (z. B. USB 2.0 max. 0,5 A, USB 3.0 max. 0,9 A) nicht bereitgestellt werden (1,5 P.)",
+        "Dadurch keine stabile/ausreichende Stromversorgung (insb. bei weiteren USB-Geräten), was zu Funktionsstörungen führt; Netzteil ist zu bevorzugen (1,5 P.)"
+      ],
+      "typische_fallen": [
+        "Nur auf Datenübertragungsrate oder Treiber eingehen statt auf die Strom-/Leistungsbegrenzung von USB-Ports"
+      ]
+    },
+    {
+      "aufgabe": "3f",
+      "punkte": 3,
+      "operator": "Konfigurieren",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        10
+      ],
+      "loesung_seiten": [
+        7
+      ],
+      "handlungsfeld_kontext": "Netzwerkintegration des Kartenterminals mit PC (172.16.10.25/24), Konnektor (172.16.10.10/24) und Internet-Router (172.16.10.1/24).",
+      "fragestellung_kurz": "Konfigurieren Sie die Netzwerkschnittstelle des Kartenterminals mit der letzten möglichen IPv4-Adresse (IP-Adresse, Subnetzmaske, Standard-Gateway).",
+      "canonical_topics": [
+        "IPv4-Adressierung und Subnetting",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": [
+            1,
+            2,
+            4,
+            5,
+            10
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "IP-Adresse: 172.16.10.254 (1 P.)",
+        "Subnetzmaske: 255.255.255.0 (1 P.)",
+        "Standard-Gateway: 172.16.10.1 (1 P.)"
+      ],
+      "typische_fallen": [
+        "Broadcast-Adresse 172.16.10.255 als letzte Host-IP angeben",
+        "Bei 172.16.x.x fälschlich Class-B-Maske 255.255.0.0 statt /24 (255.255.255.0) eintragen"
+      ]
+    },
+    {
+      "aufgabe": "3g",
+      "punkte": 3,
+      "operator": "Auswählen und Begründen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        11
+      ],
+      "loesung_seiten": [
+        7
+      ],
+      "handlungsfeld_kontext": "Verkabelung des Kartenterminals im Verkaufsraum (RJ45-Doppeldosen 'Verkauf - 3/4' und 'Verkauf - 5/6') über Patchfeld und Switch im Netzwerkschrank.",
+      "fragestellung_kurz": "Im Netzwerkschrank sind nur Patchfeld-Ports 5 bis 12 mit dem Switch verbunden (Ports 1 bis 4 unbelegt). Wählen Sie einen geeigneten Anschluss in den Netzwerkdosen aus und begründen Sie Ihre Wahl.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Netzplan_251022_160116.md",
+          "pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            1,
+            34
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Geeigneter Anschluss: Verkauf 5 oder Verkauf 6 (1 P.)",
+        "Begründung: Die Anschlüsse Verkauf 3 und Verkauf 4 sind laut Foto im Netzwerkschrank nicht gepatcht (nicht mit dem Switch verbunden), während Ports 5 und 6 gepatcht sind (2 P.)"
+      ],
+      "typische_fallen": [
+        "Switch-Ports und Patchfeld-Ports auf dem Foto verwechseln",
+        "Nur 'Verkauf 5/6' nennen ohne Begründung über die fehlenden Patchkabel an Ports 3 und 4"
+      ]
+    },
+    {
+      "aufgabe": "3h",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        11
+      ],
+      "loesung_seiten": [
+        7
+      ],
+      "handlungsfeld_kontext": "Erstellung und Überprüfung einer elektronischen Signatur zwischen Apotheke und Rechenzentrum (RZ).",
+      "fragestellung_kurz": "Beschreiben Sie anhand der Skizze (privater/öffentlicher Schlüssel Apotheke und RZ) die prinzipielle Vorgehensweise bei der Erstellung und Überprüfung einer elektronischen Signatur zwischen Apotheke und Rechenzentrum.",
+      "canonical_topics": [
+        "Kryptografie, Hash und Signatur"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [
+            70,
+            71,
+            80,
+            81,
+            83
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": [
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erstellung: Apotheke berechnet Hashwert der Nachricht und verschlüsselt diesen mit ihrem privaten Schlüssel (= Signatur) (2 P.)",
+        "Überprüfung: Rechenzentrum entschlüsselt die Signatur mit dem öffentlichen Schlüssel der Apotheke (Authentizität) und vergleicht den erhaltenen Hash mit dem selbst neu berechneten Hash der empfangenen Nachricht (Integrität) (2 P.)"
+      ],
+      "typische_fallen": [
+        "Schlüsselpaar verwechseln (z. B. mit öffentlichem Schlüssel des RZ signieren statt mit privatem Schlüssel der Apotheke)",
+        "Hashwert-Berechnung und Hash-Vergleich weglassen und nur reine Nachrichtenverschlüsselung beschreiben"
+      ]
+    },
+    {
+      "aufgabe": "4aa",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        12
+      ],
+      "loesung_seiten": [
+        7
+      ],
+      "handlungsfeld_kontext": "Softwareentwicklung für die Apothekengruppe Curatia: Auswertung eines englischen Fachtextes zu relationalen Datenbanken.",
+      "fragestellung_kurz": "Beschreiben Sie mit Bezug zum gegebenen englischen Text auf Deutsch die Funktion eines Primärschlüssels (primary key) in einer Tabelle.",
+      "canonical_topics": [
+        "Datenbankgrundlagen und Datenbankentwicklung",
+        "Reading Comprehension and Case Studies"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Eindeutige Identifikation jedes Datensatzes in einer Tabelle (1 P.)",
+        "Stellt sicher, dass jeder Datensatz eindeutig unterscheidbar ist / keine doppelten Einträge vorkommen (1 P.)"
+      ],
+      "typische_fallen": [
+        "Auf Englisch antworten statt auf Deutsch",
+        "Primärschlüssel und Fremdschlüssel verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "4ab",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        12
+      ],
+      "loesung_seiten": [
+        7
+      ],
+      "handlungsfeld_kontext": "Auswertung des englischen Fachtextes zu relationalen Datenbanken.",
+      "fragestellung_kurz": "Beschreiben Sie mit Bezug zum gegebenen englischen Text auf Deutsch den Zweck von Fremdschlüsseln (foreign keys) in relationalen Datenbanken.",
+      "canonical_topics": [
+        "Datenbankgrundlagen und Datenbankentwicklung",
+        "Reading Comprehension and Case Studies"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Dient zur Verknüpfung von Tabellen in relationalen Datenbanken (1 P.)",
+        "Verweist dabei auf einen Primärschlüssel in einer anderen Tabelle (1 P.)"
+      ],
+      "typische_fallen": [
+        "Den Verweis auf den Primärschlüssel der anderen Tabelle nicht erwähnen"
+      ]
+    },
+    {
+      "aufgabe": "4ac",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        12
+      ],
+      "loesung_seiten": [
+        7
+      ],
+      "handlungsfeld_kontext": "Auswertung des englischen Fachtextes zu relationalen Datenbanken.",
+      "fragestellung_kurz": "Beschreiben Sie mit Bezug zum gegebenen englischen Text auf Deutsch den Vorteil des Verknüpfens von Tabellen in einer Datenbank.",
+      "canonical_topics": [
+        "Datenbankgrundlagen und Datenbankentwicklung",
+        "Reading Comprehension and Case Studies"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [
+            4,
+            12
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Effiziente Datenorganisation und -nutzung (zusammenhängende Daten aus verschiedenen Tabellen gemeinsam in einer Abfrage nutzbar) (1 P.)",
+        "Verringerung von Datenredundanz (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur 'spart Speicherplatz' ohne Bezug auf gemeinsame Abfragen und Redundanzvermeidung aus dem Text nennen"
+      ]
+    },
+    {
+      "aufgabe": "4b",
+      "punkte": 8,
+      "operator": "Modellieren",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [
+        13
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Datenbankentwurf für die Apotheke Curatia (Medikamente, Wirkstoffe, Lieferanten).",
+      "fragestellung_kurz": "Erweitern Sie das Chen-ER-Modell (vorgegeben: Medikament mit PZN, NameM, Lagerbestand, Preis, Datum) um Wirkstoffe (WID, NameW, Dosierungseinheit; M:N mit Beziehungsattribut Dosierung) und Lieferant (LID, NameL, IBAN; 1:N zu Medikament) inkl. Primärschlüssel-Unterstreichung.",
+      "canonical_topics": [
+        "Datenbankmodellierung und ER-Modell"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [
+            58,
+            59,
+            60,
+            62
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Entität 'Wirkstoffe' (Rechteck) mit Attributen WID (unterstrichen), NameW, Dosierungseinheit (2 P.)",
+        "Entität 'Lieferant' (Rechteck) mit Attributen LID (unterstrichen), NameL, IBAN (2 P.)",
+        "M:N-Beziehung zwischen Medikament und Wirkstoffe mit Beziehungsattribut 'Dosierung' an der Raute (2 P.)",
+        "1:N-Beziehung zwischen Lieferant (1) und Medikament (n) sowie Unterstreichung von PZN bei Medikament (2 P.)"
+      ],
+      "typische_fallen": [
+        "Primärschlüssel (PZN, WID, LID) nicht unterstreichen",
+        "Attribut 'Dosierung' an Wirkstoffe oder Medikament hängen statt an die M:N-Beziehungsraute",
+        "Kardinalität bei Lieferant–Medikament (1:N vs. N:1) umdrehen"
+      ]
+    },
+    {
+      "aufgabe": "4ca",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "code_trace",
+      "klausur_seiten": [
+        14
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Algorithmus checkInventory(data, limit) zur Überprüfung des Medikamenten-Lagerbestands.",
+      "fragestellung_kurz": "Erläutern Sie Zeile 2 ('FOR each medicine IN data:'), Zeile 3 ('IF medicine.quantity < limit:') und Zeile 4 ('PRINT medicine.name, \" is below the limit.\"') des Pseudocodes.",
+      "canonical_topics": [
+        "Schleifen",
+        "Operatoren und Bedingungen",
+        "Algorithmus"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [
+            17,
+            20,
+            32
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_02_Unternehmenswiki_7_Block.md",
+          "pages": [
+            48,
+            57,
+            69
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Zeile 2: Alle Elemente 'medicine' in der übergebenen Datenstruktur 'data' werden nacheinander durchlaufen (1 P.)",
+        "Zeile 3: Prüft, ob die Menge des Medikaments (medicine.quantity) unter dem festgelegten Grenzwert (limit) liegt (1 P.)",
+        "Zeile 4: Gibt den Namen des Medikaments (medicine.name) zusammen mit dem Hinweis ' is below the limit.' aus, wenn die Bedingung erfüllt ist (1 P.)"
+      ],
+      "typische_fallen": [
+        "Strikte Ungleichheit '<' fälschlich als 'kleiner oder gleich' (<=) beschreiben"
+      ]
+    },
+    {
+      "aufgabe": "4cb",
+      "punkte": 2,
+      "operator": "Durchführen und Ausgeben",
+      "aufgabentyp": "code_trace",
+      "klausur_seiten": [
+        14
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Schreibtischtest von checkInventory(data, limit) mit konkreten Medikamentenbeständen.",
+      "fragestellung_kurz": "Führen Sie einen Schreibtischtest für limit = 25 und data = [{name: 'Paracetamol', quantity: 50}, {name: 'ASS', quantity: 22}, {name: 'Pantoprazol', quantity: 25}, {name: 'Ibuprofen', quantity: 30}] durch und geben Sie die Ausgabe an.",
+      "canonical_topics": [
+        "Schleifen",
+        "Operatoren und Bedingungen",
+        "Arrays und Datenstrukturen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [
+            19,
+            22,
+            35
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Korrekte Auswertung von '< 25' (Pantoprazol mit 25 wird nicht ausgegeben) (1 P.)",
+        "Korrekte Ausgabe: ASS is below the limit. (1 P.)"
+      ],
+      "typische_fallen": [
+        "Pantoprazol (quantity: 25) fälschlich mit ausgeben, weil '<' mit '<=' verwechselt wird"
+      ]
+    },
+    {
+      "aufgabe": "4da",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "code_trace",
+      "klausur_seiten": [
+        15
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Fehleranalyse in der Pseudocode-Funktion berechneGesamtpreis(bestellung).",
+      "fragestellung_kurz": "Im Pseudocode wird gesamtpreis = 0 initialisiert und in der Schleife 'gesamtpreis = gesamtpreis * (Produkt.Preis * Produkt.Menge)' gerechnet. Erläutern Sie, warum der aktuelle Pseudocode nicht korrekt funktioniert.",
+      "canonical_topics": [
+        "Entwicklungswerkzeuge und Debugging",
+        "Operatoren und Bedingungen",
+        "Schleifen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [
+            65,
+            66,
+            67
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_02_Unternehmenswiki_7_Block.md",
+          "pages": [
+            30,
+            31,
+            32
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "gesamtpreis wird zu Beginn auf 0 initialisiert (1 P.)",
+        "In der Schleife wird gesamtpreis mit (Produkt.Preis * Produkt.Menge) multipliziert; jede Multiplikation mit 0 ergibt stets 0 (1 P.)",
+        "Für eine korrekte Summenbildung müssten die Produktpreise addiert statt multipliziert werden (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur schreiben 'falsches Rechenzeichen' ohne die Folge der 0-Initialisierung zu erklären"
+      ]
+    },
+    {
+      "aufgabe": "4db",
+      "punkte": 2,
+      "operator": "Korrigieren",
+      "aufgabentyp": "implementierung",
+      "klausur_seiten": [
+        15
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Bugfix der Pseudocode-Funktion berechneGesamtpreis(bestellung).",
+      "fragestellung_kurz": "Korrigieren Sie die fehlerhafte Zeile im Pseudocode berechneGesamtpreis(bestellung), damit die Funktion den Gesamtpreis korrekt berechnet.",
+      "canonical_topics": [
+        "Entwicklungswerkzeuge und Debugging",
+        "Operatoren und Bedingungen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_02_Unternehmenswiki_7_Block.md",
+          "pages": [
+            30,
+            31,
+            32
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Korrekte Korrektur der vierten Zeile: gesamtpreis = gesamtpreis + (Produkt.Preis * Produkt.Menge) (2 P.)"
+      ],
+      "typische_fallen": [
+        "gesamtpreis = 1 initialisieren statt das '*' durch '+' zu ersetzen (dann würden die Teilpreise multipliziert statt summiert)"
+      ]
+    }
+  ]
+}

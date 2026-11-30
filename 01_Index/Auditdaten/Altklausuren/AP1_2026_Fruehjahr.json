@@ -1,0 +1,1019 @@
+{
+  "schema_version": 1,
+  "exam_id": "AP1_2026_Fruehjahr",
+  "pruefung": "AP1",
+  "jahr": 2026,
+  "termin": "Fruehjahr",
+  "titel": "AP1 Frühjahr 2026 – Logistikzentrum Pulling AG (Novo-Sys-Tech OHG)",
+  "klausur_pdf": "06_Altklausuren/AP1/AP1_2026_Fruehjahr_Aufgaben.pdf",
+  "klausur_sha256": "0edbd946b28ba34f6c15904d90076ba337d6f3957d9e8c1877b5abbd60962416",
+  "klausur_seiten_gesamt": 11,
+  "loesung_pdf": null,
+  "loesung_sha256": null,
+  "loesung_seiten_gesamt": null,
+  "gesamt_punkte": 100,
+  "visual_checked": true,
+  "audit_date": "2026-11-30",
+  "review_paths": {
+    "klausur_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2026_Fruehjahr/klausur",
+    "klausur_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2026_Fruehjahr/klausur_extract.json"
+  },
+  "tasks": [
+    {
+      "aufgabe": "1aa",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        1
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Systemhaus Novo-Sys-Tech OHG richtet IT-Infrastruktur im neuen Logistikzentrum der Pulling AG ein; Analyse beschaffter Überwachungskameras.",
+      "fragestellung_kurz": "Zwei mögliche Konsequenzen der Kamera-Voreinstellung 'no default passwords' (Setup-Spezifikation) beschreiben.",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Sicherheitsmanagement und Maßnahmen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [
+            70,
+            83
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Höhere Sicherheit / Schutz vor unbefugtem Zugriff, da keine bekannten Standardpasswörter (wie admin/admin) ausgenutzt werden können (2 P.).",
+        "Erhöhter bzw. zwingender Erstkonfigurationsaufwand (bei Inbetriebnahme muss individuell ein Passwort gesetzt werden, z. B. lokal über USB-C/Setup-Tool; bei Vergessen ggf. Werksreset nötig) (2 P.)."
+      ],
+      "typische_fallen": [
+        "Nur allgemeine Passwortregeln nennen statt konkreter Konsequenzen fehlender Standardpasswörter (Sicherheit + Inbetriebnahmeaufwand).",
+        "Nur eine Konsequenz statt zwei beschreiben."
+      ]
+    },
+    {
+      "aufgabe": "1ab",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        1
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Analyse der Leistungsaufnahme der Überwachungskameras (Typical 5 W, Max. without heater with IR 13 W, Max. with heater with IR 24 W).",
+      "fragestellung_kurz": "Zweck nennen, warum Kameravarianten mit 'IR' (InfraRed night vision) bzw. 'heater' (Heizung) angeboten werden.",
+      "canonical_topics": [
+        "Physische Sicherheit und Infrastruktur",
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "IR (Infrarot): Nachtsichtfunktion zur Überwachung bei Dunkelheit / schlechten Lichtverhältnissen (850 nm IR LED) (1 P.).",
+        "Heater (Heizung): Einsatz im Außenbereich bzw. bei niedrigen Temperaturen / Frost, um Beschlagen/Vereisen der Optik und Kälteschäden zu verhindern (1 P.)."
+      ],
+      "typische_fallen": [
+        "Nur den Stromverbrauch vergleichen, statt den konkreten Einsatzzweck (Nachtsicht bzw. Kälte-/Außeneinsatz) zu nennen."
+      ]
+    },
+    {
+      "aufgabe": "1ac",
+      "punkte": 4,
+      "operator": "Auswählen und Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        2
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Stromversorgung der Kamera in der Variante 'with heater, with IR' (24 W) über Power over Ethernet (PoE).",
+      "fragestellung_kurz": "Passenden IEEE 802 Standard aus Tabelle (802.3af: 6,49-12,95 W; 802.3at: 12,95-25,50 W) für 24 W wählen und maximale Stromstärke in mA bei U = 48 V mit P = U * I berechnen.",
+      "canonical_topics": [
+        "Elektrische Leistung",
+        "Elektrotechnik-Rechenmethoden",
+        "SI-Vorsätze und Einheitenumrechnung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/It_Elektro_Wild_01_AB_Ladung_Q.md",
+          "pages": [
+            28,
+            45,
+            48
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift.md",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Auswahl Standard: IEEE 802.3at (PoE+, 12,95–25,50 W deckt 24 W ab) (1 P.).",
+        "Formelumstellung I = P / U und Einsetzen von P = 24 W, U = 48 V -> I = 24 W / 48 V = 0,5 A (2 P.).",
+        "Umrechnung in Milliampere: 0,5 A = 500 mA (1 P.)."
+      ],
+      "typische_fallen": [
+        "Ergebnis in Ampere (0,5 A) belassen und Umrechnung in mA (500 mA) vergessen.",
+        "Mit 25,50 W (Standard-Maximum) statt 24 W (Kamera-Maximalaufnahme) oder mit 13 W rechnen."
+      ]
+    },
+    {
+      "aufgabe": "1ad",
+      "punkte": 4,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        2
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Konfiguration des Video-Live-Streams der Überwachungskamera über das Netzwerk.",
+      "fragestellung_kurz": "Erforderliche Datenübertragungsrate in Mbit/s bei 1920x1080@30fps, 24 bit Farbtiefe und Komprimierung auf 30 % berechnen, auf volle Mbit/s runden und Rechenweg angeben.",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Unkomprimierte Datenrate pro Sekunde: 1920 * 1080 * 24 bit * 30 / s = 1.492.992.000 bit/s = 1.492,992 Mbit/s (2 P.).",
+        "Komprimierung auf 30 %: 1.492,992 Mbit/s * 0,30 = 447,8976 Mbit/s (1 P.).",
+        "Runden auf volle Mbit/s: 448 Mbit/s (1 P.)."
+      ],
+      "typische_fallen": [
+        "Formulierungsfalle 'Komprimierung auf 30 %' (* 0,30) mit 'Komprimierung um 30 %' (* 0,70) verwechseln.",
+        "SI-Faktor 10^6 für Mbit/s mit IEC-Faktor 2^20 verwechseln (Übertragungsraten sind immer SI/dezimal).",
+        "Durch 8 teilen (Byte) und am Ende Rückumrechnung in Bit vergessen."
+      ]
+    },
+    {
+      "aufgabe": "1b",
+      "punkte": 5,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        2
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Dimensionierung des Speichers für Videoaufnahmen von vier Kameras.",
+      "fragestellung_kurz": "Notwendige Speicherkapazität in TiB für 4 Kameras über 72 Stunden berechnen (Fallback-Rate 482 Mbit/s), aufrunden und Rechenweg angeben.",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten",
+        "Backup und Datensicherung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+          "pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Gesamtzeit in Sekunden: 72 h * 3600 s/h = 259.200 s; Gesamtdatenmenge mit 4 Kameras: 4 * 259.200 s * Rate (bei 448 Mbit/s: 464.486.400 Mbit = 58.060.800 MB; bei Fallback 482 Mbit/s: 499.737.600 Mbit = 62.467.200 MB) (2 P.).",
+        "Umrechnung von Bit/s in Byte (÷ 8) und von Bytes in TiB (÷ 1024^4) (2 P.).",
+        "Ergebnis aufrunden: bei 448 Mbit/s ≈ 52,81 TiB -> 53 TiB; bei Fallback 482 Mbit/s ≈ 56,81 TiB -> 57 TiB (1 P.)."
+      ],
+      "typische_fallen": [
+        "Division durch 8 (Bit -> Byte) oder Multiplikation mit 4 Kameras vergessen.",
+        "Dezimal (TB = 10^12) statt binär (TiB = 1024^4) teilen.",
+        "Nicht aufrunden (Abrunden statt Aufrunden bei Speicherauslegung)."
+      ]
+    },
+    {
+      "aufgabe": "1ca",
+      "punkte": 1,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Anzeige der vier Kamerabilder auf vier Monitoren am Überwachungs-PC mittels Daisy Chaining (DisplayPort/Thunderbolt MST).",
+      "fragestellung_kurz": "Einen Vorteil der Verbindungsart Daisy Chaining nennen (aus englischer Beschreibung ableitbar).",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "Reading Comprehension and Case Studies"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [
+            46,
+            48
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Nur ein einziger Videoausgang am PC erforderlich / geringerer Verkabelungsaufwand (weniger lange Kabel zum PC, aufgeräumter Arbeitsplatz) (1 P.)."
+      ],
+      "typische_fallen": [
+        "Vorteile nennen, die nicht zum Daisy Chaining passen (z. B. höhere Bildqualität)."
+      ]
+    },
+    {
+      "aufgabe": "1cb",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Technische Umsetzung von Daisy Chaining mit vier Monitoren via DisplayPort / Thunderbolt MST.",
+      "fragestellung_kurz": "Die technischen Voraussetzungen für die Nutzung von Daisy Chaining (DisplayPort/Thunderbolt MST) erläutern.",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "Reading Comprehension and Case Studies"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [
+            8
+          ]
+        },
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [
+            46,
+            48
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "PC/Grafikkarte muss einen DisplayPort (ab 1.2) oder Thunderbolt-Ausgang mit Multi-Stream Transport (MST) unterstützen (1 P.).",
+        "Monitore müssen DisplayPort/Thunderbolt MST unterstützen und sowohl über einen Eingang (DP-In) als auch einen Ausgang (DP-Out) zum Durchschleifen verfügen (Ausnahme ggf. letzter Monitor) (1 P.).",
+        "Ausreichende Bandbreite der Schnittstelle/Kabel für alle 4 Videoströme (Auflösung/Bildwiederholrate) sowie geeignete DP-/Thunderbolt-Kabel (1 P.)."
+      ],
+      "typische_fallen": [
+        "Nur 'passende Kabel' nennen, ohne MST-Unterstützung sowie DP-In und DP-Out an den Monitoren zu erläutern."
+      ]
+    },
+    {
+      "aufgabe": "1cc",
+      "punkte": 2,
+      "operator": "Verbinden / Zeichnen",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Skizze mit vier Monitoren und Abbildung des I/O-Panels des Tower-PCs.",
+      "fragestellung_kurz": "In der Skizze die vier Monitore nach dem Daisy-Chaining-Verfahren mit einer dafür geeigneten Schnittstelle am I/O-Panel (DisplayPort oder Thunderbolt/USB-C mit Blitz-Symbol) verbinden.",
+      "canonical_topics": [
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Korrekte Schnittstelle am I/O-Panel gewählt (DisplayPort-Buchse oder Thunderbolt-USB-C-Buchse mit Blitz-Symbol, NICHT HDMI/USB-A/RJ45) (1 P.).",
+        "Reihenschaltung korrekt eingezeichnet: I/O-Panel -> Monitor 1 -> Monitor 2 -> Monitor 3 -> Monitor 4 (1 P.)."
+      ],
+      "typische_fallen": [
+        "HDMI-Buchse am I/O-Panel verwenden (HDMI unterstützt kein MST Daisy Chaining).",
+        "Alle Monitore sternförmig direkt am PC anschließen statt in Reihe."
+      ]
+    },
+    {
+      "aufgabe": "2a",
+      "punkte": 4,
+      "operator": "Errechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "IP-Adressierung weiterer Überwachungskameras in Abstimmung mit dem Netzwerkadministrator.",
+      "fragestellung_kurz": "Für 192.168.16.52/25 Subnetzmaske, Anzahl nutzbarer IP-Adressen, Netzadresse und Broadcast-Adresse errechnen.",
+      "canonical_topics": [
+        "IPv4-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": [
+            1,
+            2,
+            6,
+            7,
+            14
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Subnetzmaske: 255.255.255.128 (1 P.).",
+        "Anzahl nutzbarer IP-Adressen: 2^7 - 2 = 126 (1 P.).",
+        "Netzadresse: 192.168.16.0 (1 P.).",
+        "Broadcast-Adresse: 192.168.16.127 (1 P.)."
+      ],
+      "typische_fallen": [
+        "Anzahl nutzbarer Adressen mit 128 statt 126 angeben (Netz- und Broadcast-Adresse nicht abgezogen).",
+        "Subnetzmaske /25 mit .192 oder .254 verwechseln."
+      ]
+    },
+    {
+      "aufgabe": "2b",
+      "punkte": 8,
+      "operator": "Angeben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Fehleranalyse beim Aufruf einer Webseite im Logistikzentrum.",
+      "fragestellung_kurz": "Tabelle für 4 mögliche Fehler (Patchkabel defekt, Netzwerkadresse nicht in richtiger Range, Netzwerkdose nicht gepatcht, Namensauflösung funktioniert nicht) jeweils mit möglicher Überprüfung und Fehlerbehebung ausfüllen.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "IPv4-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            36,
+            37
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Patchkabel am Laptop defekt: Überprüfung z. B. Link-LED am Port prüfen / Kabeltester / anderes Kabel testen (1 P.); Behebung: Patchkabel austauschen (1 P.).",
+        "Netzwerkadresse passt nicht / falsche Range: Überprüfung mit ipconfig /all bzw. ip a (1 P.); Behebung: korrekte IP/Subnetzmaske manuell vergeben oder über DHCP neu beziehen (ipconfig /renew) (1 P.).",
+        "Netzwerkdose ist nicht gepatcht: Überprüfung am Patchfeld/Switch (Link-LED, Port-Belegung, Leitungstester) (1 P.); Behebung: Dose am Patchfeld mit Switch verbinden/patchen (1 P.).",
+        "Namensauflösung funktioniert nicht: Überprüfung mit nslookup / ping auf Domainname vs. IP-Adresse / ipconfig /all (DNS-Server prüfen) (1 P.); Behebung: korrekten DNS-Server eintragen / DNS-Dienst prüfen (1 P.)."
+      ],
+      "typische_fallen": [
+        "Überprüfung und Fehlerbehebung vermischen oder keinen konkreten Diagnosebefehl (ipconfig, nslookup, ping, Link-LED) nennen."
+      ]
+    },
+    {
+      "aufgabe": "2c",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Kundenumgebung nutzt sowohl IPv4- als auch IPv6-Adressierung.",
+      "fragestellung_kurz": "Zwei Unterschiede zwischen den Protokollen IPv4 und IPv6 beschreiben.",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting",
+        "IPv4-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            38,
+            39
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Unterschied 1 (2 P.): Adresslänge & Schreibweise – IPv4 hat 32 Bit (4 Oktette dezimal mit Punkt getrennt, ca. 4,3 Mrd. Adressen), IPv6 hat 128 Bit (8 Blöcke hexadezimal mit Doppelpunkt getrennt, deutlich größerer Adressraum).",
+        "Unterschied 2 (2 P.): z. B. Broadcast vs. Multicast/Anycast (IPv6 kennt keinen Broadcast), Autokonfiguration (SLAAC bei IPv6 vs. DHCP/statisch bei IPv4), NAT-Notwendigkeit (bei IPv6 i. d. R. nicht nötig) oder vereinfachter Header fester Länge (40 Byte bei IPv6)."
+      ],
+      "typische_fallen": [
+        "Nur Schlagworte ('32 Bit vs. 128 Bit') nennen, ohne den Unterschied gemäß Operator 'Beschreiben' auszuführen."
+      ]
+    },
+    {
+      "aufgabe": "2d",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Mischbetrieb von IPv4- und IPv6-Netzen beim Kunden Pulling AG.",
+      "fragestellung_kurz": "Eine Möglichkeit erläutern, IPv4 und IPv6 kombiniert zu betreiben (z. B. Dual-Stack, Tunneling oder Translation/NAT64).",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            38,
+            39,
+            40
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Benennung einer Übergangs-/Koexistenztechnik, z. B. Dual-Stack (alternativ Tunneling wie 6in4/Teredo oder Translation wie NAT64/DNS64) (1 P.).",
+        "Funktionsweise erläutert: Bei Dual-Stack implementieren Geräte/Router parallel beide Protokollstacks (IPv4- und IPv6-Adresse gleichzeitig) und wählen je nach Zieladresse/Verfügbarkeit das passende Protokoll (2 P.)."
+      ],
+      "typische_fallen": [
+        "Nur den Begriff 'Dual-Stack' nennen, ohne zu erläutern, wie der Parallelbetrieb technisch funktioniert."
+      ]
+    },
+    {
+      "aufgabe": "2e",
+      "punkte": 6,
+      "operator": "Korrigieren / Eintragen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Prüfung eines vom anderen Auszubildenden erstellten Netzplans zur Netzwerkeinrichtung (Prozessschritte A bis G).",
+      "fragestellung_kurz": "Drei fehlerhafte Zahlen im Vorgangsknoten-Netzplan (nach Beispiel B: FAZ=7) finden, korrigieren und mit Prozessschritt, Fehler bei (Feld) und Korrekturwert in Tabelle eintragen.",
+      "canonical_topics": [
+        "Projektplanung und Netzplanmethode"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/Bgwp_schredl.md",
+          "pages": [
+            37,
+            39,
+            40,
+            42,
+            45
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Prozessschritt D | Fehler bei: GP (Gesamtpuffer) | Korrektur: 5 (statt 6, da SAZ - FAZ = 14 - 9 = 5) (2 P.).",
+        "Prozessschritt F | Fehler bei: SAZ | Korrektur: 17 (statt 15, da SEZ - Dauer = 20 - 3 = 17) (2 P.).",
+        "Prozessschritt F | Fehler bei: SEZ | Korrektur: 20 (statt 18, da Nachfolger G SAZ = 20 hat) (2 P.)."
+      ],
+      "typische_fallen": [
+        "Rückwärtsrechnung bei Verzweigung D -> (E, F) falsch: SEZ(D) = min(SAZ(E), SAZ(F)) = min(15, 17) = 15, daher ist SAZ(D)=14 und SEZ(D)=15 bereits korrekt und nur GP(D)=5 falsch.",
+        "GP oder FP bei F fälschlich als falsch markieren (mit SAZ=17, SEZ=20 bleiben GP=17-10=7 und FP=20-13=7 korrekt)."
+      ]
+    },
+    {
+      "aufgabe": "3a",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Kameras mit Aufnahmen auf dem Parkplatz (Wartebereich für An- und Ablieferungen auf dem Betriebsgelände) zur Steuerung des Lieferverkehrs.",
+      "fragestellung_kurz": "Eine mit der Videoüberwachung/-aufzeichnung verbundene rechtliche Verpflichtung (DSGVO/Datenschutz) beschreiben.",
+      "canonical_topics": [
+        "Datenschutz und Rollen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [
+            99,
+            100
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Benennung einer konkreten rechtlichen Pflicht nach DSGVO/BDSG und kurze Beschreibung (2 P.), z. B.: Informations-/Hinweispflicht (gut sichtbare Beschilderung vor Betreten des überwachten Bereichs mit Angaben zu Verantwortlichem, Zweck und Speicherdauer), alternativ Speicherbegrenzung/Löschfrist (zeitnahe Löschung, sobald Zweck entfällt), Zweckbindung (keine zweckentfremdete Mitarbeiterüberwachung) oder Mitbestimmung des Betriebsrats."
+      ],
+      "typische_fallen": [
+        "Nur 'Datenschutz beachten' schreiben, ohne eine konkrete Verpflichtung (z. B. Beschilderung/Informationspflicht, Löschfrist) zu beschreiben."
+      ]
+    },
+    {
+      "aufgabe": "3ba",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Video-Erfassung der LKWs im Wartebereich vor dem Haupttor des Logistikzentrums.",
+      "fragestellung_kurz": "Eine Möglichkeit erläutern, wie bevorstehende An- und Ablieferungen durch Video-Erfassung der LKWs unterstützt werden können.",
+      "canonical_topics": [
+        "Prozessmanagement und Geschäftsprozesse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md",
+          "pages": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Konkrete Anwendungsidee benennen, z. B. automatische Kennzeichenerkennung (ANPR) oder Überblick über Wartebereich/Laderampen (1 P.).",
+        "Prozessunterstützung erläutern: Abgleich mit Lieferavis/Terminplan, automatische Toröffnung, gezielte Zuweisung freier Laderampen oder frühzeitige Information ans Lagerpersonal zur Vorbereitung (2 P.)."
+      ],
+      "typische_fallen": [
+        "Nur Sicherheits-/Diebstahlüberwachung nennen statt Unterstützung des An- und Ablieferungsprozesses."
+      ]
+    },
+    {
+      "aufgabe": "3bb",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Verbesserter Ablauf der An- und Ablieferungen bei der Pulling AG.",
+      "fragestellung_kurz": "Zwei wirtschaftliche Vorteile nennen, die sich durch den verbesserten Ablauf der An- und Ablieferungen für die Pulling AG ergeben.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen",
+        "Prozessmanagement und Geschäftsprozesse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [
+            16,
+            17
+          ]
+        },
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md",
+          "pages": [
+            3,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Wirtschaftlicher Vorteil 1, z. B. geringere Stand-/Wartezeiten und Vermeidung von Verzögerungs-/Standgeldern (1 P.).",
+        "Wirtschaftlicher Vorteil 2, z. B. höhere Auslastung von Personal und Laderampen / Kosteneinsparung bzw. schnellerer Warenumschlag / höhere Liefertermintreue (1 P.)."
+      ],
+      "typische_fallen": [
+        "Rein technische Vorteile wiederholen statt wirtschaftlicher Vorteile (Kosten, Zeit, Auslastung, Umsatz/Vertragsstrafen)."
+      ]
+    },
+    {
+      "aufgabe": "3ca",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Kunden der Pulling AG aus der Pharmaindustrie benötigen pünktliche Lieferung zur Weiterverarbeitung.",
+      "fragestellung_kurz": "Ein Recht beschreiben, das Kunden der Pulling AG bei einer verspäteten Lieferung (Lieferverzug) in Anspruch nehmen könnten.",
+      "canonical_topics": [
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": [
+            7,
+            9,
+            10
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Benennung eines Rechts bei Lieferverzug (nach Mahnung/Fristsetzung bzw. Fixgeschäft) und kurze Beschreibung (2 P.): z. B. Anspruch auf Lieferung/Erfüllung plus Ersatz des Verzugsschadens, oder nach angemessener Nachfristsetzung Rücktritt vom Vertrag und/oder Schadensersatz statt der Leistung."
+      ],
+      "typische_fallen": [
+        "Rechte bei Mängeln/Gewährleistung (Nacherfüllung/Minderung) mit Rechten bei Lieferverzug verwechseln."
+      ]
+    },
+    {
+      "aufgabe": "3cb",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Folgen von Lieferverzug und damit verbundenem Imageverlust für die Pulling AG.",
+      "fragestellung_kurz": "Eine negative Konsequenz beschreiben, die sich aus dem Imageverlust durch Lieferverzug für die Pulling AG ergeben könnte.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen",
+        "Unternehmensziele"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Nachvollziehbare negative Konsequenz beschrieben (2 P.), z. B. Abwanderung von Stammkunden zu Wettbewerbern und Ausbleiben von Folgeaufträgen, was langfristig zu Umsatz- und Gewinnrückgang bzw. Verlust von Marktanteilen führt."
+      ],
+      "typische_fallen": [
+        "Rechtliche Folgen aus 3ca wiederholen statt geschäftlicher Folgen des Imageverlusts."
+      ]
+    },
+    {
+      "aufgabe": "3da",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        7
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Austausch von drei Kameras mit statischen IP-Adressen: 192.168.178.100/24, 192.168.178.104/24, 192.168.178.107/24.",
+      "fragestellung_kurz": "Beschreiben, wie sich die genannten IP-Adressen (192.168.178.x/24) in Bezug auf deren öffentliche Erreichbarkeit im Internet verhalten.",
+      "canonical_topics": [
+        "IPv4-Adressierung und Subnetting",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": [
+            7,
+            9
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Es handelt sich um private IPv4-Adressen (Bereich 192.168.0.0/16 nach RFC 1918), die im öffentlichen Internet nicht geroutet werden (1 P.).",
+        "Sie sind daher nicht direkt aus dem Internet erreichbar (Zugriff von außen nur über NAT/Port-Forwarding oder VPN möglich) (1 P.)."
+      ],
+      "typische_fallen": [
+        "Behaupten, statische IPs seien automatisch öffentlich erreichbar."
+      ]
+    },
+    {
+      "aufgabe": "3db",
+      "punkte": 3,
+      "operator": "Nennen und Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        7
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Ping-Ausgabe zu den drei Kameras (.100: avg 6ms, .104: avg 22ms, .107: Min 39ms, Max 863ms, Mittelwert 466ms).",
+      "fragestellung_kurz": "Einen kritischen Wert aus dem Ping-Screenshot nennen und ein mögliches Problem beschreiben, das aufgrund dieses kritischen Werts auftreten könnte.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            34,
+            37
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift.md",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Kritischer Wert genannt: Sehr hohe Antwortzeit/Latenz und starker Jitter bei Kamera 3 (192.168.178.107) mit Maximum 863 ms bzw. Mittelwert 466 ms (Schwankung 39 ms bis 863 ms) (1 P.).",
+        "Mögliches Problem beschrieben: Verzögerungen, Ruckeln, Bildaussetzer oder Verbindungsabbrüche beim Video-Live-Stream bzw. Paketverlust/Timeouts bei Echtzeitübertragung (2 P.)."
+      ],
+      "typische_fallen": [
+        "Paketverlust angeben (im Screenshot steht bei allen drei Kameras '0% Verlust').",
+        "Keinen konkreten Zahlenwert bzw. keine betroffene IP aus dem Screenshot nennen."
+      ]
+    },
+    {
+      "aufgabe": "3ea",
+      "punkte": 3,
+      "operator": "Benennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Umorganisation und Digitalisierung von Arbeitsplätzen mittels Change Management; englischer Wikipedia-Auszug.",
+      "fragestellung_kurz": "Drei Beispiele aus dem englischen Text benennen, in denen für Unternehmen ein Änderungsmanagement nützlich sein könnte.",
+      "canonical_topics": [
+        "Reading Comprehension and Case Studies",
+        "Prozessmanagement und Geschäftsprozesse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [
+            46,
+            48
+          ]
+        },
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch_2LJ_Conditionals.md",
+          "pages": [
+            7,
+            9
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Drei der vier im Text genannten Beispiele (je 1 P., insg. 3 P.): (1) Umstrukturierung (restructure), (2) Neuausrichtung oder Neudefinition von Ressourcen (redirecting or redefining resources), (3) Aktualisierung oder Verfeinerung von Geschäftsprozessen und Systemen (updating or refining business process and systems), (4) Einführung oder Aktualisierung digitaler Technologie (introducing or updating digital technology)."
+      ],
+      "typische_fallen": [
+        "Frei erfundene Beispiele nennen, die nicht im Text stehen."
+      ]
+    },
+    {
+      "aufgabe": "3eb",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Umstieg der Pulling AG auf ein leistungsfähigeres Warenerfassungssystem (Sofortumstellung vs. befristeter Parallelbetrieb).",
+      "fragestellung_kurz": "Einen generellen Nachteil der Sofortumstellung (Big Bang) gegenüber dem Parallelbetrieb beschreiben.",
+      "canonical_topics": [
+        "Softwarelebenszyklus und Vorgehensmodelle",
+        "Prozessmanagement und Geschäftsprozesse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [
+            26,
+            72,
+            76
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Bei Fehlern, Störungen oder Akzeptanzproblemen im neuen System steht kein laufendes Altsystem als Rückfallebene (Fallback) zur Verfügung, sodass es zu Betriebsausfällen, Lieferverzögerungen oder Datenverlust kommen kann (2 P.)."
+      ],
+      "typische_fallen": [
+        "Nachteile des Parallelbetriebs (doppelte Datenerfassung/hoher Aufwand) statt der Sofortumstellung beschreiben."
+      ]
+    },
+    {
+      "aufgabe": "3ec",
+      "punkte": 4,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Foto eines einfachen Bildschirmarbeitsplatzes (Laptop direkt auf kleinem Tisch, einfacher Stuhl ohne Armlehnen/Höhenverstellung, Kabel auf dem Boden).",
+      "fragestellung_kurz": "Vier Maßnahmen nennen, um den abgebildeten Bildschirmarbeitsplatz ergonomischer zu gestalten.",
+      "canonical_topics": [
+        "Barrierefreies Arbeiten und digitale Barrierefreiheit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [
+            94,
+            95,
+            97
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vier konkrete Maßnahmen (je 1 P., insg. 4 P.), z. B.: (1) Ergonomischer, höhenverstellbarer Bürostuhl mit Rücken- und Armlehnen, (2) größerer/höhenverstellbarer Schreibtisch, (3) externer großer Monitor auf Augenhöhe sowie externe Tastatur und Maus (statt direkt am Laptop zu arbeiten), (4) ordentliche Kabelführung (Stolpergefahr beseitigen) / ausreichende Beleuchtung & Blendfreiheit."
+      ],
+      "typische_fallen": [
+        "Weniger als vier Maßnahmen nennen oder rein softwareseitige Maßnahmen ohne Bezug zum Foto angeben."
+      ]
+    },
+    {
+      "aufgabe": "4a",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        9
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Entwicklung einer Versandsoftware zur Paketkostenberechnung bei der Novo-Sys-Tech OHG.",
+      "fragestellung_kurz": "Zwei Vorteile objektorientierter Programmiersprachen gegenüber prozeduraler Programmiersprachen nennen.",
+      "canonical_topics": [
+        "Objektorientierung",
+        "Programmiersprachen und Übersetzer"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_02_Unternehmenswiki_7_Block.md",
+          "pages": [
+            34,
+            35,
+            36
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Jac_Mitschrift.md",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Zwei Vorteile genannt (je 1 P., insg. 2 P.), z. B.: (1) Höhere Wiederverwendbarkeit von Code (durch Klassen, Vererbung), (2) Bessere Wartbarkeit/Erweiterbarkeit und Kapselung von Daten und Methoden (Modularität, geringere Fehleranfälligkeit bei großen Projekten)."
+      ],
+      "typische_fallen": [
+        "Nur allgemeine Programmierbegriffe nennen, ohne den Vorteil gegenüber prozeduraler Programmierung zu benennen."
+      ]
+    },
+    {
+      "aufgabe": "4ba",
+      "punkte": 5,
+      "operator": "Ergänzen",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [
+        9
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Entwurf der Klasse ShippingCalculator für die Versandsoftware.",
+      "fragestellung_kurz": "UML-Klassendiagramm ergänzen mit Klassenname 'ShippingCalculator', vier privaten Attributen (maxWeight, expressSurcharge, upTo10kg, above10kg, jeweils Datentyp double) bei vorhandener Methode '+ calculateShippingCost(packages: List<Package>): double'.",
+      "canonical_topics": [
+        "UML-Diagramme",
+        "Objektorientierung",
+        "Variablen und Datentypen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Jac_Mitschrift.md",
+          "pages": [
+            3,
+            5
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_02_Unternehmenswiki_7_Block.md",
+          "pages": [
+            35,
+            38
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Klassenname im obersten Fach: ShippingCalculator (1 P.).",
+        "Vier Attribute im mittleren Fach mit korrekter Sichtbarkeit '-' (private) und Datentyp ': double' (je 1 P., insg. 4 P.): - maxWeight: double, - expressSurcharge: double, - upTo10kg: double, - above10kg: double."
+      ],
+      "typische_fallen": [
+        "Sichtbarkeitssymbol '-' (private) weglassen oder '+' schreiben.",
+        "Datentyp ': double' weglassen oder Namen falsch schreiben."
+      ]
+    },
+    {
+      "aufgabe": "4bb",
+      "punkte": 10,
+      "operator": "Berechnen",
+      "aufgabentyp": "code_trace",
+      "klausur_seiten": [
+        10
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Schreibtischtest / Auswertung der Pseudocode-Funktion calculateShippingCost(packages).",
+      "fragestellung_kurz": "Einzelpreise der 3 Pakete und Gesamtpreis für maxWeight=31.5, expressSurcharge=12.95, upTo10kg=6.98, above10kg=13.98, packages=[{3.2, TRUE}, {8.0, FALSE}, {12.0, TRUE}] und Rabatt *0.875 ab 40 EUR berechnen.",
+      "canonical_topics": [
+        "Algorithmus",
+        "Operatoren und Bedingungen",
+        "Schleifen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [
+            19,
+            22,
+            23
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Preis Paket 1 (weight=3.2 <= 10, isExpress=TRUE): 6,98 + 12,95 = 19,93 EUR (2 P.).",
+        "Preis Paket 2 (weight=8.0 <= 10, isExpress=FALSE): 6,98 EUR (2 P.).",
+        "Preis Paket 3 (weight=12.0 > 10, isExpress=TRUE): 13,98 + 12,95 = 26,93 EUR (2 P.).",
+        "Zwischensumme totalCost = 19,93 + 6,98 + 26,93 = 53,84 EUR (>= 40, Rabattbedingung erfüllt) (2 P.).",
+        "Gesamtpreis nach Rabatt: 53,84 * 0,875 = 47,11 EUR (2 P.)."
+      ],
+      "typische_fallen": [
+        "Rabattbedingung 'IF totalCost >= 40 THEN totalCost = totalCost * 0.875' übersehen.",
+        "Express-Zuschlag bei Paket 2 (isExpress: FALSE) fälschlich addieren oder bei Paket 1/3 vergessen."
+      ]
+    },
+    {
+      "aufgabe": "4c",
+      "punkte": 8,
+      "operator": "Ergänzen",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [
+        11
+      ],
+      "loesung_seiten": [],
+      "handlungsfeld_kontext": "Speicherung von Versandinformationen (Artikel und LKW) in einer Datenbank.",
+      "fragestellung_kurz": "ER-Diagramm ergänzen (Artikel vorgegeben, zweite Entität LKW, m:n-Beziehung) für AID, Artikelname, Einzelgewicht, LID, LKW-Kennzeichen, LKW-Typ, Verladezeit, Menge pro Artikel; Primärschlüssel kennzeichnen.",
+      "canonical_topics": [
+        "Datenbankmodellierung und ER-Modell"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [
+            58,
+            59,
+            60,
+            62
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Zweite Entität korrekt benannt (z. B. LKW / Fahrzeug) (1 P.).",
+        "Beziehung (Raute, z. B. 'wird verladen auf' / 'Verladung') zwischen Artikel und LKW mit korrekten Kardinalitäten m:n bzw. 1..* / 0..* (2 P.).",
+        "Attribute der Entität Artikel (AID unterstrichen als PK, Artikelname, Einzelgewicht) und der Entität LKW (LID unterstrichen als PK, LKW-Kennzeichen, LKW-Typ) korrekt zugeordnet und Primärschlüssel gekennzeichnet (3 P.).",
+        "Beziehungsattribute (Verladezeit, Menge) korrekt an der m:n-Beziehung (oder Zwischentabelle) dargestellt (2 P.)."
+      ],
+      "typische_fallen": [
+        "Beziehungsattribute (Verladezeit, Menge) fälschlich direkt an Artikel oder LKW hängen statt an die m:n-Beziehung.",
+        "Primärschlüssel (AID, LID) nicht unterstreichen/kennzeichnen.",
+        "Falsche Kardinalität (z. B. 1:n statt m:n, obwohl Artikel auf mehreren LKW verladen werden und ein LKW mehrere Artikel lädt)."
+      ]
+    }
+  ]
+}

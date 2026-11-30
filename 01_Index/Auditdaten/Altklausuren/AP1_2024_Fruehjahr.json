@@ -1,0 +1,938 @@
+{
+  "schema_version": 1,
+  "exam_id": "AP1_2024_Fruehjahr",
+  "pruefung": "AP1",
+  "jahr": 2024,
+  "termin": "Fruehjahr",
+  "titel": "AP1 Frühjahr 2024 – Einrichten eines IT-gestützten Arbeitsplatzes",
+  "klausur_pdf": "06_Altklausuren/AP1/AP1_2024_Fruehjahr_Aufgaben.pdf",
+  "klausur_sha256": "cca2eeabd4cbb92a16fa6930a50fb0ef4511227da9ee4160c211cb82db3a4cf9",
+  "klausur_seiten_gesamt": 9,
+  "loesung_pdf": "06_Altklausuren/Loesungen/AP1_2024_Fruehjahr_Loesung.pdf",
+  "loesung_sha256": "f50c68622764079190b28a5d82386b2e3b6a2ce41eb94af404e914fa49ca4998",
+  "loesung_seiten_gesamt": 12,
+  "gesamt_punkte": 100,
+  "visual_checked": true,
+  "audit_date": "2026-11-30",
+  "review_paths": {
+    "klausur_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2024_Fruehjahr/klausur",
+    "klausur_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2024_Fruehjahr/klausur_extract.json",
+    "loesung_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2024_Fruehjahr/loesung",
+    "loesung_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2024_Fruehjahr/loesung_extract.json"
+  },
+  "tasks": [
+    {
+      "aufgabe": "1aa",
+      "punkte": 4,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [2],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Als Auszubildender in der IT-Abteilung der KustoFlex GmbH (Kunststoffteilefertigung) werten Sie im Projektteam vier Firmenangebote zur Einrichtung von fünf CAD-Arbeitsplätzen mittels Nutzwertanalyse aus (Unternehmen 3 bietet ausschließlich SaaS an).",
+      "fragestellung_kurz": "Fehlende Gewichtungs-, Punkte- und Summenwerte in der Nutzwertanalyse-Tabelle (Kriterien Grafikkarte 20, RAM 25, Monitor 40, Preis offen; Summe Gewichtung 100) ermitteln und Rangfolge der vier Unternehmen beginnend mit der höchsten Punktzahl angeben.",
+      "canonical_topics": [
+        "Angebotsvergleich und Nutzwertanalyse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "26-29, 53-54"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Aufgabenblatt_mogliche_Losung.md",
+          "pages": "3-4"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Fehlende Gewichtung Preis: 100 - 20 - 25 - 40 = 15 (0,5 P.)",
+        "Fehlende Werte Unternehmen 1 (RAM Punkte = 100 / 25 = 4), Unternehmen 2 (Monitor Punkte = 40 / 40 = 1; Summe Gew. = 40 + 75 + 40 + 60 = 215), Unternehmen 4 (Grafikkarte Punkte = 60 / 20 = 3; Monitor Gew. = 4 * 40 = 160; Summe Gew. = 60 + 75 + 160 + 15 = 310) (2,5 P.)",
+        "Rangfolge beginnend mit höchster Punktzahl: 1. Unternehmen 3 (355 P.), 2. Unternehmen 4 (310 P.), 3. Unternehmen 1 (285 P.), 4. Unternehmen 2 (215 P.) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Ungewichtete Punktesumme (12, 10, 13, 11) statt gewichteter Gesamtpunktzahl für die Rangfolge verwenden",
+        "Beim Rückwärtsrechnen von Punkten auf Gewichtung oder umgekehrt die Gewichtungsfaktoren (20, 25, 40, 15) verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "1ab",
+      "punkte": 2,
+      "operator": "Wählen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [2],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "In einem Meeting zur CAD-Arbeitsplatzbeschaffung bei der KustoFlex GmbH wird neu festgelegt, dass ausschließlich eine On-Premise-Lösung in Frage kommt.",
+      "fragestellung_kurz": "Unter Berücksichtigung des Meeting-Beschlusses (nur On-Premise) das Unternehmen aus der Nutzwertanalyse auswählen, das den Auftrag erhalten sollte.",
+      "canonical_topics": [
+        "Angebotsvergleich und Nutzwertanalyse",
+        "IT-Servicearten und Service-Management"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "26-29, 54"
+        },
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md",
+          "pages": "31-34"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Auswahl von Unternehmen 4 (1 P.)",
+        "Begründung: Unternehmen 3 (Platz 1) bietet ausschließlich eine SaaS-Lösung an und fällt durch die On-Premise-Vorgabe heraus; Unternehmen 4 hat unter den verbleibenden Anbietern die höchste Punktzahl (310 P.) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Unreflektiert Unternehmen 3 wählen, weil es in Aufgabe 1aa auf Platz 1 lag",
+        "SaaS und On-Premise verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "1b",
+      "punkte": 7,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [2],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Das ausgewählte Unternehmen legt für die fünf CAD-Arbeitsplätze ein Angebot vor (Monitor 450 EUR, PC 720 EUR, Softwareleasing 50 EUR/Monat/Arbeitsplatz, Wartungspauschale 1.200 EUR/Jahr für alle Geräte, 5 % Rabatt auf PC und Monitor).",
+      "fragestellung_kurz": "Laufende Kosten pro Monat für alle fünf CAD-Arbeitsplätze berechnen (Nutzungsdauer Monitore 4 Jahre, PCs 3 Jahre) inklusive vollständigem Rechenweg.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen",
+        "Bezugskalkulation und Verkaufskalkulation"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": "16-18"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "30-39"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Monitore inkl. 5 % Rabatt für 5 Arbeitsplätze: 5 * 450 EUR * 0,95 = 2.137,50 EUR; monatlich über 4 Jahre (48 Monate): 2.137,50 EUR / 48 ≈ 44,53 EUR (2 P.)",
+        "PCs inkl. 5 % Rabatt für 5 Arbeitsplätze: 5 * 720 EUR * 0,95 = 3.420,00 EUR; monatlich über 3 Jahre (36 Monate): 3.420,00 EUR / 36 = 95,00 EUR (2 P.)",
+        "Wartungspauschale monatlich (für alle Geräte): 1.200,00 EUR / 12 = 100,00 EUR (1 P.)",
+        "Softwareleasing monatlich (5 Arbeitsplätze): 5 * 50,00 EUR = 250,00 EUR (1 P.)",
+        "Gesamtkosten pro Monat: 44,53 EUR + 95,00 EUR + 100,00 EUR + 250,00 EUR = 489,53 EUR (1 P.)"
+      ],
+      "typische_fallen": [
+        "Anzahl der 5 Arbeitsplätze bei Monitor, PC oder Softwareleasing vergessen oder fälschlicherweise die Wartungspauschale mit 5 multiplizieren",
+        "5 % Rabatt falsch abziehen oder auf Wartungspauschale/Softwareleasing anwenden",
+        "Nutzungsdauer in Jahren statt in Monaten (48 bzw. 36 Monate) teilen"
+      ]
+    },
+    {
+      "aufgabe": "1c",
+      "punkte": 4,
+      "operator": "Zuordnen",
+      "aufgabentyp": "zuordnung",
+      "klausur_seiten": [3],
+      "loesung_seiten": [6],
+      "handlungsfeld_kontext": "Nach Beschaffung und Lieferung sollen die Büros der KustoFlex GmbH vor Ort eingerichtet werden; dazu müssen Monitoranschlüsse identifiziert werden.",
+      "fragestellung_kurz": "Die vier Anschlussbezeichnungen HDMI, USB-C, DVI und DisplayPort (DP) den vier abgebildeten Buchsen-/Steckersymbolen (1 bis 4) zuordnen.",
+      "canonical_topics": [
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": "8"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "HDMI: Abbildung 3 (1 P.)",
+        "USB-C: Abbildung 4 (1 P.)",
+        "DVI: Abbildung 1 (1 P.)",
+        "DisplayPort (DP): Abbildung 2 (1 P.)"
+      ],
+      "typische_fallen": [
+        "HDMI (beidseitig abgeschrägt, Abb. 3) und DisplayPort (einseitig abgeschrägt, Abb. 2) verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "1d",
+      "punkte": 2,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [3],
+      "loesung_seiten": [6],
+      "handlungsfeld_kontext": "Die Monitore wurden am 1. September 2023 bestellt; es gibt keine Auftragsbestätigung, die Lieferung erfolgte am 7. Oktober 2023 und die Rechnung ging am 9. Oktober 2023 ein.",
+      "fragestellung_kurz": "Erläutern, zu welchem Zeitpunkt der Kaufvertrag zustande gekommen ist, und die Entscheidung rechtlich begründen.",
+      "canonical_topics": [
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "1-3"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Zusammenfassung_260120_080521.md",
+          "pages": "2-4"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Zeitpunkt: Mit der Lieferung am 07.10.2023 (1 P.)",
+        "Begründung: Ein Kaufvertrag kommt durch zwei übereinstimmende Willenserklärungen (Antrag und Annahme) zustande; die Bestellung am 01.09.2023 war der Antrag, die Lieferung am 07.10.2023 die Annahme durch konkludentes (schlüssiges) Handeln (1 P.)"
+      ],
+      "typische_fallen": [
+        "Bestelldatum (01.09.2023) oder Rechnungsdatum (09.10.2023) als Vertragsabschluss angeben",
+        "Konkludentes Handeln bzw. die zwei übereinstimmenden Willenserklärungen nicht benennen"
+      ]
+    },
+    {
+      "aufgabe": "1e",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [3],
+      "loesung_seiten": [6],
+      "handlungsfeld_kontext": "Im Rahmen der Beschaffung der CAD-Monitore werden vertragliche Regelungen betrachtet.",
+      "fragestellung_kurz": "Drei mögliche Inhalte nennen, die durch einen Kaufvertrag geregelt sind (in Abgrenzung zu juristischen Bestandteilen wie Willenserklärungen).",
+      "canonical_topics": [
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "1-3, 7-12"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Zusammenfassung_260120_080521.md",
+          "pages": "2-4"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je gültigem Vertragsinhalt 1 P. (max. 3 P.), z. B.: Beschreibung des Gegenstands/der Dienstleistung bzw. Art und Güte der Ware (1 P.)",
+        "Menge und Kaufpreis (1 P.)",
+        "Liefer- oder Leistungsbedingungen, Zahlungsbedingungen, Gewährleistung, Rückgaberecht oder Eigentumsvorbehalt (1 P.)"
+      ],
+      "typische_fallen": [
+        "Juristische Entstehungsmerkmale (Antrag, Annahme, Willenserklärungen, Geschäftsfähigkeit) statt konkreter Vertragsinhalte nennen"
+      ]
+    },
+    {
+      "aufgabe": "1fa",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [3],
+      "loesung_seiten": [6],
+      "handlungsfeld_kontext": "Die ordnungsgemäße Abwicklung des Kaufvertrages bei der Hardwarebeschaffung ist der KustoFlex GmbH sehr wichtig.",
+      "fragestellung_kurz": "Zwei mögliche Kaufvertragsstörungen nennen.",
+      "canonical_topics": [
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "7-12"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Zusammenfassung_260120_080521.md",
+          "pages": "2-4"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je genannter Kaufvertragsstörung 1 P. (max. 2 P.), z. B. Lieferverzug (1 P.)",
+        "Sachmangel (mangelhafte Lieferung), Zahlungsverzug, Annahmeverzug oder Rechtsmangel (1 P.)"
+      ],
+      "typische_fallen": [
+        "Allgemeine Projektprobleme statt rechtlich definierter Kaufvertragsstörungen (Leistungsstörungen) nennen"
+      ]
+    },
+    {
+      "aufgabe": "1fb",
+      "punkte": 2,
+      "operator": "Angeben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [3],
+      "loesung_seiten": [6],
+      "handlungsfeld_kontext": "Zur Absicherung der Beschaffung soll der Kunde präventive Maßnahmen gegen die zuvor genannten Kaufvertragsstörungen ergreifen.",
+      "fragestellung_kurz": "Für jede der beiden in 1fa genannten Kaufvertragsstörungen eine Maßnahme angeben, mit der der Kunde diese Störung vermeiden kann.",
+      "canonical_topics": [
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "7-12"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Passende Maßnahme zu Störung 1 (1 P.), z. B. bei Lieferverzug: Fixtermin/klare Lieferbedingungen vereinbaren, Vertragsstrafe oder zuverlässigen Lieferanten wählen",
+        "Passende Maßnahme zu Störung 2 (1 P.), z. B. bei Sachmangel: eindeutige Leistungsbeschreibung/Gewährleistungsbedingungen festlegen und Wareneingangskontrolle durchführen (oder bei Zahlungsverzug: Zahlungsbedingungen/Skonto klar vereinbaren und Fristen überwachen)"
+      ],
+      "typische_fallen": [
+        "Maßnahmen nennen, die nicht zu den selbst in 1fa genannten Störungen passen oder erst nach Eintritt der Störung greifen (z. B. nur Mahnung statt Vermeidung)"
+      ]
+    },
+    {
+      "aufgabe": "2a",
+      "punkte": 4,
+      "operator": "Interpretieren",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [4],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Nach der Konfiguration des CAD-Arbeitsplatzes prüfen Sie die Netzwerkeinstellungen und betrachten die grüne LED rechts oben an der RJ45-Netzwerkbuchse des PCs (Bild 1).",
+      "fragestellung_kurz": "Die beiden LED-Zustände „LED leuchtet durchgehend“ und „LED blinkt unregelmäßig“ hinsichtlich der Netzwerkfunktionalität des PCs interpretieren.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "1, 22-24"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "LED leuchtet durchgehend: Es besteht eine physische/stabile Netzwerkverbindung (Link), Datenverkehr ist grundsätzlich möglich (2 P.)",
+        "LED blinkt unregelmäßig: Es findet aktuell eine aktive Datenübertragung (Aktivität/Traffic) über die Netzwerkverbindung statt (2 P.)"
+      ],
+      "typische_fallen": [
+        "Unregelmäßiges Blinken fälschlicherweise als Verbindungsfehler oder Wackelkontakt interpretieren"
+      ]
+    },
+    {
+      "aufgabe": "2b",
+      "punkte": 4,
+      "operator": "Zuordnen",
+      "aufgabentyp": "zuordnung",
+      "klausur_seiten": [4],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Sie führen auf dem CAD-PC `ipconfig /all` aus (Physische Adresse `50-1A-C5-F2-38-B7`, DHCP `Ja`, Verbindungslokale IPv6 `fe80::521a:c5ff:fef2:38b7%5`, IPv4 `192.168.0.52`, Subnetzmaske `255.255.255.0`).",
+      "fragestellung_kurz": "Die OSI-Schichten 7, 3, 2 und 1 (Schicht 4 Transport / TCP vorgegeben) auf Deutsch oder Englisch benennen und die Begriffe DHCP, Verbindungslokale IPv6-Adresse, Physische Adresse und Buchse mit LED korrekt zuordnen.",
+      "canonical_topics": [
+        "OSI-Schichtenmodell"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "23-25, 35"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift.md",
+          "pages": "13"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Schicht 7: Anwendung (Application) -> DHCP (1 P.)",
+        "Schicht 3: Vermittlung (Network) -> Verbindungslokale IPv6-Adresse (1 P.)",
+        "Schicht 2: Sicherung (Data Link) -> Physische Adresse (1 P.)",
+        "Schicht 1: Bitübertragung (Physical) -> Buchse mit LED (1 P.)"
+      ],
+      "typische_fallen": [
+        "Schicht 2 (Sicherung/MAC) und Schicht 3 (Vermittlung/IP) vertauschen",
+        "DHCP der Vermittlungs- oder Transportschicht statt der Anwendungsschicht (Layer 7) zuordnen"
+      ]
+    },
+    {
+      "aufgabe": "2c",
+      "punkte": 5,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [5],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Sie analysieren die in `ipconfig /all` angezeigte verbindungslokale IPv6-Adresse `fe80::521a:c5ff:fef2:38b7`.",
+      "fragestellung_kurz": "Für `fe80::521a:c5ff:fef2:38b7` die Länge in Bits, die ungekürzte Hexadezimaldarstellung, die Präfixlänge und den Interface-Identifier nennen.",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "38-43"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Länge der IPv6-Adresse in Bits: 128 Bits (1 P.)",
+        "Ungekürzte Darstellung in Hexadezimalschreibweise: `fe80:0000:0000:0000:521a:c5ff:fef2:38b7` (2 P.)",
+        "Präfixlänge: 64 Bit (1 P.)",
+        "Interface-Identifier: `521a:c5ff:fef2:38b7` (1 P.)"
+      ],
+      "typische_fallen": [
+        "Bei der ungekürzten Darstellung zu wenige oder zu viele `0000`-Blöcke einsetzen (insgesamt müssen es 8 Blöcke à 4 Hex-Zeichen sein)",
+        "Verbindungslokales Präfix `fe80::/64` nicht kennen (oft fälschlich `/10` oder `/16` statt `/64` als Präfixlänge angegeben)"
+      ]
+    },
+    {
+      "aufgabe": "2d",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [5],
+      "loesung_seiten": [7],
+      "handlungsfeld_kontext": "Anhand der `ipconfig /all`-Ausgabe (Abb. 1) prüfen Sie, welche Konfigurationsdaten über DHCP bezogen wurden.",
+      "fragestellung_kurz": "Unter Bezugnahme auf Abb. 1 die Informationen nennen, die der DHCP-Server dem Client zur Verfügung stellt.",
+      "canonical_topics": [
+        "IPv4-Adressierung und Subnetting",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "36"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": "1, 4"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "IPv4-Adresse (`192.168.0.52`) (1 P.)",
+        "Subnetzmaske (`255.255.255.0`) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Physische Adresse (MAC) oder verbindungslokale IPv6-Adresse (`fe80::...`) nennen, obwohl diese nicht vom DHCP-Server vergeben werden"
+      ]
+    },
+    {
+      "aufgabe": "2e",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [5],
+      "loesung_seiten": [7],
+      "handlungsfeld_kontext": "Mit `arp -a` erhalten Sie für die Schnittstelle `192.168.0.52` den dynamischen Eintrag `192.168.0.1` -> `d4-3f-cb-8c-37-8b` (Abb. 2).",
+      "fragestellung_kurz": "Anhand des Beispiels in Abb. 2 die grundlegende Aufgabe des Address Resolution Protocol (ARP) bei der Netzwerkkommunikation in einem LAN erläutern.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "15, 19, 25"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "ARP ermittelt zu einer bekannten IPv4-Adresse (hier `192.168.0.1`) die zugehörige physische Adresse / MAC-Adresse (hier `d4-3f-cb-8c-37-8b`) im lokalen Netzwerk (LAN) (2 P.)",
+        "Bezug zum Beispiel: Der eigene PC (`192.168.0.52`) speichert diese Zuordnung dynamisch im ARP-Cache, um Ethernet-Frames direkt an die Ziel-MAC-Adresse senden zu können (1 P.)"
+      ],
+      "typische_fallen": [
+        "ARP mit DNS (Namensauflösung Domainname -> IP) oder DHCP (IP-Vergabe) verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "2f",
+      "punkte": 2,
+      "operator": "Angeben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [7],
+      "handlungsfeld_kontext": "Sie möchten die Erreichbarkeit der in `arp -a` gezeigten Internetadresse (`192.168.0.1`) von Ihrem PC aus testen.",
+      "fragestellung_kurz": "Einen geeigneten Kommandozeilenbefehl angeben, um von Ihrem PC aus die Erreichbarkeit der Adresse `192.168.0.1` zu prüfen.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "34-37"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Befehl `ping 192.168.0.1` (alternativ `tracert 192.168.0.1`, `traceroute 192.168.0.1` oder `hping3 192.168.0.1`) (2 P.)"
+      ],
+      "typische_fallen": [
+        "Nur `ping` ohne Ziel-IP-Adresse `192.168.0.1` angeben oder ungeeignete Befehle wie `ipconfig` / `nslookup` nennen"
+      ]
+    },
+    {
+      "aufgabe": "2g",
+      "punkte": 4,
+      "operator": "Zuordnen",
+      "aufgabentyp": "zuordnung",
+      "klausur_seiten": [6],
+      "loesung_seiten": [7],
+      "handlungsfeld_kontext": "Aus den Ausgaben von `ipconfig /all` (Abb. 1) und `arp -a` (Abb. 2) liegen die Adressdaten Ihres PCs und des weiteren PCs im Netzwerk vor.",
+      "fragestellung_kurz": "In der Kommunikationsskizze „Eigener PC“ und „Weiterer PC in Netzwerk“ jeweils die zugehörige IP-Adresse und Physische Adresse korrekt zuordnen.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "IPv4-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "15, 25"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": "5"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Eigener PC – IP-Adresse: `192.168.0.52` (1 P.)",
+        "Eigener PC – Physische Adresse: `50-1A-C5-F2-38-B7` (1 P.)",
+        "Weiterer PC im Netzwerk – IP-Adresse: `192.168.0.1` (1 P.)",
+        "Weiterer PC im Netzwerk – Physische Adresse: `d4-3f-cb-8c-37-8b` (1 P.)"
+      ],
+      "typische_fallen": [
+        "Die Adressen von eigenem PC und weiterem PC vertauschen"
+      ]
+    },
+    {
+      "aufgabe": "3a",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [8],
+      "handlungsfeld_kontext": "Ein Kunde sendet der KustoFlex GmbH Bauteildaten im Ihnen unbekannten PLY-Format; Sie müssen Informationen über Dateiformat und Aufbau recherchieren.",
+      "fragestellung_kurz": "Drei Möglichkeiten nennen, um Informationen über das unbekannte Dateiformat PLY zu erhalten.",
+      "canonical_topics": [
+        "Datenherkunft und Informationsbeschaffung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": "99-100"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je geeigneter Informationsquelle 1 P. (max. 3 P.), z. B.: Recherche über Online-Suchmaschinen / Fachwebsites (1 P.)",
+        "Befragung von erfahrenen Kollegen / Rückfrage beim Kunden (1 P.)",
+        "Fachliteratur, Herstellerangaben/Spezifikationen, Entwicklerforen oder KI-Chatbots (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur eine Quelle in drei Varianten umformulieren (z. B. Google, Bing, DuckDuckGo)"
+      ]
+    },
+    {
+      "aufgabe": "3b",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [8],
+      "handlungsfeld_kontext": "Das Polygon File Format (PLY) speichert 3D-Daten, das betriebseigene CAD-System der KustoFlex GmbH benötigt jedoch das OBJ- oder STL-Format.",
+      "fragestellung_kurz": "Eine Möglichkeit nennen, wie die PLY-Kundendaten dennoch im betriebseigenen CAD-System (welches OBJ oder STL benötigt) verwendet werden können.",
+      "canonical_topics": [
+        "Datenherkunft und Informationsbeschaffung",
+        "Programm und Software"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": "99-100"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Verwendung eines Dateikonverters (oder Import über ein anderes CAD-Programm mit Export als OBJ/STL, bzw. CAD-Plugin oder Konvertierungsskript) zur Umwandlung von PLY in OBJ oder STL (2 P.)"
+      ],
+      "typische_fallen": [
+        "Nur „Datei umbenennen“ (`.ply` in `.stl` ändern) vorschlagen, was das interne Datenformat nicht konvertiert"
+      ]
+    },
+    {
+      "aufgabe": "3c",
+      "punkte": 4,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [8],
+      "handlungsfeld_kontext": "Eine PLY-Datei kann wahlweise im ASCII-Format oder als Binärdatei gespeichert werden.",
+      "fragestellung_kurz": "Den Unterschied zwischen einer Datei im ASCII-Format und einer Datei im Binärformat erläutern.",
+      "canonical_topics": [
+        "Zeichencodierung und ASCII",
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": "2"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "2, 27"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "ASCII-Format: Speichert Daten als lesbare Textzeichen (ASCII-Zeichen); kann im Texteditor geöffnet/manuell bearbeitet werden, benötigt aber deutlich mehr Speicherplatz (2 P.)",
+        "Binärformat: Speichert Daten direkt als Bitfolgen (0 und 1 / maschinenlesbare Rohdaten); deutlich kompakter und schneller zu verarbeiten, aber nur mit speziellen Programmen lesbar (2 P.)"
+      ],
+      "typische_fallen": [
+        "Nur einen Aspekt (z. B. Dateigröße) nennen ohne auf Lesbarkeit bzw. Datendarstellung einzugehen"
+      ]
+    },
+    {
+      "aufgabe": "3da",
+      "punkte": 3,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [7],
+      "loesung_seiten": [8],
+      "handlungsfeld_kontext": "In einer PLY-Datei sind 3.840 Punkte gespeichert; jeder Punkt besteht aus x-, y- und z-Koordinate (jeweils 32-Bit-Float), Header und Farbcodierungen bleiben unberücksichtigt.",
+      "fragestellung_kurz": "Speicherbedarf in Kibibyte (KiB) für 3.840 Punkte mit je drei 32-Bit-Float-Koordinaten berechnen.",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": "4-5"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "6-9"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Speicherbedarf pro Punkt: 3 Koordinaten * 32 Bit = 96 Bit = 12 Byte (1 P.)",
+        "Gesamtspeicherbedarf in Byte: 3.840 Punkte * 12 Byte = 46.080 Byte (1 P.)",
+        "Umrechnung in Kibibyte (KiB): 46.080 Byte / 1.024 = 45 KiB (1 P.)"
+      ],
+      "typische_fallen": [
+        "Durch 1.000 (Kilobyte kB) statt durch 1.024 (Kibibyte KiB) teilen",
+        "Umrechnung von Bit in Byte (durch 8 teilen) vergessen"
+      ]
+    },
+    {
+      "aufgabe": "3db",
+      "punkte": 2,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [7],
+      "loesung_seiten": [8],
+      "handlungsfeld_kontext": "Zusätzlich zu den Koordinaten soll jeder Punkt der PLY-Datei im RGB-Farbraum mit je 8 Bit pro Farbkanal codiert werden.",
+      "fragestellung_kurz": "Berechnen, wie viele verschiedene Farben sich im RGB-Farbraum mit je 8 Bit pro Farbkanal darstellen lassen.",
+      "canonical_topics": [
+        "Binärzahlen",
+        "SI- und IEC-Dateneinheiten"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": "2-4"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": "2-3"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "3 Farbkanäle (R, G, B) mit je 2^8 = 256 Zuständen (1 P.)",
+        "Gesamtanzahl Farben: 256 * 256 * 256 = 2^24 = 16.777.216 Farben (1 P.)"
+      ],
+      "typische_fallen": [
+        "Die Kanalanzahlen addieren (256 + 256 + 256 = 768) statt multiplizieren"
+      ]
+    },
+    {
+      "aufgabe": "3dc",
+      "punkte": 3,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [7],
+      "loesung_seiten": [10],
+      "handlungsfeld_kontext": "Die 3D-Punkte (12 Byte pro Punkt aus 3da) werden um die RGB-Farbwerte (3 * 8 Bit) erweitert.",
+      "fragestellung_kurz": "Berechnen, wie viel Prozent Speicher pro Bildpunkt zusätzlich benötigt werden, um die RGB-Farbwerte (je 8 Bit pro Kanal) zu speichern.",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": "4-5"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Zusätzlicher Speicherbedarf für RGB pro Punkt: 3 * 8 Bit = 24 Bit = 3 Byte (1 P.)",
+        "Basis-Speicherbedarf pro Punkt aus 3da: 12 Byte (1 P.)",
+        "Prozentualer Mehrbedarf: (3 Byte / 12 Byte) * 100 % = 25 % (1 P.)"
+      ],
+      "typische_fallen": [
+        "Durch den neuen Gesamtwert (15 Byte) statt durch den ursprünglichen Speicherbedarf (12 Byte) teilen"
+      ]
+    },
+    {
+      "aufgabe": "3e",
+      "punkte": 4,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [7],
+      "loesung_seiten": [10],
+      "handlungsfeld_kontext": "Für einen CAD-Rechner soll ein Netzteil (400 W bis 1.200 W in 50-W-Schritten) anhand einer Komponentenliste (Mainboard 20 W, CPU 172 W, CPU-Lüfter 12 W, 4x RAM je 5 W, GPU 310 W, 2x M.2 SSD je 5 W, 2x Gehäuselüfter je 8 W) plus 10 % Puffer ausgewählt werden.",
+      "fragestellung_kurz": "Ermittelte Leistungsaufnahme aller Komponenten inklusive 10 % Puffer berechnen und das passende Netzteil (400 W–1.200 W in 50-W-Schritten) benennen.",
+      "canonical_topics": [
+        "Netzteil",
+        "Elektrische Leistung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/It_Elektro_Wild_01_AB_Ladung_Q.md",
+          "pages": "22-25, 50-51"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/It_Elektro_Wild_Zusammenfassung.md",
+          "pages": "3"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Summe Komponentenleistung: 20 + 172 + 12 + (4 * 5) + 310 + (2 * 5) + (2 * 8) = 560 W (2 P.)",
+        "Leistungsaufnahme inkl. 10 % Puffer: 560 W * 1,1 = 616 W (1 P.)",
+        "Ausgewähltes Netzteil (nächster 50-W-Schritt >= 616 W): 650-W-Netzteil (1 P.)"
+      ],
+      "typische_fallen": [
+        "Spalte „Anzahl“ bei Arbeitsspeicher (4), M.2 SSD (2) oder Gehäuselüfter (2) übersehen",
+        "Auf 600 W abrunden statt auf das nächstgrößere Netzteil (650 W) aufzurunden"
+      ]
+    },
+    {
+      "aufgabe": "3f",
+      "punkte": 3,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [7],
+      "loesung_seiten": [10],
+      "handlungsfeld_kontext": "Der CAD-PC läuft an 200 Arbeitstagen je 9 Stunden mit einem Netzteil-Wirkungsgrad von 90 % und einer durchschnittlichen Auslastung von 50 % bei einem Strompreis von 0,40 EUR/kWh (Fallback 750 W).",
+      "fragestellung_kurz": "Stromkosten (pro Jahr) bei 200 Arbeitstagen à 9 Stunden, 90 % Wirkungsgrad, 50 % Auslastung und 0,40 EUR/kWh berechnen (mit dem 650-W-Netzteil aus 3e).",
+      "canonical_topics": [
+        "Netzteil-Wirkungsgrad und 80 PLUS",
+        "Elektrische Arbeit und Energiekosten"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/It_Elektro_Wild_01_AB_Ladung_Q.md",
+          "pages": "34-43, 52-55"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/It_Elektro_Wild_Zusammenfassung.md",
+          "pages": "5-8"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Aufgenommene Leistung (P_zu): 650 W * 0,50 / 0,90 = 361,11... W (1 P.)",
+        "Jährlicher Energieverbrauch: 361,11... W * 200 * 9 h = 650.000 Wh = 650 kWh (1 P.)",
+        "Stromkosten pro Jahr: 650 kWh * 0,40 EUR/kWh = 260,00 EUR (bei Fallback 750 W: 750 kWh -> 300,00 EUR) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Mit dem Wirkungsgrad 0,90 multiplizieren statt durch 0,90 zu teilen (P_zu = P_ab / eta)",
+        "Umrechnung von Wh in kWh (durch 1.000 teilen) vergessen"
+      ]
+    },
+    {
+      "aufgabe": "4a",
+      "punkte": 6,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [8],
+      "loesung_seiten": [9],
+      "handlungsfeld_kontext": "Der neue Mitarbeiter Herr Müller bearbeitet vertrauliche CAD-Konstruktionszeichnungen auf einem Firmenlaptop auch während Fahrten mit Bus und Bahn sowie an öffentlichen Plätzen.",
+      "fragestellung_kurz": "Drei geeignete Maßnahmen oder Verhaltensweisen zur Gewährleistung der Geheimhaltung im öffentlichen Raum nennen und jeweils eine mögliche Folge der Nichtbeachtung in der Tabelle angeben.",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Mobile Sicherheit",
+        "Datenschutz und Rollen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "40-42, 70, 83"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Maßnahme 1 + passende Folge (2 P.), z. B. Festplatten-/Datenverschlüsselung -> Unberechtigte können bei Verlust/Diebstahl Daten einsehen",
+        "Maßnahme 2 + passende Folge (2 P.), z. B. Physische Sicherung / Laptop nie unbeaufsichtigt lassen bzw. Bildschirmsperre aktivieren -> Entwendung oder unbefugter Zugriff durch Dritte",
+        "Maßnahme 3 + passende Folge (2 P.), z. B. Öffentliche WLANs meiden / VPN nutzen / kein lautes Telefonieren über Interna -> Abfangen sensibler Daten (MitM) oder Mithören durch Unbefugte"
+      ],
+      "typische_fallen": [
+        "Das vorgegebene Beispiel („Nutzung einer Blickschutzfolie“) wiederholen",
+        "Maßnahme nennen, aber die zugehörige Folge der Nichtbeachtung auslassen oder unpassend zuordnen"
+      ]
+    },
+    {
+      "aufgabe": "4b",
+      "punkte": 2,
+      "operator": "Erklären",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [8],
+      "loesung_seiten": [9],
+      "handlungsfeld_kontext": "Herr Müller sichert seine Daten möglichst auf dem Server der KustoFlex GmbH über VPN.",
+      "fragestellung_kurz": "Die Funktionalität des Begriffs VPN (Virtual Private Network) erklären.",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "8-16, 40-42"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Netzplan_251022_160116.md",
+          "pages": "1-2"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Ein VPN stellt eine sichere, verschlüsselte Verbindung (Tunnel) zwischen einem Endgerät und einem entfernten (Firmen-)Netzwerk über ein öffentliches/unsicheres Netz (Internet) her (1 P.)",
+        "Dadurch werden Daten vertraulich und integritätsgeschützt übertragen, als befände sich das Gerät direkt im Firmennetz (1 P.)"
+      ],
+      "typische_fallen": [
+        "VPN nur mit „Anonymisierung im Internet“ erklären statt auf die verschlüsselte Tunnelverbindung ins Firmennetz einzugehen"
+      ]
+    },
+    {
+      "aufgabe": "4c",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [8],
+      "loesung_seiten": [9],
+      "handlungsfeld_kontext": "Da im Außendienst nicht immer stabiles Internet verfügbar ist, sind laut Sicherheitsrichtlinie Tagesvollsicherungen auf mehreren nummerierten externen Festplatten vorgesehen.",
+      "fragestellung_kurz": "Drei Punkte nennen, die bei der zuverlässigen Datensicherung lokal gespeicherter Daten auf mehreren nummerierten externen Festplatten unter Berücksichtigung der Datensicherheit zu beachten sind.",
+      "canonical_topics": [
+        "Backup und Datensicherung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "93-99"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": "10"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je treffendem Datensicherheits-/Backup-Punkt 1 P. (max. 3 P.), z. B.: Datenträger vollständig verschlüsseln und mit Passwort schützen (1 P.)",
+        "Festplatten räumlich getrennt vom Laptop aufbewahren (nicht zusammen in derselben Laptoptasche transportieren/lagern) (1 P.)",
+        "Festplatten in festgelegter Reihenfolge rotierend verwenden (z. B. Generationenprinzip/GVS) sowie nur freigegebene Datenträger nutzen und Rücksicherung testen (1 P.)"
+      ],
+      "typische_fallen": [
+        "Aspekte der physischen Trennung oder Verschlüsselung der externen Backup-Medien vergessen"
+      ]
+    },
+    {
+      "aufgabe": "4da",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [9],
+      "loesung_seiten": [12],
+      "handlungsfeld_kontext": "Sie informieren Herrn Müller über „Malware“ als Oberbegriff für Schadsoftware.",
+      "fragestellung_kurz": "Drei Arten von Malware nennen.",
+      "canonical_topics": [
+        "Malware und Angriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "5-7, 87-92"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": "1-2, 5-7"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je gültiger Malware-Art 1 P. (max. 3 P.), z. B.: Virus (1 P.)",
+        "Wurm (1 P.)",
+        "Trojaner, Ransomware, Spyware, Adware, Keylogger, Rootkit oder Backdoor (1 P.)"
+      ],
+      "typische_fallen": [
+        "Angriffsmethoden wie Phishing oder DDoS als Malware-Art statt als Angriffsvektor/Angriffsform nennen"
+      ]
+    },
+    {
+      "aufgabe": "4db",
+      "punkte": 3,
+      "operator": "Zuweisen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [9],
+      "loesung_seiten": [12],
+      "handlungsfeld_kontext": "Im Anschluss an die Aufzählung der Malware-Arten sollen deren spezifische Funktionsweisen für Herrn Müller abgegrenzt werden.",
+      "fragestellung_kurz": "Den drei in Aufgabe 4da genannten Malware-Arten jeweils ein spezifisches Merkmal zuweisen.",
+      "canonical_topics": [
+        "Malware und Angriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "87-92"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Netzplan_251022_160116.md",
+          "pages": "2-4"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Spezifisches Merkmal zu Art 1 (1 P.), z. B. Virus: hängt sich an Wirtsdateien/Programme an und verbreitet sich bei Ausführung",
+        "Spezifisches Merkmal zu Art 2 (1 P.), z. B. Wurm: verbreitet sich selbstständig über Netzwerke/Sicherheitslücken ohne Benutzerinteraktion",
+        "Spezifisches Merkmal zu Art 3 (1 P.), z. B. Trojaner: tarnt sich als nützliche Software und führt versteckte Schadfunktionen aus (oder Ransomware: verschlüsselt Daten und fordert Lösegeld)"
+      ],
+      "typische_fallen": [
+        "Unspezifische Aussagen wie „richtet Schaden an“ statt des charakteristischen Unterscheidungsmerkmals angeben"
+      ]
+    },
+    {
+      "aufgabe": "4e",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [9],
+      "loesung_seiten": [11],
+      "handlungsfeld_kontext": "Auf dem Laptop von Herrn Müller ist bereits eine Antivirensoftware installiert.",
+      "fragestellung_kurz": "Drei weitere organisatorische oder technische Empfehlungen erläutern, wie man sich vor Malware schützen kann.",
+      "canonical_topics": [
+        "Malware und Angriffe",
+        "IT-Sicherheit Grundlagen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "6-7, 87-92"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift.md",
+          "pages": "5, 12"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Empfehlung 1 mit Erläuterung (1 P.), z. B. Regelmäßige Installation freigegebener Updates (Betriebssystem/Software), um Sicherheitslücken zu schließen",
+        "Empfehlung 2 mit Erläuterung (1 P.), z. B. Sensibler Umgang mit externen E-Mails (Anhänge/Links nicht unbedacht öffnen, Absender prüfen)",
+        "Empfehlung 3 mit Erläuterung (1 P.), z. B. Eingeschränkte Benutzerrechte im Alltag nutzen (keine Adminrechte), keine unbekannten USB-Sticks verwenden, Firewall/Sandboxing/Backups nutzen"
+      ],
+      "typische_fallen": [
+        "Antivirensoftware erneut nennen (war bereits in der Aufgabenstellung vorgegeben)",
+        "Nur Stichworte ohne Erläuterung schreiben (Operator ist „Erläutern“)"
+      ]
+    },
+    {
+      "aufgabe": "4f",
+      "punkte": 6,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [9],
+      "loesung_seiten": [11],
+      "handlungsfeld_kontext": "Um Herrn Müller den Zeitaufwand beim Hochladen lokaler Daten zu verdeutlichen, soll die Übertragungsdauer für 1 GiB auf Basis eines Speedtests (Download 75,78 Mbps, Upload 50,02 Mbps) berechnet werden.",
+      "fragestellung_kurz": "Übertragungsdauer für das Abspeichern (Upload) von 1 GiB bei 50,02 Mbps Upload-Geschwindigkeit mit Rechenweg berechnen, auf volle Sekunden aufrunden und in Minuten und Sekunden angeben.",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": "6-9"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": "4-5"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Korrekte Wahl der Upload-Geschwindigkeit: 50,02 Mbps = 50.020.000 bit/s (1 P.)",
+        "Umrechnung der Dateigröße 1 GiB in Bit: 1 * 1.024^3 * 8 = 8.589.934.592 Bit (bzw. gerundet 8.590.000.000 Bit) (2 P.)",
+        "Berechnung der Dauer: 8.589.934.592 Bit / 50.020.000 bit/s = 171,73... Sekunden (1 P.)",
+        "Aufrunden auf volle Sekunden: 172 Sekunden (1 P.)",
+        "Umrechnung in Minuten und Sekunden: 2 Minuten und 52 Sekunden (1 P.)"
+      ],
+      "typische_fallen": [
+        "Download-Rate (75,78 Mbps) statt Upload-Rate (50,02 Mbps) verwenden",
+        "1 GiB dezimal (10^9) statt binär (2^30 = 1.024^3) umrechnen oder Faktor 8 (Byte -> Bit) vergessen",
+        "Ergebnis kaufmännisch abrunden oder nicht in Minuten und Sekunden umrechnen"
+      ]
+    }
+  ]
+}

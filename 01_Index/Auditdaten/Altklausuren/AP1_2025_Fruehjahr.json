@@ -1,0 +1,1003 @@
+{
+  "schema_version": 1,
+  "exam_id": "AP1_2025_Fruehjahr",
+  "pruefung": "AP1",
+  "jahr": 2025,
+  "termin": "Fruehjahr",
+  "titel": "AP1 Frühjahr 2025 – Einrichten eines IT-gestützten Arbeitsplatzes",
+  "klausur_pdf": "06_Altklausuren/AP1/AP1_2025_Fruehjahr_Aufgaben.pdf",
+  "klausur_sha256": "e6fc425af982db200df6c9ca1a5f925bc3cc66a5a14abd2cf8c637c046cbab6e",
+  "klausur_seiten_gesamt": 12,
+  "loesung_pdf": "06_Altklausuren/Loesungen/AP1_2025_Fruehjahr_Loesung.pdf",
+  "loesung_sha256": "b0bacc92f553b0947bbf63efe589e952800d164c4aab964fa58a6dbbcc609a6f",
+  "loesung_seiten_gesamt": 10,
+  "gesamt_punkte": 100,
+  "visual_checked": true,
+  "audit_date": "2026-11-30",
+  "review_paths": {
+    "klausur_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2025_Fruehjahr/klausur",
+    "klausur_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2025_Fruehjahr/klausur_extract.json",
+    "loesung_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2025_Fruehjahr/loesung",
+    "loesung_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2025_Fruehjahr/loesung_extract.json"
+  },
+  "tasks": [
+    {
+      "aufgabe": "1aa",
+      "punkte": 6,
+      "operator": "Vervollständigen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        2
+      ],
+      "loesung_seiten": [
+        1
+      ],
+      "handlungsfeld_kontext": "IT-Support für eine neu gegründete Gemeinschaftskanzlei (3 Rechtsanwälte): Auswahl und Anschaffung neuer Multifunktionsgeräte bei monatlich ca. 2.000 SW- und 500 Farbseiten.",
+      "fragestellung_kurz": "Entscheidungsmatrix für 3 Multifunktionsgeräte (Geschwindigkeit Druck: 40/62/50 Seiten/min, Scan: 20/50/40 Seiten/min, Wartungskosten: 50/10/15 EUR/Monat, Preis: 3.456/2.844/1.656 EUR) mit Rangfolge 1–3 (3 = bester, 1 = schlechtester Wert) vervollständigen und Ergebnis je Gerät bilden.",
+      "canonical_topics": [
+        "Angebotsvergleich und Nutzwertanalyse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": [25, 26, 27, 54]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Geschwindigkeit Druck: Gerät 1 = 1, Gerät 2 = 3, Gerät 3 = 2 (1 P.)",
+        "Geschwindigkeit Scan: Gerät 1 = 1, Gerät 2 = 3, Gerät 3 = 2 (1 P.)",
+        "Wartungskosten: Gerät 1 = 1, Gerät 2 = 3, Gerät 3 = 2 (1 P.)",
+        "Preis: Gerät 1 = 1, Gerät 2 = 2, Gerät 3 = 3 (1 P.)",
+        "Korrekte Summenbildung Ergebnis: Gerät 1 = 4, Gerät 2 = 11, Gerät 3 = 9 (2 P.)"
+      ],
+      "typische_fallen": [
+        "Bei Kostenkriterien (Wartungskosten, Preis) versehentlich den höchsten Eurobetrag mit 3 Punkten bewerten statt den niedrigsten.",
+        "Druckqualität (alle 1.200x1.200 dpi) oder Tonermenge fälschlich in die Matrix aufnehmen, obwohl die Zeilen vorgegeben sind."
+      ]
+    },
+    {
+      "aufgabe": "1ab",
+      "punkte": 1,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        2
+      ],
+      "loesung_seiten": [
+        1
+      ],
+      "handlungsfeld_kontext": "Auswertung der Entscheidungsmatrix aus 1aa zur Auswahl des geeigneten Multifunktionsgeräts für die Kanzlei.",
+      "fragestellung_kurz": "Das Gerät nennen, das aufgrund der Entscheidungsmatrix ausgewählt wird.",
+      "canonical_topics": [
+        "Angebotsvergleich und Nutzwertanalyse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": [27, 54]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Multifunktionsgerät 2 nennen (höchste Punktzahl 11) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Rein nach dem günstigsten Kaufpreis (Gerät 3) entscheiden statt nach dem Gesamtergebnis der Matrix."
+      ]
+    },
+    {
+      "aufgabe": "1ac",
+      "punkte": 3,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [
+        1
+      ],
+      "handlungsfeld_kontext": "Kauf des gewählten Multifunktionsgeräts 2 (2.844 EUR) bei 36 Monaten Nutzungsdauer, 2.000 SW-Seiten/Monat zu 0,05 EUR, 500 Farbseiten/Monat zu 0,07 EUR und 10 EUR Wartungskosten/Monat.",
+      "fragestellung_kurz": "Monatliche Gesamtkosten bei 3 Jahren (36 Monate) Nutzungsdauer mit Rechenweg berechnen und auf ganze EUR runden.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [16, 17]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Geräteabschreibung je Monat: 2.844,00 EUR / 36 Monate = 79,00 EUR (1 P.)",
+        "Druckkosten SW und Farbe je Monat: 0,05 EUR * 2.000 = 100,00 EUR und 0,07 EUR * 500 = 35,00 EUR (1 P.)",
+        "Wartungskosten (10,00 EUR) addieren -> Summe: 79 + 100 + 35 + 10 = 224,00 EUR (Folgefehler bei anderem Gerät aus 1ab berücksichtigen: Gerät 1 = 281 EUR, Gerät 3 = 196 EUR) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Wartungskosten aus der Tabelle von Aufgabe 1aa (10 EUR/Monat) vergessen.",
+        "Jahreskosten statt Monatskosten berechnen oder durch 3 statt 36 Monate teilen."
+      ]
+    },
+    {
+      "aufgabe": "1b",
+      "punkte": 4,
+      "operator": "Zuordnen",
+      "aufgabentyp": "zuordnung",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [
+        1
+      ],
+      "handlungsfeld_kontext": "Vor-Ort-Einrichtung der gelieferten Multifunktionsgeräte in der Kanzlei und Identifikation der vorhandenen Geräteschnittstellen.",
+      "fragestellung_kurz": "Die vier Anschlüsse RJ45, USB Typ A, USB Typ C und Kaltgerätebuchse den Abbildungen 1 bis 4 zuordnen.",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "IT Vocabulary and Hardware"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch.md",
+          "pages": [40, 41]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "RJ45 = 2 (1 P.)",
+        "USB Typ A = 1 (1 P.)",
+        "USB Typ C = 4 (1 P.)",
+        "Kaltgerätebuchse = 3 (1 P.)"
+      ],
+      "typische_fallen": [
+        "USB Typ A (rechteckig mit Zunge) und USB Typ C (oval/symmetrisch) verwechseln."
+      ]
+    },
+    {
+      "aufgabe": "1c",
+      "punkte": 2,
+      "operator": "Benennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [
+        3
+      ],
+      "handlungsfeld_kontext": "Erkennen von Funkschnittstellen anhand der auf den Multifunktionsgeräten abgebildeten Symbole.",
+      "fragestellung_kurz": "Die beiden abgebildeten Symbole 1 (Funkwellen-Bögen) und 2 (Runen-B) benennen.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [14, 15]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Symbol 1: WLAN (WiFi laut Lösungshinweis nicht zulässig, da WiFi ein Zertifizierungsstandard ist) (1 P.)",
+        "Symbol 2: Bluetooth (1 P.)"
+      ],
+      "typische_fallen": [
+        "Bei Symbol 1 'WiFi' statt 'WLAN' angeben (laut offizieller Lösung nicht zulässig)."
+      ]
+    },
+    {
+      "aufgabe": "1d",
+      "punkte": 2,
+      "operator": "Ergänzen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        3
+      ],
+      "handlungsfeld_kontext": "LAN-Einbindung von 'Druckstation 1' im Netz 192.168.100.0/26 (PC 1: .21, PC 2: .42); letzte mögliche IP-Adresse ist für das Gateway reserviert.",
+      "fragestellung_kurz": "Die vorletzte mögliche Host-IP-Adresse im Subnetz 192.168.100.0/26 für 'Druckstation 1' berechnen und in die Grafik eintragen.",
+      "canonical_topics": [
+        "IPv4-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung.md",
+          "pages": [1, 2, 10, 14]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": [7, 8]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Subnetzgröße /26 = 64 Adressen (Subnetzmaske 255.255.255.192), Broadcast = 192.168.100.63, letzte Host-IP (Gateway) = 192.168.100.62 (1 P.)",
+        "Vorletzte mögliche IP-Adresse korrekt angeben: 192.168.100.61 (1 P.)"
+      ],
+      "typische_fallen": [
+        "Broadcast-Adresse (.63) als letzte Host-IP ansehen und dadurch .62 statt .61 eintragen.",
+        "Von einem /24-Netz ausgehen und .253 angeben."
+      ]
+    },
+    {
+      "aufgabe": "1ea",
+      "punkte": 4,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        3
+      ],
+      "handlungsfeld_kontext": "Auswertung einer englischsprachigen Hersteller-Dokumentation zu Sicherheitsmaßnahmen für die Kanzlei-Systeme.",
+      "fragestellung_kurz": "Vier Sicherheitsmaßnahmen nennen, die im englischen Herstellertext (Security Baseline / Security Compliance Toolkit, Passwörter, Firewall, automatische Updates, Memory Integrity) beschrieben werden.",
+      "canonical_topics": [
+        "Reading Comprehension and Case Studies",
+        "IT-Sicherheit Grundlagen",
+        "Sicherheitsmanagement und Maßnahmen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Englisch/Quellen/Englisch_2LJ_Conditionals.md",
+          "pages": [9, 10]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": [2, 11]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je 1 Punkt für vier der fünf im Text genannten Maßnahmen (max. 4 P.):",
+        "1. Download und Installation von Security Baselines / Security Compliance Toolkit (1 P.)",
+        "2. Starke und einmalige Passwörter nutzen (1 P.)",
+        "3. Aktivierung der internen Firewall (1 P.)",
+        "4. Aktivierung automatisierter Updates (1 P.)",
+        "5. Nutzung des Memory-Integrity-Features zur RAM-Überwachung"
+      ],
+      "typische_fallen": [
+        "Allgemeine Sicherheitsmaßnahmen aufzählen, die gar nicht im vorgegebenen englischen Text stehen."
+      ]
+    },
+    {
+      "aufgabe": "1eb",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        3
+      ],
+      "handlungsfeld_kontext": "Benutzerkonten-Konzept der Kanzlei: Vorschlag, allen Endanwendern Adminrechte zu geben, um Support-Anfragen zu reduzieren.",
+      "fragestellung_kurz": "Einen Grund erläutern, warum die Vergabe von Adminrechten an alle Endanwender aus Sicherheitsgründen nicht zu empfehlen ist.",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Malware und Angriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": [2]
+        },
+        {
+          "source_note": "02_Faecher/Allgemein_Berufsschule/Quellen/Gescanntes_Dokument_16_09_25_um_11_21_41.md",
+          "pages": [2]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Malware/Schadsoftware wird mit den Rechten des aktuell angemeldeten Benutzers ausgeführt (1 P.)",
+        "Bei Adminrechten kann Schadsoftware tief in das System eingreifen, Sicherheitsfunktionen umgehen oder Programme manipulieren (1 P.)",
+        "Folge: Das gesamte System oder sogar das gesamte Kanzleinetzwerk kann infiziert/kompromittiert werden (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur knapp 'es ist unsicher' schreiben, ohne das Prinzip der Rechtevererbung auf Schadsoftware bzw. Fehlbedienung zu erläutern."
+      ]
+    },
+    {
+      "aufgabe": "2aa",
+      "punkte": 1,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        2
+      ],
+      "handlungsfeld_kontext": "Beratung der Rechtsanwälte zur verschlüsselten E-Mail-Kommunikation mit Mandanten aufgrund erhöhter Sicherheitsanforderungen.",
+      "fragestellung_kurz": "Eine rechtliche Grundlage für die erhöhten Sicherheitsanforderungen bei der E-Mail-Kommunikation zwischen Rechtsanwalt und Mandant nennen.",
+      "canonical_topics": [
+        "Datenschutz und Rollen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": [14]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Datenschutz-Grundverordnung (DSGVO) oder Bundesdatenschutzgesetz (BDSG) nennen (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur 'Datenschutz' statt einer konkreten Rechtsgrundlage (DSGVO oder BDSG) nennen."
+      ]
+    },
+    {
+      "aufgabe": "2ab",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        2
+      ],
+      "handlungsfeld_kontext": "Einordnung der rechtlichen Grundlage (DSGVO/BDSG) für die Mandantenkommunikation.",
+      "fragestellung_kurz": "Den Zweck der in 2aa genannten rechtlichen Grundlage beschreiben.",
+      "canonical_topics": [
+        "Datenschutz und Rollen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [99, 100]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Schutz personenbezogener Daten (1 P.)",
+        "Vor unbefugtem Zugriff, Veränderung oder unbefugter Weitergabe (1 P.)"
+      ],
+      "typische_fallen": [
+        "Datenschutz mit reiner Datensicherheit technischer Systeme verwechseln und den Bezug zu personenbezogenen Daten weglassen."
+      ]
+    },
+    {
+      "aufgabe": "2ba",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        2
+      ],
+      "handlungsfeld_kontext": "Ein Anwalt hat vom Mandanten dessen öffentlichen Schlüssel per E-Mail erhalten und möchte ihm eine verschlüsselte E-Mail senden.",
+      "fragestellung_kurz": "Die Vorgehensweise bei der asymmetrischen Ver- und Entschlüsselung für den E-Mail-Versand vom Anwalt zum Mandanten anhand der Skizze (privater/öffentlicher Schlüssel Anwalt & Mandant) beschreiben.",
+      "canonical_topics": [
+        "Kryptografie, Hash und Signatur"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [80, 81, 83]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": [12]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Der Mandant sendet seinen öffentlichen Schlüssel an den Anwalt (1 P.)",
+        "Der Anwalt verschlüsselt die E-Mail mit dem öffentlichen Schlüssel des Mandanten (1 P.)",
+        "Der Anwalt versendet die verschlüsselte E-Mail an den Mandanten (1 P.)",
+        "Der Mandant entschlüsselt die E-Mail mit seinem eigenen privaten Schlüssel (1 P.)"
+      ],
+      "typische_fallen": [
+        "Schlüssel des Anwalts statt des Mandanten verwenden (würde einer Signatur entsprechen, nicht der Verschlüsselung für den Empfänger).",
+        "Behaupten, der private Schlüssel werde mitgesendet."
+      ]
+    },
+    {
+      "aufgabe": "2bb",
+      "punkte": 1,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        2
+      ],
+      "handlungsfeld_kontext": "Schutzziel-Zuordnung zur asymmetrischen Verschlüsselung der E-Mail mit dem Public Key des Empfängers.",
+      "fragestellung_kurz": "Das IT-Schutzziel nennen, das durch die beschriebene Verwendung der Schlüssel erreicht wird.",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Kryptografie, Hash und Signatur"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [70, 83]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vertraulichkeit nennen (1 P.)"
+      ],
+      "typische_fallen": [
+        "Integrität oder Authentizität nennen (diese werden durch Hashwert bzw. digitale Signatur erreicht)."
+      ]
+    },
+    {
+      "aufgabe": "2bc",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        2
+      ],
+      "handlungsfeld_kontext": "Verfahrensvergleich zwischen asymmetrischer und symmetrischer Verschlüsselung für die Kanzlei.",
+      "fragestellung_kurz": "Einen Vorteil und einen Nachteil der asymmetrischen Verschlüsselung im Vergleich zur symmetrischen Verschlüsselung nennen.",
+      "canonical_topics": [
+        "Kryptografie, Hash und Signatur"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [78, 80, 101, 102]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteil: Kein aufwändiger/geheimer Schlüsselaustausch über unsicheren Kanal nötig bzw. erhöhte Sicherheit / bessere Skalierbarkeit bei vielen Kommunikationspartnern (1 P.)",
+        "Nachteil: Rechenintensiver / langsamere Ver- und Entschlüsselung (daher ungeeignet für große Datenmengen oder Echtzeitanwendungen) bzw. komplexere Implementierung (1 P.)"
+      ],
+      "typische_fallen": [
+        "Vorteile und Nachteile beider Verfahren vertauschen."
+      ]
+    },
+    {
+      "aufgabe": "2c",
+      "punkte": 4,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "Softwareauswahl für die E-Mail-Verschlüsselung: Entscheidung zwischen einer Open-Source-Software und einer proprietären Software des Betriebssystem-Herstellers.",
+      "fragestellung_kurz": "Jeweils zwei Vorteile von Open-Source-Software und proprietärer Software nennen.",
+      "canonical_topics": [
+        "Urheberrecht",
+        "Programm und Software"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [83]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [82, 85]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteile Open-Source-Software (2 Punkte, je 1 P.): z. B. oftmals keine Lizenzgebühren, Quellcode öffentlich einsehbar/veränderbar, Sicherheitslücken durch transparenten Code erkennbar (2 P.)",
+        "Vorteile proprietäre Software (2 Punkte, je 1 P.): z. B. professioneller Support/Gewährleistung, zuverlässige Releases und Updates, gute Integration in bestehende Systeme des Betriebssystem-Herstellers (2 P.)"
+      ],
+      "typische_fallen": [
+        "Open-Source pauschal mit 'kostenlos' gleichsetzen (besser: 'oftmals keine Lizenzgebühren') oder weniger als zwei Vorteile je Modell nennen."
+      ]
+    },
+    {
+      "aufgabe": "2da",
+      "punkte": 4,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "Installation von emailclient.exe; auf der Anbieter-Website ist ein 64-stelliger SHA-256-Hashwert (F68F966B...) angegeben.",
+      "fragestellung_kurz": "Den Zweck der Verwendung eines SHA-256-Hashwerts beim Softwaredownload erläutern.",
+      "canonical_topics": [
+        "Kryptografie, Hash und Signatur",
+        "IT-Sicherheit Grundlagen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [70, 100]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Prüfung der Dateiintegrität / ob die Software beim Download verändert, beschädigt oder manipuliert wurde (2 P.)",
+        "Lokale Berechnung des Hashwerts der heruntergeladenen Datei und Abgleich mit dem Wert auf der Website: Bei Übereinstimmung ist die Datei unverändert (2 P.)"
+      ],
+      "typische_fallen": [
+        "Hashwert mit Verschlüsselung verwechseln ('damit niemand den Download mitlesen kann')."
+      ]
+    },
+    {
+      "aufgabe": "2db",
+      "punkte": 2,
+      "operator": "Begründen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "Konfiguration des E-Mail-Clients auf dem Rechner des Anwalts: Wahl zwischen IMAP und POP3.",
+      "fragestellung_kurz": "Begründen, warum man sich bei der Einrichtung des E-Mail-Clients für IMAP statt POP3 entscheidet.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [25, 35]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Bei IMAP verbleiben die E-Mails auf dem Server (werden nicht wie bei POP3 meist lokal heruntergeladen und vom Server gelöscht) (1 P.)",
+        "Dadurch sind alle Nachrichten und Ordner auf mehreren Geräten verfügbar und bleiben synchron (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur 'IMAP ist moderner/sicherer' schreiben, ohne Server-Verbleib und geräteübergreifende Synchronisation zu nennen."
+      ]
+    },
+    {
+      "aufgabe": "3aa",
+      "punkte": 9,
+      "operator": "Vervollständigen",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [
+        6,
+        7
+      ],
+      "loesung_seiten": [
+        4,
+        7
+      ],
+      "handlungsfeld_kontext": "Planung des Website-Aufbaus der Anwaltskanzlei mit 10 Vorgängen A bis J (Dauer in Stunden: A=2, B=25, C=32, D=40, E=70, F=15, G=8, H=2, I=16, J=4).",
+      "fragestellung_kurz": "Die fehlenden Werte FAZ, FEZ, SAZ, SEZ, GP und FP für die Vorgänge F, G, H, I und J im Vorgangsknotennetzplan (Anfangszeitpunkt 0, Gesamtdauer 157 h) ergänzen.",
+      "canonical_topics": [
+        "Projektplanung und Netzplanmethode"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/Bgwp_schredl.md",
+          "pages": [37, 39, 40, 42, 45]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorgang G (Dauer 8, Vorgänger B): FAZ=27, FEZ=35, GP=116, FP=0, SAZ=143, SEZ=151 (2 P.)",
+        "Vorgang H (Dauer 2, Vorgänger G): FAZ=35, FEZ=37, GP=116, FP=116, SAZ=151, SEZ=153 (2 P.)",
+        "Vorgang F (Dauer 15, Vorgänger E; mit I tauschbar): FAZ=137, FEZ=152, GP=1, FP=1, SAZ=138, SEZ=153 (2 P.)",
+        "Vorgang I (Dauer 16, Vorgänger E; mit F tauschbar): FAZ=137, FEZ=153, GP=0, FP=0, SAZ=137, SEZ=153 (2 P.)",
+        "Vorgang J (Dauer 4, Vorgänger F, I, H): FAZ=153, FEZ=157, GP=0, FP=0, SAZ=153, SEZ=157 (1 P.)"
+      ],
+      "typische_fallen": [
+        "Beim Knoten J nicht das Maximum der FEZ aller Vorgänger (153 aus I statt 152 aus F oder 37 aus H) als FAZ übernehmen.",
+        "Freien Puffer (FP = FAZ_Nachfolger - FEZ_aktuell) bei G (35 - 35 = 0) mit Gesamtpuffer (GP = 116) verwechseln."
+      ]
+    },
+    {
+      "aufgabe": "3ab",
+      "punkte": 1,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6,
+        7
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Auswertung des vervollständigten Vorgangsknotennetzplans aus 3aa.",
+      "fragestellung_kurz": "Die Vorgänge des kritischen Pfads nennen.",
+      "canonical_topics": [
+        "Projektplanung und Netzplanmethode"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/Bgwp_schredl.md",
+          "pages": [39, 41, 45]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Kritischer Pfad (alle Vorgänge mit GP=0 und FP=0): A -> B -> D -> E -> I -> J (1 P.)"
+      ],
+      "typische_fallen": [
+        "Vorgang C (GP=8) oder F (GP=1) versehentlich in den kritischen Pfad aufnehmen."
+      ]
+    },
+    {
+      "aufgabe": "3b",
+      "punkte": 3,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Architekturentscheidung für die Kanzlei-Website: Umsetzung als dynamische statt statische Website.",
+      "fragestellung_kurz": "Den Unterschied zwischen einer dynamischen Website und einer statischen Website erläutern.",
+      "canonical_topics": [
+        "Programm und Software"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_02_Unternehmenswiki_7_Block.md",
+          "pages": [3, 4]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Statische Website: Besteht aus festen Inhalten, die unverändert vom Webserver an den Browser gesendet werden (unabhängig vom Nutzer/Interaktionen) (1,5 P.)",
+        "Dynamische Website: Generiert Inhalte zur Laufzeit auf Grundlage von Benutzerinteraktionen, Datenbankabfragen oder weiteren Parametern (1,5 P.)"
+      ],
+      "typische_fallen": [
+        "'Dynamisch' fälschlich nur mit Animationen/CSS-Effekten auf einer ansonsten statischen HTML-Seite gleichsetzen."
+      ]
+    },
+    {
+      "aufgabe": "3c",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Technologieauswahl für die Entwicklung dynamischer Webinhalte der Kanzlei-Website.",
+      "fragestellung_kurz": "Drei Programmiersprachen nennen, die für die Entwicklung von dynamischen Webinhalten verwendet werden.",
+      "canonical_topics": [
+        "Programmiersprachen und Übersetzer"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [50, 52]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Drei geeignete Programmiersprachen nennen (je 1 P., max. 3 P.), z. B. PHP, JavaScript, Python, Ruby, Go (Golang), Java, C#"
+      ],
+      "typische_fallen": [
+        "HTML oder CSS als Programmiersprache angeben (Auszeichnungs- bzw. Stylesheet-Sprache, keine Logik/Rechenoperationen)."
+      ]
+    },
+    {
+      "aufgabe": "3d",
+      "punkte": 6,
+      "operator": "Berechnen",
+      "aufgabentyp": "code_trace",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Auswertung von Webseitenaufrufen mittels Schreibtischtest der Python-Funktion analytics_berechnen(besucher, seitenaufrufe, besucherSuchmaschinen, anzahlBounces).",
+      "fragestellung_kurz": "Die drei Rückgabewerte (durchschnittSeitenaufrufeProBesucher, prozentsatzSuchmaschinenBesucher, nonBounceRate) für den Aufruf analytics_berechnen(12000, 33000, 5562, 7554) berechnen und auf zwei Nachkommastellen angeben.",
+      "canonical_topics": [
+        "Methoden, Parameter und Rückgabewerte",
+        "Operatoren und Bedingungen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [10, 13]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [19, 22]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Durchschnittliche Seitenaufrufe pro Besucher = 33000 / 12000 = 2,75 (2 P.)",
+        "Prozentsatz Suchmaschinen-Besucher = (5562 / 12000) * 100 = 46,35 % (2 P.)",
+        "Non-Bounce-Rate = ((12000 - 7554) / 12000) * 100 = 37,05 % (2 P.)"
+      ],
+      "typische_fallen": [
+        "Parameterreihenfolge vertauschen oder bei Non-Bounce-Rate die Subtraktion (besucher - anzahlBounces) vergessen und 7554 / 12000 = 62,95 % (Bounce-Rate) angeben."
+      ]
+    },
+    {
+      "aufgabe": "3e",
+      "punkte": 8,
+      "operator": "Angeben",
+      "aufgabentyp": "code_trace",
+      "klausur_seiten": [
+        9
+      ],
+      "loesung_seiten": [
+        9
+      ],
+      "handlungsfeld_kontext": "Qualitätsbewertung der Kanzlei-Website anhand des verschachtelten Pseudocodes Funktion bewertung_webseite(ladezeit, html_valid, mobile_freundlich, seo_optimierung).",
+      "fragestellung_kurz": "Die Rückgabewerte ergebnis für die zwei Funktionsaufrufe 1. bewertung_webseite(1.5, Wahr, Wahr, 80) und 2. bewertung_webseite(3.0, Wahr, Falsch, 45) angeben.",
+      "canonical_topics": [
+        "Operatoren und Bedingungen",
+        "Methoden, Parameter und Rückgabewerte",
+        "Algorithmus"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_Lernzettel_AEuP_Stol.md",
+          "pages": [1, 2]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [12, 19]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "1. Aufruf (1.5 < 2 Wahr, html_valid Wahr, mobile_freundlich Wahr, seo_optimierung > 80 Falsch wegen striktem '>', seo_optimierung > 50 Wahr): ergebnis = \"Gut, SEO könnte besser sein\" (4 P.)",
+        "2. Aufruf (3.0 < 2 Falsch -> Sonst-Zweig, html_valid Wahr, mobile_freundlich Falsch): ergebnis = \"Langsam und nicht mobilfreundlich\" (4 P.)"
+      ],
+      "typische_fallen": [
+        "Bei Aufruf 1 die strikte Ungleichung seo_optimierung > 80 mit '>=' verwechseln und fälschlich 'Hervorragend' ausgeben.",
+        "Im äußeren Sonst-Zweig (ladezeit >= 2) die Einrückung übersehen."
+      ]
+    },
+    {
+      "aufgabe": "4a",
+      "punkte": 6,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        10
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Prüfung von KI-Einsatzmöglichkeiten im 5-stufigen Mandanten-Anfrageprozess (1. Mandantendaten, 2. Rechtsfall-Erfassung, 3. Terminvereinbarung, 4. Vorabrecherche, 5. Erstberatung).",
+      "fragestellung_kurz": "Drei Schritte des 5-stufigen Ablaufs auswählen und jeweils konkret beschreiben, wie KI dort sinnvoll unterstützend eingesetzt werden kann (Beispiel bei Schritt 1 bereits vorgegeben, weiteres Beispiel möglich).",
+      "canonical_topics": [
+        "Künstliche Intelligenz und Prompting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [5]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Drei Ablaufschritte mit jeweils sinnvoller, konkreter KI-Unterstützung beschreiben (je 2 P., gesamt 6 P.):",
+        "Schritt 1: z. B. automatisches Auslesen von Kontaktdaten aus E-Mails/Formularen, Abgleich mit öffentlichen Registern, Übersetzung fremdsprachiger Anrufe",
+        "Schritt 2: z. B. Vorerfassung/Vorstrukturierung und Kategorisierung des Rechtsfalls, chronologischer Überblick, Zuordnung zur Akte",
+        "Schritt 3: z. B. automatischer Kalenderabgleich, Terminvorschläge per E-Mail, Zuweisung an fachlich passenden Anwalt",
+        "Schritt 4: z. B. Sammlung relevanter Urteile, Analyse passender Gesetzestexte, Zusammenfassung von Fachartikeln",
+        "Schritt 5: z. B. Generierung von Checklisten, Aufbereitung strukturierter Argumentationshilfen oder verständlicher Mandantenanschreiben"
+      ],
+      "typische_fallen": [
+        "Nur vage 'KI hilft dabei' schreiben statt konkreter fachlicher Unterstützung im jeweiligen Kanzleischritt."
+      ]
+    },
+    {
+      "aufgabe": "4b",
+      "punkte": 2,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        10
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Change Management / Akzeptanz: Einige Mitarbeiter der Kanzlei stehen dem Einsatz von KI skeptisch gegenüber.",
+      "fragestellung_kurz": "Einen möglichen Vorteil des KI-Einsatzes für die Mitarbeiter erläutern.",
+      "canonical_topics": [
+        "Künstliche Intelligenz und Prompting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [5]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Entlastung von wiederkehrenden Routineaufgaben (z. B. Datenerfassung, Terminabgleich) bzw. Fehlerreduktion / schnellere Informationsbereitstellung (1 P.)",
+        "Dadurch spürbare Reduzierung der Arbeitsbelastung und mehr Zeit für anspruchsvollere, interessantere Tätigkeiten bzw. höhere Arbeitsqualität (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur ein Stichwort ('Zeitersparnis') nennen statt den Vorteil für die Mitarbeiter zu erläutern."
+      ]
+    },
+    {
+      "aufgabe": "4c",
+      "punkte": 4,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        11
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Angebot eines KI-Chatbots für die 3 Anwälte: 100,00 EUR/User/Monat, jährliche dreistündige individuelle (Pflicht-)Schulung 1.800,00 EUR, Stundensatz je Anwalt 200 EUR.",
+      "fragestellung_kurz": "Die jährlichen Gesamtkosten des Chatbot-Anbieters für die 3 Anwälte inklusive des entgangenen Umsatzes durch die dreistündige Pflichtschulung (Stundensatz 200 EUR) berechnen.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [16, 17]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Jährliche Chatbot-Kosten: 100,00 EUR * 3 Anwälte * 12 Monate = 3.600,00 EUR (1 P.)",
+        "Jährliche Pflichtschulung (individuell je Anwalt): 1.800,00 EUR * 3 Anwälte = 5.400,00 EUR (1 P.)",
+        "Entgangener Umsatz: 200,00 EUR * 3 Stunden * 3 Anwälte = 1.800,00 EUR (1 P.)",
+        "Gesamtkosten pro Jahr: 3.600,00 + 5.400,00 + 1.800,00 = 10.800,00 EUR (1 P.)"
+      ],
+      "typische_fallen": [
+        "Das Wort 'individuelle' Schulung überlesen und 1.800 EUR nur einmal statt 3-mal ansetzen.",
+        "Monatliche User-Kosten nicht mit 12 Monaten multiplizieren."
+      ]
+    },
+    {
+      "aufgabe": "4d",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        11
+      ],
+      "loesung_seiten": [
+        10
+      ],
+      "handlungsfeld_kontext": "Einsatz eines kostenlosen KI-Chatbots auf der Kanzlei-Homepage zur Rechtsauskunft und Mandantengewinnung.",
+      "fragestellung_kurz": "Einen Vorteil und einen Nachteil dieses öffentlichen KI-Chatbots für die Kanzlei beschreiben.",
+      "canonical_topics": [
+        "Künstliche Intelligenz und Prompting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [5]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteil beschreiben (2 P.): z. B. Entlastung der Mitarbeiter bei kleinen Anfragen per Telefon/E-Mail, datengestützte Optimierung durch Analyse häufiger Mandantenbedürfnisse oder höhere Bekanntheit/Mehrwert der Website",
+        "Nachteil beschreiben (2 P.): z. B. Haftungsrisiko bei falschen Rechtsauskünften, negatives/unprofessionelles Image bei unausgereiften Antworten oder Umsatz-/Kundenverlust bei einfachen Fällen"
+      ],
+      "typische_fallen": [
+        "Nur stichwortartig ohne Beschreibung der Auswirkung auf die Kanzlei antworten."
+      ]
+    },
+    {
+      "aufgabe": "4ea",
+      "punkte": 3,
+      "operator": "Angeben",
+      "aufgabentyp": "zuordnung",
+      "klausur_seiten": [
+        11
+      ],
+      "loesung_seiten": [
+        10
+      ],
+      "handlungsfeld_kontext": "Herstellen einer gesicherten Verbindung zum Cloud-Server (DX43 vCPU, 16 GB RAM, IPv4: 32.42.230.33, 160 GB NVMe SSD) mithilfe einer Porttabelle und eines PuTTY-ähnlichen Verbindungsformulars.",
+      "fragestellung_kurz": "Host Name (or IP address), Standardport und Connection type (SSH, Serial, Telnet) im Verbindungsformular für eine gesicherte Verbindung angeben.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "IT-Sicherheit Grundlagen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [24, 25]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Host Name (or IP address): 32.42.230.33 (1 P.)",
+        "Port: 22 (1 P.)",
+        "Connection type: SSH (1 P.)"
+      ],
+      "typische_fallen": [
+        "Telnet (Port 23) wählen, obwohl eine gesicherte/verschlüsselte Verbindung gefordert ist."
+      ]
+    },
+    {
+      "aufgabe": "4eb",
+      "punkte": 2,
+      "operator": "Begründen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        12
+      ],
+      "loesung_seiten": [
+        10
+      ],
+      "handlungsfeld_kontext": "Begründung der Protokollwahl im Verbindungsformular aus 4ea gegenüber den Alternativen Telnet und Serial.",
+      "fragestellung_kurz": "Begründen, warum die beiden übrigen Verbindungstypen (Telnet und Serial) nicht gewählt wurden.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "IT-Sicherheit Grundlagen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [25]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Telnet ist ein unverschlüsseltes Textprotokoll und erfüllt nicht die Anforderung einer gesicherten Verbindung (1 P.)",
+        "Serial erfordert eine physische serielle Verbindung, was bei einem in der Cloud gehosteten Server nicht möglich ist (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur einen der beiden anderen Verbindungstypen begründen."
+      ]
+    },
+    {
+      "aufgabe": "4fa",
+      "punkte": 2,
+      "operator": "Erklären",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        12
+      ],
+      "loesung_seiten": [
+        10
+      ],
+      "handlungsfeld_kontext": "Übernahme des Mandantenstamms einer aufgelösten Kanzlei in die eigene Datenbank; die übernommene Mandantentabelle enthält Redundanzen.",
+      "fragestellung_kurz": "Den Begriff 'Redundanzen' in Datenbanktabellen erklären.",
+      "canonical_topics": [
+        "Datenbankgrundlagen und Datenbankentwicklung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [4, 12]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [3]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Redundanzen in Tabellen sind mehrfach gespeicherte identische Informationen bzw. Wiederholungen von Daten (1 P.)",
+        "Die eigentlich nur einmal vorhanden sein müssten / überflüssige Datenspeicherung (1 P.)"
+      ],
+      "typische_fallen": [
+        "Datenbank-Redundanz mit gewollter Hardware-/Ausfallsicherheits-Redundanz (z. B. RAID) verwechseln."
+      ]
+    },
+    {
+      "aufgabe": "4fb",
+      "punkte": 2,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        12
+      ],
+      "loesung_seiten": [
+        10
+      ],
+      "handlungsfeld_kontext": "Bewertung der Folgen von Redundanzen in der übernommenen Mandantentabelle.",
+      "fragestellung_kurz": "Ein Problem beschreiben, das durch Redundanzen in einer Datenbanktabelle entstehen kann.",
+      "canonical_topics": [
+        "Datenbankgrundlagen und Datenbankentwicklung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [4, 12]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [3]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Erhöhter Aufwand beim Ändern, Einfügen oder Löschen von Daten an mehreren Stellen (Änderungs-/Lösch-/Einfügeanomalien) (1 P.)",
+        "Dadurch Gefahr von Dateninkonsistenzen (alternativ: erhöhter Speicherbedarf / schlechtere Performance / verfälschte Auswertungen) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur 'braucht mehr Speicher' nennen, ohne die Auswirkung/Problemursache kurz zu beschreiben."
+      ]
+    }
+  ]
+}

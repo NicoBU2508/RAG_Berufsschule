@@ -1,0 +1,1034 @@
+{
+  "schema_version": 1,
+  "exam_id": "AP1_2022_Herbst",
+  "pruefung": "AP1",
+  "jahr": 2022,
+  "termin": "Herbst",
+  "titel": "AP1 Herbst 2022 – Einrichten eines IT-gestützten Arbeitsplatzes (Package AG)",
+  "klausur_pdf": "06_Altklausuren/AP1/AP1_2022_Herbst_Aufgaben.pdf",
+  "klausur_sha256": "fc94345f5ed7779bd52e511db15f3dd71a06774c6714547269de2a6e0d97dd7a",
+  "klausur_seiten_gesamt": 14,
+  "loesung_pdf": "06_Altklausuren/Loesungen/AP1_2022_Herbst_Loesung.pdf",
+  "loesung_sha256": "9f3181f59cf48ad7f925035da24f774b90071d608ac46a2bd4b265cd264f1f06",
+  "loesung_seiten_gesamt": 12,
+  "gesamt_punkte": 100,
+  "visual_checked": true,
+  "audit_date": "2026-11-30",
+  "review_paths": {
+    "klausur_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2022_Herbst/klausur",
+    "klausur_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2022_Herbst/klausur_extract.json",
+    "loesung_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2022_Herbst/loesung",
+    "loesung_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2022_Herbst/loesung_extract.json"
+  },
+  "tasks": [
+    {
+      "aufgabe": "1aa",
+      "punkte": 1,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        2
+      ],
+      "loesung_seiten": [
+        4
+      ],
+      "handlungsfeld_kontext": "Die Package AG produziert und handelt mit Verpackungsmaterial und plant Investitionen zur Steigerung der Produktionskapazitäten durch Erhöhung des Automatisierungsgrads. Aktuell gibt es auf dem Markt wenige Anbieter, aber viele Nachfrager.",
+      "fragestellung_kurz": "Nennen Sie die aktuell vorliegende Marktform (wenige Anbieter, viele Nachfrager).",
+      "canonical_topics": [
+        "Marktumfeld und Marktformen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [
+            26,
+            30
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Oligopol (wenige Anbieter treffen auf viele Nachfrager) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Verwechslung von Oligopol (wenige Anbieter) und Monopol (ein Anbieter) bzw. Nachfragemonopol/-oligopol."
+      ]
+    },
+    {
+      "aufgabe": "1ab",
+      "punkte": 1,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        2
+      ],
+      "loesung_seiten": [
+        4
+      ],
+      "handlungsfeld_kontext": "Auf dem Markt der Package AG drängen immer mehr Anbieter auf den Markt.",
+      "fragestellung_kurz": "Nennen Sie die neue Marktform, mit der die Package AG zukünftig rechnen sollte (viele Anbieter, viele Nachfrager).",
+      "canonical_topics": [
+        "Marktumfeld und Marktformen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [
+            26
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Polypol (viele Anbieter treffen auf viele Nachfrager) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Verwechslung von Polypol und Oligopol."
+      ]
+    },
+    {
+      "aufgabe": "1b",
+      "punkte": 6,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        2
+      ],
+      "loesung_seiten": [
+        4
+      ],
+      "handlungsfeld_kontext": "Die Arbeitsgruppe der Package AG legt für das Automatisierungsprojekt sieben Projektschritte fest.",
+      "fragestellung_kurz": "Beschreiben Sie in Stichpunkten zu den 6 vorgegebenen Projektschritten (2. Beschreibung des Istzustands, 3. Definition des Sollkonzepts, 4. Planung, 5. Umsetzung, 6. Überprüfung der Zielerreichung, 7. Ausblick) jeweils einen durchzuführenden inhaltlichen Aspekt.",
+      "canonical_topics": [
+        "Projektplanung und Netzplanmethode",
+        "Softwarelebenszyklus und Vorgehensmodelle"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [
+            26,
+            72,
+            76
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "2. Beschreibung des Istzustands: z. B. bestehende Prozesse/organisatorische Strukturen/Bearbeitungszeiten analysieren oder Nachteile im aktuellen Ablauf beschreiben (1 P.)",
+        "3. Definition des Sollkonzepts: z. B. Ziele für verbesserte Abläufe/Strukturen festlegen, Vorgehensbeschreibung mit Begründung oder Maßnahmenkatalog erstellen (1 P.)",
+        "4. Planung: z. B. Arbeitspakete definieren, Projektressourcen planen, Kommunikationsplan festlegen oder Projektphasen modellieren (1 P.)",
+        "5. Umsetzung: z. B. Abarbeitung der Arbeitspakete, Projektsteuerung, Change Handling, Qualitätssicherung oder Einführung der verbesserten Abläufe (1 P.)",
+        "6. Überprüfung der Zielerreichung: z. B. Prüfung der erreichten Wirkung, Management Summary oder Übergabe und Abnahme des Projektes (1 P.)",
+        "7. Ausblick: z. B. Dokumentation weiterer Möglichkeiten zur Prozessoptimierung oder Lessons Learned / Optimierungspotenziale im Projektmanagement (1 P.)"
+      ],
+      "typische_fallen": [
+        "Schritt 1 (Projektinitiierung) ist bereits als Beispiel ausgefüllt; die 6 Punkte verteilen sich auf die Schritte 2 bis 7 (je 1 P.).",
+        "Zu vage Schlagworte ohne Bezug zur konkreten Phase."
+      ]
+    },
+    {
+      "aufgabe": "1c",
+      "punkte": 3,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "Stakeholder beeinflussen die Machbarkeit des Automatisierungsprojekts bei der Package AG.",
+      "fragestellung_kurz": "Beschreiben Sie drei Gruppen von Stakeholdern mit deren Einfluss auf das Projekt.",
+      "canonical_topics": [
+        "Projektplanung und Netzplanmethode"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/Bgwp_schredl.md",
+          "pages": [
+            19,
+            21
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Stakeholder-Gruppe 1 mit konkretem Projekteinfluss, z. B. Geschäftsführung (zentrale Entscheider, stellt Ressourcen bereit) oder Anteilseigner der Package AG (Finanzierungsbereitschaft, Hauptversammlung) (1 P.)",
+        "Stakeholder-Gruppe 2 mit konkretem Projekteinfluss, z. B. Mitarbeiter (erarbeiten Planung/Durchführung, prägen Akzeptanz in der Belegschaft) oder Betriebsrat (Mitbestimmung gem. § 87 BetrVG) (1 P.)",
+        "Stakeholder-Gruppe 3 mit konkretem Projekteinfluss, z. B. Lieferanten (gewährleisten Machbarkeit automatisierter Bestellungen, prägen Prozessabläufe und Schnittstellen) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur Nennen von Stakeholdergruppen ohne Beschreibung des konkreten Einflusses auf das Projekt."
+      ]
+    },
+    {
+      "aufgabe": "1d",
+      "punkte": 5,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "In der Projektgruppe der Package AG wird die Einbindung eines externen Projektberaters diskutiert.",
+      "fragestellung_kurz": "Nennen Sie insgesamt fünf Vor- und/oder Nachteile der Einbindung eines externen Projektberaters (z. B. zwei Vorteile und drei Nachteile).",
+      "canonical_topics": [
+        "Projektplanung und Netzplanmethode"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/Bgwp_schredl.md",
+          "pages": [
+            19
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteil 1 (z. B. Entlastung des internen Personals oder objektive Bewertung ohne Betriebsblindheit) (1 P.)",
+        "Vorteil 2 (z. B. hoher Spezialisierungsgrad/Know-how-Transfer, professionelles Vorgehen oder verbesserte Risikoabschätzung) (1 P.)",
+        "Nachteil 1 (z. B. hohe zusätzliche Kosten durch hohe Stundensätze) (1 P.)",
+        "Nachteil 2 (z. B. kein sofortiger Einsatz wegen Einarbeitungszeit oder Gefahr der Abhängigkeit) (1 P.)",
+        "Nachteil 3 (z. B. Risiko bei Herausgabe unternehmensinterner Informationen, zusätzliche Schnittstellen oder Akzeptanzprobleme bei Mitarbeitern) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Weniger als fünf gültige Argumente nennen oder Argumente doppelt/redundant formulieren."
+      ]
+    },
+    {
+      "aufgabe": "1e",
+      "punkte": 5,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [
+        5
+      ],
+      "handlungsfeld_kontext": "Als Alternative zu internen Fachkräften kann Personal des Projektberaters zu einem effektiven Stundensatz von 85 EUR beauftragt werden.",
+      "fragestellung_kurz": "Berechnen Sie den effektiven Stundensatz der internen Fachkräfte aus: 260 Arbeitstage/Jahr, 7,8 Std./Tag, 30 Urlaubstage/Jahr, 5 Krankheitstage/Jahr, 5 Feiertage/Jahr, 140.000 EUR Jahreskosten.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": [
+            16,
+            17
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Summe der Fehltage pro Jahr: 30 + 5 + 5 = 40 Tage (1 P.)",
+        "Effektive Arbeitstage pro Jahr: 260 − 40 = 220 Tage (1 P.)",
+        "Effektive Arbeitsstunden pro Jahr: 220 Tage × 7,8 h/Tag = 1.716 Stunden (1 P.)",
+        "Effektive Kosten pro Arbeitsstunde: 140.000,00 EUR / 1.716 h = 81,58508... EUR (1 P.)",
+        "Gerundetes Endergebnis: 81,59 EUR/Std. (1 P.)"
+      ],
+      "typische_fallen": [
+        "Vergessen, Urlaubs-, Krankheits- oder Feiertage von den 260 Arbeitstagen abzuziehen.",
+        "Fehlerhafte Rundung (81,58 EUR statt 81,59 EUR)."
+      ]
+    },
+    {
+      "aufgabe": "1f",
+      "punkte": 2,
+      "operator": "Begründen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        3
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Es stellt sich die Frage, ob mit dem externen Projektberater ein Dienstvertrag oder ein Werkvertrag abgeschlossen werden soll.",
+      "fragestellung_kurz": "Geben Sie eine begründete Empfehlung, ob mit dem Projektberater ein Dienstvertrag oder ein Werkvertrag abgeschlossen werden sollte.",
+      "canonical_topics": [
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Empfehlung: Abschluss eines Werkvertrags (1 P.)",
+        "Begründung: Ein Werkvertrag ist ergebnisabhängig (Erfolg wird geschuldet), während beim Dienstvertrag lediglich die Arbeitsleistung ohne konkretes Ergebnis geschuldet wird (1 P.)"
+      ],
+      "typische_fallen": [
+        "Verwechslung von Dienstvertrag (Bemühen/Arbeitsleistung geschuldet) und Werkvertrag (konkretes Werk/Ergebnis geschuldet)."
+      ]
+    },
+    {
+      "aufgabe": "2a",
+      "punkte": 2,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Eine Karton-Fertigungslinie läuft mit 30,48 m/min für 12 Stunden pro Tag. Eine Kamera scannt die Bahn fortlaufend mit einer erfassten Scanfläche von 50,80 cm Breite × 30,48 cm Länge.",
+      "fragestellung_kurz": "Ermitteln Sie die Zahl der Scans/Aufnahmen pro Tag (inkl. Rechenweg) bei 30,48 m/min Produktionsgeschwindigkeit, 30,48 cm Scanlänge und 12 Stunden Laufzeit pro Tag.",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Aufnahmen pro Minute: 30,48 m/min = 3.048 cm/min; 3.048 cm / 30,48 cm = 100 Aufnahmen/Minute (1 P.)",
+        "Aufnahmen pro Tag: 100 Aufnahmen/min × 60 min × 12 h = 72.000 Aufnahmen pro Tag (1 P.)"
+      ],
+      "typische_fallen": [
+        "Einheitenfehler zwischen Metern (30,48 m/min) und Zentimetern (30,48 cm Scanlänge).",
+        "Verwendung der Breite (50,80 cm) statt der Länge (30,48 cm) für die Anzahl der Scans entlang der Bahn."
+      ]
+    },
+    {
+      "aufgabe": "2ba",
+      "punkte": 4,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Die Scans werden zur Qualitätskontrolle gespeichert. Scanfläche: 50,80 cm × 30,48 cm, Auflösung: 400 dpi × 400 dpi, Farbtiefe: 16 Bit, 1 Inch = 2,54 cm.",
+      "fragestellung_kurz": "Ermitteln Sie das zu speichernde Datenvolumen in MiB pro Scan (inkl. Rechenweg).",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Umrechnung in Inch & Pixel: 50,80 cm = 20 Inch → 8.000 Pixel; 30,48 cm = 12 Inch → 4.800 Pixel (1 P.)",
+        "Gesamtpixel pro Scan: 8.000 × 4.800 = 38.400.000 Pixel (1 P.)",
+        "Datenmenge in Bit und Byte: 38.400.000 × 16 Bit = 614.400.000 Bit; / 8 = 76.800.000 Byte (1 P.)",
+        "Umrechnung in MiB (Basis 1024): 76.800.000 / 1024 = 75.000 KiB; / 1024 = 73,2421875 MiB (≈ 73,24 MiB bzw. lt. Lösungserläuterung 73,25 MiB) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Division durch 1.000 statt 1.024 bei MiB (IEC-Präfix).",
+        "Vergessen, Bit durch 8 in Byte umzurechnen."
+      ]
+    },
+    {
+      "aufgabe": "2bb",
+      "punkte": 2,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        6
+      ],
+      "handlungsfeld_kontext": "Die Scans eines ganzen Produktionstages werden gespeichert (Hinweis: falls a/ba nicht gelöst, mit 100.000 Scans/Tag und 70 MiB/Scan rechnen).",
+      "fragestellung_kurz": "Ermitteln Sie das gesamte zu speichernde Datenvolumen pro Tag in TiB (auf volle TiB aufgerundet, inkl. Rechenweg).",
+      "canonical_topics": [
+        "SI- und IEC-Dateneinheiten"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Otma_Netzwerkt.md",
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Datenvolumen pro Tag in MiB: 72.000 × 73,25 MiB = 5.274.000 MiB (bzw. mit 73,2421875 MiB = 5.273.437,5 MiB; Ersatzrechnung: 100.000 × 70 = 7.000.000 MiB) (1 P.)",
+        "Umrechnung in TiB (/ 1024 / 1024 = 5,03 TiB bzw. Ersatzrechnung 6,68 TiB) und Aufrunden auf volle TiB: 6 TiB (bzw. Ersatzrechnung: 7 TiB) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Auf volle TiB abrunden statt aufrunden (5,03 TiB → 6 TiB; 6,68 TiB → 7 TiB).",
+        "Division durch 1.000 statt 1.024 bei TiB."
+      ]
+    },
+    {
+      "aufgabe": "2ca",
+      "punkte": 4,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        4
+      ],
+      "loesung_seiten": [
+        7
+      ],
+      "handlungsfeld_kontext": "Für das Speichersystem stehen 2 Festplatten je 3 TB, 7 Festplatten je 2 TB und ein PCI RAID-Hostadapter zur Verfügung. Alle vorhandenen Festplatten sollen in einer fehlertoleranten RAID-5-Konfiguration genutzt werden.",
+      "fragestellung_kurz": "Geben Sie das RAID-Level an und berechnen Sie die maximal nutzbare Nettospeicherkapazität in TB mit allen 9 Festplatten (inkl. Rechenweg).",
+      "canonical_topics": [
+        "RAID-Systeme",
+        "Hochverfügbarkeit und Redundanz"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+          "pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "RAID-Level: RAID 5 (1 P.)",
+        "Erkennen, dass bei gemischten Festplattengrößen im RAID-Verbund die kleinste Festplattenkapazität (2 TB) maßgeblich ist (9 × 2 TB) (1 P.)",
+        "Abzug einer Festplattenkapazität für Paritätsinformationen: (9 − 1) × 2 TB (1 P.)",
+        "Netto-Speicherkapazität: 16 TB (1 P.)"
+      ],
+      "typische_fallen": [
+        "Unterschiedliche Plattengrößen direkt addieren ((2 × 3 TB + 7 × 2 TB) − 2 TB = 18 TB), obwohl RAID 5 nur die kleinste Plattengröße pro Laufwerk nutzt."
+      ]
+    },
+    {
+      "aufgabe": "2cb",
+      "punkte": 2,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        7
+      ],
+      "handlungsfeld_kontext": "Zum Vergleich sollen dieselben Festplatten (2 × 3 TB und 7 × 2 TB) als JBOD (Just a Bunch of Disks) zu einem logischen Volume zusammengefasst werden.",
+      "fragestellung_kurz": "Ermitteln Sie die erreichbare Speicherkapazität in TB beim Einsatz als JBOD (inkl. Rechenweg).",
+      "canonical_topics": [
+        "RAID-Systeme"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+          "pages": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Rechenweg: (2 × 3 TB) + (7 × 2 TB) = 6 TB + 14 TB (1 P.)",
+        "Erreichbare Speicherkapazität: 20 TB (1 P.)"
+      ],
+      "typische_fallen": [
+        "Auch bei JBOD fälschlicherweise auf die kleinste Plattengröße begrenzen oder Parität abziehen."
+      ]
+    },
+    {
+      "aufgabe": "2cc",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Vergleich zwischen JBOD und RAID 0.",
+      "fragestellung_kurz": "Beschreiben Sie zwei Vorteile, die ein Laufwerksverbund als JBOD gegenüber einem RAID 0 bietet.",
+      "canonical_topics": [
+        "RAID-Systeme"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+          "pages": [
+            3,
+            5
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteil 1 (beschrieben): z. B. Unterschiedlich große Festplatten können ohne Kapazitätsverlust voll ausgenutzt/kombiniert werden (bei RAID 0 bestimmt die kleinste Platte) (2 P.)",
+        "Vorteil 2 (beschrieben): z. B. Kein RAID-Controller erforderlich oder einfache Erweiterbarkeit bestehender Systeme durch Hinzufügen weiterer Festplatten (2 P.)"
+      ],
+      "typische_fallen": [
+        "Nur Stichworte statt Beschreibung (Operator 'Beschreiben' verlangt vollständige Erklärung für 2 Punkte je Vorteil).",
+        "JBOD fälschlicherweise Ausfallsicherheit/Redundanz zuschreiben."
+      ]
+    },
+    {
+      "aufgabe": "2d",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        8
+      ],
+      "handlungsfeld_kontext": "Die im Netzwerk der Hauptverwaltung eingesetzten NAS-Speichersysteme sollen durch ein SAN (Storage Area Network) abgelöst werden.",
+      "fragestellung_kurz": "Nennen Sie drei Vorteile, die den Einsatz eines SAN gegenüber NAS begründen.",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "Hochverfügbarkeit und Redundanz"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": [
+            5,
+            8,
+            15
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteil 1: z. B. Sehr gut geeignet für Hochgeschwindigkeitsdatenverkehr / hohe Performance durch dediziertes Speichernetz (1 P.)",
+        "Vorteil 2: z. B. Erleichterte Skalierbarkeit und Ausdehnung von Kapazität und Leistung bzw. unterbrechungsfreie Online-Erweiterung (1 P.)",
+        "Vorteil 3: z. B. Zentrale Verwaltung, zeitnahe Datensicherungen, effiziente Ressourcenauslastung durch parallele Zugriffe oder hohe Kompatibilität (1 P.)"
+      ],
+      "typische_fallen": [
+        "Verwechslung von NAS (file-level über LAN) und SAN (block-level über dediziertes Netz)."
+      ]
+    },
+    {
+      "aufgabe": "2e",
+      "punkte": 4,
+      "operator": "Gegenüberstellen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        5
+      ],
+      "loesung_seiten": [
+        9
+      ],
+      "handlungsfeld_kontext": "Die produzierten Kartonrollen sollen durch einen maschinenlesbaren Aufkleber (Barcode, QR-Code oder RFID-Chip) gekennzeichnet werden.",
+      "fragestellung_kurz": "Stellen Sie in der Tabelle jeweils einen Vor- und einen Nachteil der Kennzeichnung mit QR-Code bzw. RFID-Chip gegenüber.",
+      "canonical_topics": [
+        "Computergrundbegriffe"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": [
+            8
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "QR-Code Vorteil: z. B. Verschmutzung bis zu 30 % toleriert (Fehlerkorrektur), einfach/günstig zu erstellen, winkelunabhängig lesbar oder große Datenmenge (1 P.)",
+        "QR-Code Nachteil: z. B. Vor Scan nicht für Menschen lesbar, Sichtkontakt erforderlich oder durch quadratische Form nicht für schmale Flächen/Kabel geeignet (1 P.)",
+        "RFID-Chip Vorteil: z. B. Auslesen ohne Sichtkontakt möglich, vollständige Verschmutzung wird toleriert oder große Datenmenge/wiederbeschreibbar (1 P.)",
+        "RFID-Chip Nachteil: z. B. Kostenintensiv oder aufwändige Implementierung/Herstellung (1 P.)"
+      ],
+      "typische_fallen": [
+        "Vor- und Nachteile von Barcode aus der Beispielzeile einfach wiederholen ohne Bezug auf QR-Code/RFID."
+      ]
+    },
+    {
+      "aufgabe": "3a",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [
+        9
+      ],
+      "handlungsfeld_kontext": "Für die Kommunikation zwischen den Einzelkomponenten in der Automatisierung wird der Einsatz von IPv6 statt IPv4 geprüft.",
+      "fragestellung_kurz": "Nennen Sie zwei technologische Vorteile der IPv6-Adressierung gegenüber IPv4, die für den Einsatz im Bereich IoT relevant sind.",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            38,
+            39
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Vorteil 1: z. B. Nahezu unbegrenzter Adressraum (128 Bit / 2^128 Adressen) bzw. weltweite Erreichbarkeit ohne NAT (1 P.)",
+        "Vorteil 2: z. B. Eingebaute Sicherheit (IPsec), schlankerer Header, effizienteres Routing ohne Fragmentierung oder integriertes QoS / Autokonfiguration (SLAAC) (1 P.)"
+      ],
+      "typische_fallen": [
+        "Allgemeine Netzwerk-Vorteile nennen, die nichts mit IPv6 vs. IPv4 zu tun haben."
+      ]
+    },
+    {
+      "aufgabe": "3b",
+      "punkte": 4,
+      "operator": "Angeben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [
+        9
+      ],
+      "handlungsfeld_kontext": "In einer Testumgebung wird die globale IPv6-Adresse 2001:da8:5f2d:28::/64 betrachtet, bestehend aus einem 48-Bit-Standortpräfix und einer 16-Bit-Teilnetz-ID.",
+      "fragestellung_kurz": "Identifizieren Sie Standortpräfix und Teilnetz-ID in 2001:da8:5f2d:28::/64 und geben Sie beide Teile in ungekürzter hexadezimaler Form an.",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            38,
+            39,
+            40,
+            41
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Identifikation Standortpräfix (erste 3 Blöcke = 48 Bit): 2001:da8:5f2d (1 P.)",
+        "Ungekürztes Standortpräfix (führende Null ergänzen): 2001:0da8:5f2d (1 P.)",
+        "Identifikation Teilnetz-ID (4. Block = 16 Bit): 28 (1 P.)",
+        "Ungekürzte Teilnetz-ID (führende Nullen ergänzen): 0028 (1 P.)"
+      ],
+      "typische_fallen": [
+        "Führende Nullen bei 'da8' (→ '0da8') oder '28' (→ '0028') vergessen.",
+        "Schnittstellen-ID (::/64) mit in das Präfix oder die Teilnetz-ID aufnehmen."
+      ]
+    },
+    {
+      "aufgabe": "3c",
+      "punkte": 2,
+      "operator": "Angeben",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [
+        9
+      ],
+      "handlungsfeld_kontext": "Betrachtung der 16-Bit-Teilnetz-ID der gegebenen IPv6-Adresse.",
+      "fragestellung_kurz": "Geben Sie an, wie viele Teilnetze mit der gegebenen 16-Bit-Teilnetz-ID gebildet werden können.",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            38,
+            41,
+            42
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Anzahl möglicher Teilnetze: 2^16 bzw. 65.536 Teilnetze (2 P.)"
+      ],
+      "typische_fallen": [
+        "2^16 − 2 rechnen (bei IPv6-Subnetz-IDs nicht nötig) oder 16^2 statt 2^16 berechnen."
+      ]
+    },
+    {
+      "aufgabe": "3d",
+      "punkte": 6,
+      "operator": "Vergeben",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [
+        6
+      ],
+      "loesung_seiten": [
+        10
+      ],
+      "handlungsfeld_kontext": "Abgebildete IoT-Testumgebung mit Router (2001:da8:5f2d:29::1/64), Switch (Adresse 2001:da8:5f2d:29::2/64), Sensor mit Netzwerkanschluss, Steuerung mit Netzwerk-Anschluss und Industrie-PC (Adresse 2001:da8:5f2d:29::20/64).",
+      "fragestellung_kurz": "Vergeben Sie nutzbare IPv6-Adressen und Standard-Gateways für alle fehlenden Felder (Switch-Gateway, Sensor Adresse/Gateway, Steuerung Adresse/Gateway, Industrie-PC Gateway), sodass Endgeräte und Netzwerkgeräte adressseitig getrennt bleiben und Fernwartung über den Router möglich ist.",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            39,
+            40,
+            43
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Switch Gateway: 2001:da8:5f2d:29::1/64 (oder ::1 ohne Präfixlänge) (1 P.)",
+        "Sensor Adresse (eindeutig im Subnetz 2001:da8:5f2d:29::/64, getrennt von ::1/::2, z. B. 2001:da8:5f2d:29::18/64 oder ::21/64) (1 P.)",
+        "Sensor Gateway: 2001:da8:5f2d:29::1/64 (1 P.)",
+        "Steuerung Adresse (eindeutig im Subnetz 2001:da8:5f2d:29::/64, getrennt von ::1/::2, z. B. 2001:da8:5f2d:29::19/64 oder ::22/64) (1 P.)",
+        "Steuerung Gateway: 2001:da8:5f2d:29::1/64 (1 P.)",
+        "Industrie-PC Gateway: 2001:da8:5f2d:29::1/64 (1 P.)"
+      ],
+      "typische_fallen": [
+        "Falsches Subnetz (:28:: statt :29::) aus Aufgabe 3b übernehmen.",
+        "Adressen doppelt vergeben oder Endgeräte-Adressen mit Netzwerkgeräte-Adressen (::1, ::2) vermischen.",
+        "Gateway-Eintrag beim Switch vergessen (nötig für Fernwartung aus anderem Teilnetz)."
+      ]
+    },
+    {
+      "aufgabe": "3e",
+      "punkte": 2,
+      "operator": "Angeben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        7
+      ],
+      "loesung_seiten": [
+        10
+      ],
+      "handlungsfeld_kontext": "Auf dem IoT-Gerät 1 soll die Erreichbarkeit des Loopback-Interfaces und des Standard-Gateways auf der Kommandozeile geprüft werden.",
+      "fragestellung_kurz": "Geben Sie die erforderlichen Kommandozeilenbefehle zur Prüfung der Erreichbarkeit des IPv6-Loopback-Interfaces und des Standard-Gateways an.",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting",
+        "Netzwerktechnik und Netzplan"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            37,
+            40
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Loopback-Interface prüfen: ping ::1 (1 P.)",
+        "Standard-Gateway prüfen: ping 2001:da8:5f2d:29::1 (alternativ traceroute/tracert/hping3) (1 P.)"
+      ],
+      "typische_fallen": [
+        "IPv4-Loopback (127.0.0.1) statt IPv6-Loopback (::1) angeben."
+      ]
+    },
+    {
+      "aufgabe": "3f",
+      "punkte": 2,
+      "operator": "Angeben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [
+        7
+      ],
+      "loesung_seiten": [
+        10
+      ],
+      "handlungsfeld_kontext": "Nach Eingabe von 'ip addr' erscheint u. a. die Ausgabe fe80::62eb:69ff:fed2:d2a6/64, obwohl diese Adresse nicht manuell konfiguriert wurde.",
+      "fragestellung_kurz": "Geben Sie den Grund an, warum die nicht konfigurierte IPv6-Adresse fe80::62eb:69ff:fed2:d2a6/64 angezeigt wird, und benennen Sie die Adressart.",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+          "pages": [
+            38,
+            39
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Adressart: Link-Local-(Unicast-)Adresse (1 P.)",
+        "Grund: Wird vom Netzwerkadapter automatisch selbst zugewiesen (Autokonfiguration aus MAC-Adresse/EUI-64), auch ohne manuelle Vergabe oder DHCPv6 (1 P.)"
+      ],
+      "typische_fallen": [
+        "fe80::/10 mit Unique-Local-Adressen (fc00::/7) oder Global-Unicast-Adressen verwechseln."
+      ]
+    },
+    {
+      "aufgabe": "3g",
+      "punkte": 10,
+      "operator": "Berechnen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [
+        7
+      ],
+      "loesung_seiten": [
+        10
+      ],
+      "handlungsfeld_kontext": "Beschaffung von 30 mobilen, robusten Geräten. Drei Angebote: Noteplus AG (1.000 EUR, Ab Werk 15 EUR, 5 Wochen, Gut, Öfter kleine Mängel), Notebook-Clever.de (1.100 EUR, Frachtfrei 10 EUR, 3 Wochen, Durchschnitt, ohne Beanstandung), PC-Genie KG (1.300 EUR, Frei Haus, 1 Woche, Sehr gut, Sehr gutes Kulanzverhalten).",
+      "fragestellung_kurz": "Berechnen Sie den Bezugspreis pro Stück, bewerten Sie die Kriterien (Bezugspreis Gewichtung 11, Lieferzeit 8, Qualität 9, Erfahrung 5) mit der Skala 1 (schwach) bis 3 (sehr gut), führen Sie den gewichteten Angebotsvergleich durch und entscheiden Sie sich für den geeigneten Lieferanten.",
+      "canonical_topics": [
+        "Angebotsvergleich und Nutzwertanalyse",
+        "Bezugskalkulation und Verkaufskalkulation"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": [
+            20,
+            21,
+            25,
+            26,
+            27,
+            53,
+            54
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Bezugspreis pro Stück: Noteplus AG 1.015 EUR (oder 1.000 EUR lt. Musterlösungshinweis), Notebook-Clever.de 1.110 EUR (bzw. 1.100 EUR bei Frachtfrei), PC-Genie KG 1.300 EUR (2 P.)",
+        "Punktbewertung (1-3) für alle 4 Kriterien je Anbieter: Noteplus (3, 1, 2, 1), Notebook-Clever.de (2, 2, 1, 2), PC-Genie KG (1, 3, 3, 3) (3 P.)",
+        "Gewichtete Punktzahlen berechnen: Noteplus (33 + 8 + 18 + 5 = 64), Notebook-Clever.de (22 + 16 + 9 + 10 = 57), PC-Genie KG (11 + 24 + 27 + 15 = 77) (3 P.)",
+        "Begründete Lieferantenentscheidung: PC-Genie KG, Frankfurt mit höchster Gesamtpunktzahl (77 Punkte) (2 P.)"
+      ],
+      "typische_fallen": [
+        "Bezugspreis-Skala falsch herum anwenden (niedrigster Preis muss 3 Punkte erhalten, nicht 1 Punkt).",
+        "Lieferkosten pro Stück (Ab Werk: 15 EUR) nicht auf den Bareinkaufspreis addieren."
+      ]
+    },
+    {
+      "aufgabe": "4aa",
+      "punkte": 3,
+      "operator": "Angeben",
+      "aufgabentyp": "sql",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        11
+      ],
+      "handlungsfeld_kontext": "Tabelle ProductionData(OrderID [PK], Width, Length, Thickness, Quantity) mit Ganzzahlen in mm.",
+      "fragestellung_kurz": "Geben Sie den SQL-Befehl an, der Width, Length, Thickness und Quantity der OrderID 736298 ausgibt (ohne OrderID in der Ergebnismenge).",
+      "canonical_topics": [
+        "SQL-Grundlagen und SELECT-Abfragen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [
+            25,
+            26,
+            27
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "SELECT Width, Length, Thickness, Quantity (OrderID explizit weglassen) (1 P.)",
+        "FROM ProductionData (1 P.)",
+        "WHERE OrderID = 736298; (1 P.)"
+      ],
+      "typische_fallen": [
+        "SELECT * verwenden (gibt verbotenerweise auch OrderID aus).",
+        "OrderID in Anführungszeichen setzen, obwohl alle Datentypen Ganzzahlen sind."
+      ]
+    },
+    {
+      "aufgabe": "4ab",
+      "punkte": 4,
+      "operator": "Angeben",
+      "aufgabentyp": "sql",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        11
+      ],
+      "handlungsfeld_kontext": "Tabelle ProductionData(OrderID [PK], Width, Length, Thickness, Quantity).",
+      "fragestellung_kurz": "Geben Sie den SQL-Befehl an, der ermittelt, wie viele Produktionsaufträge für Wellpappen mit einer Dicke von 2 mm in der Datenbank gespeichert wurden.",
+      "canonical_topics": [
+        "SQL-Aggregatfunktionen und Gruppierung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [
+            37,
+            38,
+            40
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [
+            33,
+            34,
+            36
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "COUNT(*) (bzw. COUNT(OrderID)) zur Zählung der Produktionsaufträge (1 P.)",
+        "FROM ProductionData (1 P.)",
+        "Filterung auf Thickness = 2 (über WHERE Thickness = 2 oder GROUP BY Thickness HAVING Thickness = 2) (1 P.)",
+        "Korrekte SQL-Syntax inkl. Semikolon (1 P.)"
+      ],
+      "typische_fallen": [
+        "SUM(Quantity) statt COUNT(*) verwenden (gefragt ist nach der Anzahl der Produktionsaufträge, nicht der gefertigten Stückzahl)."
+      ]
+    },
+    {
+      "aufgabe": "4ac",
+      "punkte": 4,
+      "operator": "Angeben",
+      "aufgabentyp": "sql",
+      "klausur_seiten": [
+        8
+      ],
+      "loesung_seiten": [
+        11
+      ],
+      "handlungsfeld_kontext": "Tabelle ProductionData(OrderID [PK], Width, Length, Thickness, Quantity).",
+      "fragestellung_kurz": "Geben Sie den SQL-Befehl an, der die Gesamtanzahl gefertigter Wellpappen mit Thickness = 2, Width = 200 und Length = 300 ermittelt.",
+      "canonical_topics": [
+        "SQL-Aggregatfunktionen und Gruppierung"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": [
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [
+            33,
+            34,
+            35
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "SELECT SUM(Quantity) (1 P.)",
+        "FROM ProductionData (1 P.)",
+        "WHERE Width = 200 AND Length = 300 AND Thickness = 2 (1 P.)",
+        "Korrekte SQL-Syntax (optional mit GROUP BY Width/Length/Thickness und Semikolon) (1 P.)"
+      ],
+      "typische_fallen": [
+        "COUNT(*) statt SUM(Quantity) verwenden.",
+        "OR statt AND bei der Verknüpfung der drei Maßbedingungen verwenden."
+      ]
+    },
+    {
+      "aufgabe": "4b",
+      "punkte": 7,
+      "operator": "Ergänzen",
+      "aufgabentyp": "implementierung",
+      "klausur_seiten": [
+        11
+      ],
+      "loesung_seiten": [
+        12
+      ],
+      "handlungsfeld_kontext": "Steuerung der Walzanlage über launchTask(result[]). Array result[0..3] enthält Breite, Länge, Dicke und Anzahl. API: setRollerDim(int,int,int), rollerStart() (1 Stück), bool getEmergencyStop() (true = Notaus ausgelöst).",
+      "fragestellung_kurz": "Ergänzen Sie das Struktogramm launchTask(result[]) nach 'int i = 0' und 'bool emergencyStop = getEmergencyStop()' um den Aufruf von setRollerDim und die Schleife zur Produktion von result[3] Wellpappen unter Prüfung von emergencyStop.",
+      "canonical_topics": [
+        "Programmablaufdarstellungen",
+        "Schleifen",
+        "Arrays und Datenstrukturen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": [
+            17,
+            20,
+            32
+          ]
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_02_Unternehmenswiki_7_Block.md",
+          "pages": [
+            58,
+            68
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "setRollerDim(result[0], result[1], result[2]) vor der Schleife aufrufen (2 P.)",
+        "Kopfgesteuerte Schleifenbedingung: wiederhole solange i < result[3] und emergencyStop == false (2 P.)",
+        "Schleifenzähler erhöhen: i = i + 1 (1 P.)",
+        "Produktionsaufruf: rollerStart() (1 P.)",
+        "Aktualisierung Notaus-Status in der Schleife: emergencyStop = getEmergencyStop() (1 P.)"
+      ],
+      "typische_fallen": [
+        "Off-by-One-Fehler (i <= result[3] bei Startwert i = 0 produziert ein Stück zu viel).",
+        "getEmergencyStop() innerhalb der Schleife nicht erneut abfragen (Endlos-Produktion trotz Notaus).",
+        "Indizes von result[] (0=Breite, 1=Länge, 2=Dicke, 3=Anzahl) vertauschen."
+      ]
+    },
+    {
+      "aufgabe": "4c",
+      "punkte": 6,
+      "operator": "Vervollständigen",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [
+        12,
+        13
+      ],
+      "loesung_seiten": [
+        12
+      ],
+      "handlungsfeld_kontext": "Erweiterung der relationalen Datenbank auf dem Hostrechner 'Steuerungs-PC'. Mehrere Walzanlagen (WID/Maschinennummer, Bezeichnung, Baujahr, Spezifikation/Dicken) produzieren jeweils Produktionsdaten (Breite, Länge, Dicke, Anzahl/OrderID, Zeitstempel).",
+      "fragestellung_kurz": "Vervollständigen Sie das vorgegebene ERM in Chen-Notation zwischen 'Walzanlage' und 'Produktionsdaten' mit Beziehungsname, Kardinalitäten und allen erforderlichen Attributen inkl. unterstrichenen Primärschlüsseln (Fremdschlüssel optional).",
+      "canonical_topics": [
+        "Datenbankmodellierung und ER-Modell"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": [
+            58,
+            59,
+            60
+          ]
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Beziehung benennen (z. B. 'liefern' / 'produzieren') und Kardinalität 1:n (1 auf Seite Walzanlage, n auf Seite Produktionsdaten) eintragen (2 P.)",
+        "Attribute Walzanlage in Ovalen: Spezifikation (Dicke), Bezeichnung, Baujahr sowie Primärschlüssel (z. B. WID / Maschinennummer, unterstrichen) (2 P.)",
+        "Attribute Produktionsdaten in Ovalen: Breite, Länge, Dicke, Zeitstempel (und Anzahl) sowie Primärschlüssel (z. B. OrderID, unterstrichen; optional FK WID#) (2 P.)"
+      ],
+      "typische_fallen": [
+        "Primärschlüssel nicht unterstreichen (explizit laut Hinweis auf Seite 13 und Lösungshinweis bewertet).",
+        "Kardinalität 1:n verwechseln (eine Walzanlage liefert viele Produktionsdatensätze, nicht umgekehrt)."
+      ]
+    }
+  ]
+}

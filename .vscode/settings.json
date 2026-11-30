@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^ruby \\.agents/skills/ap-lerncoach/scripts/vault_lookup\\.rb find \"ER Diagramm\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

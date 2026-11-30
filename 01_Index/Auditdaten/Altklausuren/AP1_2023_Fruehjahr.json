@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "exam_id": "AP1_2023_Fruehjahr",
+  "pruefung": "AP1",
+  "jahr": 2023,
+  "termin": "Fruehjahr",
+  "titel": "AP1 Frühjahr 2023 – Einrichten eines IT-gestützten Arbeitsplatzes",
+  "klausur_pdf": "06_Altklausuren/AP1/AP1_2023_Fruehjahr_Aufgaben.pdf",
+  "klausur_sha256": "da3724f1e9a5cba92e0821348471e530c8b6e1e42745b90df4443c063562d803",
+  "klausur_seiten_gesamt": 14,
+  "loesung_pdf": "06_Altklausuren/Loesungen/AP1_2023_Fruehjahr_Loesung.pdf",
+  "loesung_sha256": "7d50b896f3e8e0842b6228c1132988a191594d50b8f3e2bfdcb6ffbec3399f09",
+  "loesung_seiten_gesamt": 5,
+  "gesamt_punkte": 100,
+  "visual_checked": true,
+  "audit_date": "2026-11-30",
+  "review_paths": {
+    "klausur_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2023_Fruehjahr/klausur",
+    "klausur_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2023_Fruehjahr/klausur_extract.json",
+    "loesung_images": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2023_Fruehjahr/loesung",
+    "loesung_extract_json": "/tmp/ap_lernhelfer_altklausuren/review/AP1_2023_Fruehjahr/loesung_extract.json"
+  },
+  "tasks": [
+    {
+      "aufgabe": "1a",
+      "punkte": 4,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [2, 11],
+      "loesung_seiten": [2],
+      "handlungsfeld_kontext": "Die SecuRita AG aus dem Finanzsektor plant, ihre Arbeitsumgebungen von einem Großraumbüro mit festen Arbeitsplätzen auf eine flexible Struktur umzustellen und vergleicht dafür vier Arbeitsplatzrechner-Modelle aus dem Belegsatz.",
+      "fragestellung_kurz": "Je einen Vorteil und einen Nachteil für Notebook, All-in-One-PC, Thin-Client und Desktop-Rechner nennen.",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "Angebotsvergleich und Nutzwertanalyse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Begriffe_Computerwelt_Gitterratsel.md",
+          "pages": "1"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": "8"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Notebook: Vorteil z. B. mobil; Nachteil z. B. teuer (1 P.)",
+        "All-in-One-PC: Vorteil z. B. preisgünstig in der Anschaffung; Nachteil z. B. schlechte Wartbarkeit und Erweiterbarkeit (1 P.)",
+        "Thin-Client: Vorteil z. B. günstig; Nachteil z. B. benötigt Serververbindung (1 P.)",
+        "Desktop-Rechner: Vorteil z. B. gut erweiterbar; Nachteil z. B. Platzbedarf (1 P.)",
+        "Andere sachgerechte Nennungen sind ebenfalls zulässig."
+      ],
+      "typische_fallen": [
+        "Vorteile und Nachteile zu allgemein formulieren, statt auf typische Geräteigenschaften (Mobilität, Erweiterbarkeit, Serverabhängigkeit, Platzbedarf) abzustellen",
+        "All-in-One-PC mit klassischem Desktop-Rechner verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "1b",
+      "punkte": 16,
+      "operator": "Ergänzen",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [2, 11],
+      "loesung_seiten": [2],
+      "handlungsfeld_kontext": "Für die vier Arbeitsplatzrechner-Modelle (Notebook 1.432,00 EUR, All-in-One-PC 582,00 EUR, Thin-Client 252,00 EUR zzgl. Zubehör 226,00 EUR, Desktop-Rechner 592,68 EUR zzgl. Zubehör 226,00 EUR) soll eine Nutzwertanalyse anhand von sechs gewichteten Kriterien vervollständigt werden.",
+      "fragestellung_kurz": "Fehlende Punktwerte (1–4, je Kriterium jeder Wert genau einmal) und gewichtete Punkte (gP) in der Nutzwertanalyse ergänzen sowie für jedes der vier Modelle die Gesamtsumme der gP berechnen.",
+      "canonical_topics": [
+        "Angebotsvergleich und Nutzwertanalyse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "25-29, 54"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "12 Punkte für die richtige Vergabe der 12 fehlenden Einzelpunkte (je 1–4 pro Kriterium, jeder Wert genau einmal): Platzbedarf (15 %): Thin-Client 4, Desktop 1; Ergonomie (20 %): All-in-One-PC 1, Desktop 3; Performance (10 %): All-in-One-PC 1, Desktop 4; Kosten f. Wartung und Erweiterung (15 %): Desktop 3; Preis (20 %): Notebook 1, All-in-One-PC 3, Thin-Client 4, Desktop 2 (12 P.)",
+        "4 Punkte für die Summen der gewichteten Punkte (Auswertung): Notebook = 2,3; All-in-One-PC = 1,9; Thin-Client = 3,2; Desktop = 2,6 (4 P.)",
+        "Hinweis: Für die Berechnung der einzelnen gP-Felder werden keine separaten Punkte vergeben."
+      ],
+      "typische_fallen": [
+        "Vergessen, beim Thin-Client und Desktop-Rechner im Belegsatz das benötigte Zubehör (Monitor 192,00 EUR + Tastatur/Maus 34,00 EUR = 226,00 EUR) zum Preis hinzuzurechnen (Thin-Client gesamt 478 EUR, Desktop gesamt 818,68 EUR)",
+        "Einen Punktwert (1–4) innerhalb eines Kriteriums doppelt vergeben, obwohl jede Bewertung pro Zeile nur einmal zulässig ist",
+        "Gewichtung in Prozent nicht als Faktor (z. B. 15 % = 0,15) mit der Punktzahl multiplizieren"
+      ]
+    },
+    {
+      "aufgabe": "1c",
+      "punkte": 4,
+      "operator": "Begründen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [2],
+      "loesung_seiten": [2],
+      "handlungsfeld_kontext": "Auf Basis der abgeschlossenen Nutzwertanalyse soll eine begründete Modellentscheidung für die geplante flexible Arbeitsumgebung der SecuRita AG getroffen werden.",
+      "fragestellung_kurz": "Sich unter Berücksichtigung der geplanten Modernisierung der Arbeitsumgebung für eines der vier Modelle entscheiden und die Entscheidung begründen.",
+      "canonical_topics": [
+        "Angebotsvergleich und Nutzwertanalyse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "27-29, 53-54"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Schlüssige Auswahl eines Modells passend zur Nutzwertanalyse und zur flexiblen Bürostruktur (z. B. Thin-Clients oder Notebooks) (1–2 P.)",
+        "Nachvollziehbare Begründung mit Bezug auf die Modernisierung (z. B. Thin-Client unterstützt am besten einen wechselnden Arbeitsplatz / Desk-Sharing und erzielt den höchsten Nutzwert von 3,2) (2–3 P.)",
+        "Mit entsprechender Begründung sind verschiedene Varianten möglich (max. 4 P.)."
+      ],
+      "typische_fallen": [
+        "Nur das Ergebnis der Nutzwertanalyse nennen, ohne Bezug zur geforderten Modernisierung (flexible Arbeitsplätze) herzustellen"
+      ]
+    },
+    {
+      "aufgabe": "1d",
+      "punkte": 2,
+      "operator": "Begründen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [3],
+      "loesung_seiten": [2],
+      "handlungsfeld_kontext": "Die bestehende Nutzwertanalyse für die Arbeitsplatzrechner soll um ein weiteres praxisrelevantes Entscheidungskriterium ergänzt werden.",
+      "fragestellung_kurz": "Ein weiteres sinnvolles Kriterium für die Nutzwertanalyse angeben und den Vorschlag begründen.",
+      "canonical_topics": [
+        "Angebotsvergleich und Nutzwertanalyse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "25-28"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Sinnvolles Kriterium angeben, z. B. Energieverbrauch oder Unterstützung für einen flexiblen Arbeitsplatz (1 P.)",
+        "Passende Begründung, z. B. Kosteneinsparung / CO2-Einsparung beim Energieverbrauch bzw. Beitrag zur geplanten Modernisierung der Büroumgebung (1 P.)"
+      ],
+      "typische_fallen": [
+        "Ein Kriterium nennen, das bereits in der Tabelle vorkommt (Platzbedarf, Ergonomie, Performance, Verfügbarkeit, Kosten f. Wartung/Erweiterung, Preis)"
+      ]
+    },
+    {
+      "aufgabe": "2aa",
+      "punkte": 10,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [3],
+      "loesung_seiten": [3],
+      "handlungsfeld_kontext": "Die SecuRita AG möchte 3.500 neue Notebooks beschaffen und vergleicht Angebote von notebooks-guenstiger.de (886,31 EUR, frachtfrei), SMART Notebooks (901,25 EUR, frei Haus) und Tech-ware (1.071,00 EUR, 20 % Rabatt, 2 % Skonto, ab Werk) inkl. Speditionskosten (Rollgeld Verladestation 45 EUR/100 Stk., Fracht 100 EUR/100 Stk., Rollgeld Entladestation 55 EUR/100 Stk.).",
+      "fragestellung_kurz": "Den Bezugspreis pro Notebook für alle drei Anbieter durch Ergänzung der zehn leeren Tabellenfelder (Rabatt, Zieleinkaufspreis, Skonto, Bareinkaufspreis, Bezugskosten, Bezugspreis) ermitteln.",
+      "canonical_topics": [
+        "Bezugskalkulation und Verkaufskalkulation"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "21, 30-32, 47-53"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "notebooks-guenstiger.de (frachtfrei → Käufer trägt Rollgeld ab Entladestation: 55 EUR / 100 = 0,55 EUR): Bezugskosten = 0,55 EUR (1 P.), Bezugspreis = 886,86 EUR (1 P.)",
+        "SMART Notebooks (frei Haus → Verkäufer trägt alle Lieferkosten): Bezugskosten = 0 EUR (1 P.), Bezugspreis = 901,25 EUR (1 P.)",
+        "Tech-ware (ab Werk → Käufer trägt alle Lieferkosten: (45 + 100 + 55) / 100 = 2,00 EUR): Lieferantenrabatt (20 %) = 214,20 EUR (1 P.), Zieleinkaufspreis = 856,80 EUR (1 P.), Lieferantenskonto (2 %) = 17,14 EUR (1 P.), Bareinkaufspreis = 839,66 EUR (1 P.), Bezugskosten = 2,00 EUR (1 P.), Bezugspreis = 841,66 EUR (1 P.)",
+        "Jedes der 10 leeren Felder wird mit 1 Punkt bewertet."
+      ],
+      "typische_fallen": [
+        "Bei „frachtfrei“ (notebooks-guenstiger.de) übersehen, dass der Käufer das Rollgeld ab Entladestation (55 EUR / 100 Stk. = 0,55 EUR) selbst trägt",
+        "Skonto vom Listen-EK-Preis statt vom Zieleinkaufspreis (856,80 EUR) berechnen",
+        "Die Speditionskosten pro 100 Stück nicht auf 1 Stück umrechnen"
+      ]
+    },
+    {
+      "aufgabe": "2ab",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [3],
+      "loesung_seiten": [3],
+      "handlungsfeld_kontext": "Nach dem quantitativen Bezugspreisvergleich entscheidet sich das Unternehmen dennoch für einen Lieferanten mit einem höheren Bezugspreis.",
+      "fragestellung_kurz": "Drei mögliche Gründe nennen, warum ein Lieferant mit einem höheren Bezugspreis gewählt wurde.",
+      "canonical_topics": [
+        "Angebotsvergleich und Nutzwertanalyse"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "25-29, 53-54"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je treffendem qualitativen Grund 1 P. (max. 3 P.), z. B.: Höhere Zuverlässigkeit / Termintreue (1 P.)",
+        "Großzügigeres Kulanzverhalten / bessere Garantiebedingungen (1 P.)",
+        "Guter Service / Support (1 P.)",
+        "Niedrige Reklamationsquote / höhere Produktqualität (1 P.)"
+      ],
+      "typische_fallen": [
+        "Nur Preis- oder Rabattargumente wiederholen statt qualitativer Lieferantenkriterien"
+      ]
+    },
+    {
+      "aufgabe": "2ba",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [4],
+      "loesung_seiten": [3],
+      "handlungsfeld_kontext": "Die Best-IT-Service GmbH bietet alternativ zum Kauf der 3.500 Notebooks für 300.000,00 EUR einen 5-jährigen Leasingvertrag über monatlich 6.000,00 EUR mit Kaufoption an.",
+      "fragestellung_kurz": "Das Grundprinzip von Leasing beschreiben und dabei die Eigentums- und Besitzverhältnisse erklären.",
+      "canonical_topics": [
+        "Besitz, Eigentum und Rechtssubjekte",
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "6, 9-10"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Grundprinzip: Zeitlich begrenztes, vertraglich vereinbartes Nutzungsrecht an Gebäuden oder beweglichen Anlagegütern gegen laufende Raten (2 P.)",
+        "Eigentümer ist der Leasinggeber (1 P.)",
+        "Besitzer ist der Leasingnehmer (1 P.)"
+      ],
+      "typische_fallen": [
+        "Eigentum (rechtliche Herrschaft, bleibt beim Leasinggeber) und Besitz (tatsächliche Sachherrschaft, liegt beim Leasingnehmer) verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "2bb",
+      "punkte": 3,
+      "operator": "Ermitteln",
+      "aufgabentyp": "berechnung",
+      "klausur_seiten": [4],
+      "loesung_seiten": [3],
+      "handlungsfeld_kontext": "Für die Beschaffung der 3.500 Notebooks liegen ein Kaufangebot über 300.000,00 EUR und ein Leasingangebot über 5 Jahre zu monatlich 6.000,00 EUR vor.",
+      "fragestellung_kurz": "Den Kaufpreis (300.000,00 EUR) mit den Gesamtkosten des Leasings (5 Jahre à 6.000,00 EUR/Monat) vergleichen und den Differenzbetrag ermitteln.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": "16-18"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Kaufpreis: 300.000 EUR (0,5–1 P.)",
+        "Leasinggesamtkosten: 6.000 EUR × 60 Monate (5 Jahre) = 360.000 EUR (1 P.)",
+        "Differenzbetrag: Leasing ist um 60.000 EUR teurer als Kauf (1 P.)"
+      ],
+      "typische_fallen": [
+        "Mit 5 Jahren statt 60 Monaten multiplizieren (6.000 × 5 = 30.000 EUR)",
+        "Nur die Leasinggesamtkosten berechnen, aber den explizit geforderten Differenzbetrag nicht angeben"
+      ]
+    },
+    {
+      "aufgabe": "2bc",
+      "punkte": 3,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [4],
+      "loesung_seiten": [3],
+      "handlungsfeld_kontext": "Trotz höherer Gesamtkosten zieht das Unternehmen einen Leasingvertrag für die IT-Ausstattung in Betracht.",
+      "fragestellung_kurz": "Drei Vorteile nennen, die für einen Leasingvertrag sprechen.",
+      "canonical_topics": [
+        "Wirtschaftlichkeit und Rechnungswesen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP.md",
+          "pages": "16-17"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je treffendem Vorteil 1 P. (max. 3 P.), z. B.: Liquidität wird zunächst nur in Höhe der ersten Rate gebunden (1 P.)",
+        "Eigenkapital wird nicht gemindert / Kreditspielraum bleibt erhalten (1 P.)",
+        "Schnellere Anpassung an den technischen Fortschritt (1 P.)",
+        "Weitere zulässige Punkte: Keine Sicherheiten notwendig (Leasinggeber bleibt Eigentümer), leichtere Planung durch feste Leasingraten, steuerliche Vorteile"
+      ],
+      "typische_fallen": [
+        "Zwei inhaltlich identische Aussagen zur Liquidität/Eigenkapitalschonung als getrennte Punkte werten"
+      ]
+    },
+    {
+      "aufgabe": "2bd",
+      "punkte": 2,
+      "operator": "Erläutern",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [4],
+      "loesung_seiten": [3],
+      "handlungsfeld_kontext": "Das Leasingangebot der Best-IT-Service GmbH enthält am Ende der fünfjährigen Laufzeit eine Kaufoption.",
+      "fragestellung_kurz": "Den Begriff Kaufoption im Rahmen eines Leasingvertrags erläutern.",
+      "canonical_topics": [
+        "Kaufvertrag und Geschäftsfähigkeit"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript.md",
+          "pages": "7, 9-10"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Nach Vertragsablauf hat der Leasingnehmer das Recht (keine Pflicht), den gemieteten Gegenstand zum Restwert oder Buchwert zu übernehmen bzw. zu kaufen (2 P.)."
+      ],
+      "typische_fallen": [
+        "Kaufoption als Kaufpflicht darstellen oder den Übernahmepreis (Restwert/Buchwert) weglassen"
+      ]
+    },
+    {
+      "aufgabe": "3a",
+      "punkte": 4,
+      "operator": "Benennen",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [5],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Zur Einordnung der Funktionsebenen eines PCs im Rahmen der Betriebssystemsicherheit wird ein Schichten- bzw. Schalenmodell mit der mittleren Schicht „Betriebssystem“ betrachtet.",
+      "fragestellung_kurz": "Im Schalenmodell eine Schicht oberhalb und eine Schicht unterhalb des Betriebssystems benennen und in der Tabelle jeweils eine Funktion der benannten Schichten beschreiben.",
+      "canonical_topics": [
+        "Computergrundbegriffe",
+        "Programm und Software"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": "1-3"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": "8"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Schicht oberhalb des Betriebssystems benennen und Funktion beschreiben, z. B. Anwendung / Textverarbeitung → Erstellung von Textdokumenten (2 P.)",
+        "Schicht unterhalb des Betriebssystems benennen und Funktion beschreiben, z. B. UEFI/BIOS → Bereitstellung einer einheitlichen Schnittstelle zwischen Hardware und Betriebssystem, oder PC-Hardware → Verarbeitung und Speicherung von Daten (2 P.)"
+      ],
+      "typische_fallen": [
+        "Die Schichten oberhalb (Anwendungssoftware) und unterhalb (Firmware/BIOS/UEFI bzw. Hardware) im Schalenmodell vertauschen",
+        "Nur die Schichtnamen ins Diagramm eintragen, aber die Funktionsbeschreibung in der Tabelle darunter vergessen"
+      ]
+    },
+    {
+      "aufgabe": "3ba",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [5],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Bei der Recherche zur Absicherung von Windows-10-Systemen stößt das Unternehmen auf eine Veröffentlichung des Bundesamts für Sicherheit in der Informationstechnik (BSI).",
+      "fragestellung_kurz": "Zwei allgemeine Aufgaben des BSI nennen.",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Sicherheitsmanagement und Maßnahmen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "3, 47"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je treffender Aufgabe 1 P. (max. 2 P.), z. B.: Anlaufstelle für Unternehmen und Bürger zum Thema IT-Sicherheit (1 P.)",
+        "Erarbeitung von Standards zur IT-Sicherheit (z. B. IT-Grundschutz) (1 P.)",
+        "Schutz der IT-Systeme des Bundes (1 P.)",
+        "Weitere Aufgaben laut BSI-Gesetz sind ebenfalls zulässig."
+      ],
+      "typische_fallen": [
+        "Aufgaben des BSI (IT-Sicherheit, Standards, Schutz der Bundes-IT) mit Aufgaben von Datenschutzbehörden (DSGVO-Aufsicht) verwechseln"
+      ]
+    },
+    {
+      "aufgabe": "3bb",
+      "punkte": 2,
+      "operator": "Erklären",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [5],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Die zitierte BSI-Studie „SiSyPHuS Win10“ behandelt unter anderem die Härtung von Betriebssystemen.",
+      "fragestellung_kurz": "Den Begriff der „Härtung“ eines Betriebssystems erklären.",
+      "canonical_topics": [
+        "Sicherheitsmanagement und Maßnahmen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "3"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": "4"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Reduktion von Angriffsmöglichkeiten / Minimierung der Angriffsfläche eines Systems, z. B. durch Deaktivierung von nicht notwendigen Diensten und Funktionen (2 P.)."
+      ],
+      "typische_fallen": [
+        "Härtung mit reiner Virenscanner-Installation oder Backup gleichsetzen, statt auf die Reduzierung der Angriffsfläche abzustellen"
+      ]
+    },
+    {
+      "aufgabe": "3bc",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Im Anschluss an die Begriffsdefinition sollen konkrete Härtungsmaßnahmen für Arbeitsplatz-Betriebssysteme benannt werden.",
+      "fragestellung_kurz": "Zwei konkrete Beispiele für eine Härtung eines Betriebssystems nennen.",
+      "canonical_topics": [
+        "Sicherheitsmanagement und Maßnahmen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "3"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Netzplan_251022_160116.md",
+          "pages": "1"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je treffendem Beispiel 1 P. (max. 2 P.), z. B.: Entfernung oder Deaktivierung nicht zwingend erforderlicher Softwarekomponenten/Dienste (1 P.)",
+        "Reduzierung von Rechten und ihrer Vererbung auf das minimal notwendige Maß (Least Privilege) (1 P.)",
+        "Weitere zulässige Beispiele: Nutzung von Verschlüsselung (z. B. Datenübertragung), nicht benötigte Benutzerkonten löschen, nicht benötigte Ports schließen"
+      ],
+      "typische_fallen": [
+        "Physische Sicherheitsmaßnahmen (z. B. Türschloss) statt Betriebssystem-Härtungsmaßnahmen nennen"
+      ]
+    },
+    {
+      "aufgabe": "3bd",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Laut BSI lassen sich viele Angriffe bereits mit vorhandenen Bordmitteln eines Betriebssystems erkennen oder verhindern.",
+      "fragestellung_kurz": "Zwei Systemwerkzeuge („Bordmittel“) eines Betriebssystems nennen, mit denen die IT-Sicherheit erhöht werden kann.",
+      "canonical_topics": [
+        "Sicherheitsmanagement und Maßnahmen",
+        "IT-Sicherheit Grundlagen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": "4, 6-7"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je treffendem Bordmittel 1 P. (max. 2 P.), z. B.: Firewall (1 P.)",
+        "Virenschutz (1 P.)",
+        "Weitere zulässige Nennungen: Datensicherung, Benutzerverwaltung / Rechteverwaltung"
+      ],
+      "typische_fallen": [
+        "Externe Drittanbieter-Tools statt integrierter Betriebssystem-Bordmittel nennen"
+      ]
+    },
+    {
+      "aufgabe": "3be",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Das BSI stellt empfohlene Konfigurationseinstellungen direkt als importierbare Gruppenrichtlinienobjekte (GPO) für Windows bereit.",
+      "fragestellung_kurz": "Beschreiben, wozu Gruppenrichtlinien auf einem Arbeitsplatzrechner eingesetzt werden können.",
+      "canonical_topics": [
+        "Sicherheitsmanagement und Maßnahmen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann.md",
+          "pages": "3"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Digitale Richtlinie für verschiedene Einstellungen (Computer und Benutzer) zur zentralen Administration (1–2 P.)",
+        "Gruppenrichtlinien (Group Policies) erlauben Administratoren die zentrale Vorgabe von Einstellungen für einen oder mehrere Rechner; die Einstellungen werden festgeschrieben und können durch Anwender nicht geändert werden (2 P.)",
+        "Konkrete Einstellungsbeispiele (z. B. Passworteinstellungen, Sperrung von Konfigurationsmöglichkeiten) sind ebenfalls korrekt."
+      ],
+      "typische_fallen": [
+        "Nur ein einzelnes Beispiel nennen, ohne den zentralen Vorgabe- und Durchsetzungscharakter (nicht durch Benutzer änderbar) zu beschreiben"
+      ]
+    },
+    {
+      "aufgabe": "3ca",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Neben der Härtung empfiehlt das BSI eine gezielte Protokollierung von Aktivitäten an den einzelnen Arbeitsplatzrechnern.",
+      "fragestellung_kurz": "Beschreiben, inwiefern eine Protokollierung (Logging) zur Erhöhung der IT-Sicherheit beitragen kann.",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Sicherheitsmanagement und Maßnahmen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": "2, 4"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Identifikation von Fehlern und unerlaubten Aktivitäten / Angriffen (2 P.)",
+        "Nachvollziehbarkeit und Zuordnung von Ereignissen zu entsprechenden Zeiten und Benutzern (Beweissicherung / Forensik) (2 P.)"
+      ],
+      "typische_fallen": [
+        "Protokollierung als präventive Maßnahme beschreiben, die Angriffe aktiv blockiert, statt als detektive/nachvollziehende Maßnahme"
+      ]
+    },
+    {
+      "aufgabe": "3cb",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [6],
+      "loesung_seiten": [4],
+      "handlungsfeld_kontext": "Bei der Protokollierung von Benutzer- und Systemaktivitäten auf Arbeitsplatzrechnern fallen personenbezogene Daten an.",
+      "fragestellung_kurz": "Die besonderen Anforderungen an den Datenschutz beschreiben, die bei der Protokollierung beachtet werden müssen.",
+      "canonical_topics": [
+        "Datenschutz und Rollen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA.md",
+          "pages": "99-100"
+        },
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement.md",
+          "pages": "14"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Daten dürfen nur begrenzt gespeichert und ausgewertet werden (Zweckbindung / zeitliche Begrenzung / Löschfristen) (2 P.)",
+        "Beachtung des Grundsatzes der Datensparsamkeit / Datenminimierung (nur erforderliche Daten protokollieren, keine Leistungs-/Verhaltenskontrolle) (2 P.)"
+      ],
+      "typische_fallen": [
+        "Nur allgemeine Datensicherheitsmaßnahmen (z. B. Verschlüsselung der Logs) nennen, ohne auf datenschutzrechtliche Prinzipien wie Datensparsamkeit, Zweckbindung und begrenzte Speicherung/Auswertung einzugehen"
+      ]
+    },
+    {
+      "aufgabe": "4a",
+      "punkte": 4,
+      "operator": "Angeben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [7],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Die SecuRita AG plant, Schadensfälle künftig online über einen KI-gestützten Chatbot zu regulieren, und erstellt vorab eine Chancen-Risiken-Übersicht.",
+      "fragestellung_kurz": "Für einen KI-unterstützten Chatbot jeweils mindestens ein zutreffendes Argument für Vorteile und Nachteile unter wirtschaftlichen sowie sozialen Aspekten angeben.",
+      "canonical_topics": [
+        "Künstliche Intelligenz und Prompting"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md",
+          "pages": "5"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Wirtschaftliche Aspekte – Vorteile: z. B. 24/7-Erreichbarkeit, Bearbeitung vieler Anfragen gleichzeitig, Entlastung der Servicemitarbeiter von einfachen Anfragen, geringere Betriebskosten (1 P.)",
+        "Wirtschaftliche Aspekte – Nachteile: z. B. hohe Anschaffungskosten, Datenschutzbedenken, komplexe Einbindung in Systeme, keine eigene Entscheidungsfindung (1 P.)",
+        "Soziale Aspekte – Vorteile: z. B. einfache Nutzung, keine Warteschleife, immer freundlich/gut gelaunt, nimmt Kunden Berührungsängste (1 P.)",
+        "Soziale Aspekte – Nachteile: z. B. nicht alle Benutzer vertrauen Chatbots, mögliche Missverständnisse, ungeeignet bei komplexen Anfragen (1 P.)"
+      ],
+      "typische_fallen": [
+        "Wirtschaftliche und soziale Argumente in den falschen Zeilen eintragen (z. B. Kosten bei sozialen Aspekten)"
+      ]
+    },
+    {
+      "aufgabe": "4ba",
+      "punkte": 4,
+      "operator": "Beschreiben",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [7],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Nach der Entscheidung für den Chatbot soll im ersten Projektschritt ein Lastenheft erstellt werden.",
+      "fragestellung_kurz": "Zwei Unterschiede zwischen einem Lastenheft und einem Pflichtenheft beschreiben.",
+      "canonical_topics": [
+        "Projektmanagement Lastenheft Pflichtenheft"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Deutsch/Quellen/Deutsch.md",
+          "pages": "24-26, 30"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Ersteller & Fokus Lastenheft: Enthält die Anforderungen des Auftraggebers und beschreibt, WAS der Auftraggeber vom Auftragnehmer erwartet (2 P.).",
+        "Ersteller & Fokus Pflichtenheft: Beschreibt die Leistungen, mit denen der Auftragnehmer die Anforderungen erfüllen will (WIE und WOMIT das Vorhaben realisiert wird), und enthält die verbindlichen Leistungen des Auftragnehmers (2 P.)."
+      ],
+      "typische_fallen": [
+        "Auftraggeber (Lastenheft) und Auftragnehmer (Pflichtenheft) vertauschen",
+        "Nur einen Unterschied nennen (z. B. nur den Ersteller), obwohl zwei Unterschiede gefordert sind"
+      ]
+    },
+    {
+      "aufgabe": "4bb",
+      "punkte": 2,
+      "operator": "Nennen",
+      "aufgabentyp": "freitext",
+      "klausur_seiten": [7],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Bei der Erstellung des Lastenhefts für das Chatbot-Projekt ist der Punkt „Ausgangssituation“ bereits vorgegeben.",
+      "fragestellung_kurz": "Zwei weitere Inhalte nennen, die neben der Ausgangssituation in ein Lastenheft gehören.",
+      "canonical_topics": [
+        "Projektmanagement Lastenheft Pflichtenheft"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/Deutsch/Quellen/Deutsch.md",
+          "pages": "24-25, 31-34"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Je treffendem Inhalt 1 P. (max. 2 P.), z. B.: Liste von Anforderungen (1 P.)",
+        "Rahmenbedingungen / Beschreibung von Schnittstellen / Qualitätsziele / Zeitziele / Budget (1 P.)"
+      ],
+      "typische_fallen": [
+        "Technische Implementierungsdetails aus dem Pflichtenheft (z. B. konkrete Datenbanktabellen oder Klassen) als Lastenheft-Inhalt nennen"
+      ]
+    },
+    {
+      "aufgabe": "4c",
+      "punkte": 8,
+      "operator": "Erstellen",
+      "aufgabentyp": "diagramm",
+      "klausur_seiten": [8, 12],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Für die Schadensregulierung der Versicherungsfälle KFZ (Hersteller, Typschlüssel, Neupreis, Baujahr, Laufleistung, Schadenshöhe; restwertBerechnen(), auszahlen()) und Immobilie (Neupreis, Baujahr, Wohnfläche, Lagebewertung, Schadenshöhe; restwertBerechnen(), getLagebewertung(), auszahlen()) soll ein UML-Klassendiagramm entworfen werden.",
+      "fragestellung_kurz": "Eine sinnvolle Klassenhierarchie mit der gemeinsamen Oberklasse „Versicherungsobjekt“ sowie den Unterklassen „KFZ“ und „Immobilie“ als UML-Klassendiagramm erstellen (ohne zusätzliche Methoden, Konstruktoren oder Zugriffsmodifikatoren).",
+      "canonical_topics": [
+        "UML-Diagramme"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Jac_Mitschrift.md",
+          "pages": "1-3, 5"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Oberklasse Versicherungsobjekt mit gemeinsamen Attributen (Neupreis, Baujahr, Schadenshöhe) und gemeinsamer Methode auszahlen() (optional auch restwertBerechnen() für Polymorphie) (2 P.)",
+        "Unterklasse KFZ mit spezifischen Attributen (Hersteller, Typschlüssel, Laufleistung) und Methode restwertBerechnen() (2 P.)",
+        "Unterklasse Immobilie mit spezifischen Attributen (Wohnfläche, Lagebewertung) und Methoden restwertBerechnen() sowie getLagebewertung() (2 P.)",
+        "Korrekte Vererbungspfeile (nicht ausgefülltes Dreieck) von KFZ und Immobilie zur Oberklasse Versicherungsobjekt (2 P.)"
+      ],
+      "typische_fallen": [
+        "Vererbungspfeil in die falsche Richtung zeichnen oder eine einfache Assoziation statt Generalisierung (leeres Dreieck) verwenden",
+        "Gemeinsame Attribute (Neupreis, Baujahr, Schadenshöhe) und auszahlen() in den Unterklassen duplizieren, statt sie in Versicherungsobjekt hochzuziehen",
+        "restwertBerechnen() in den Unterklassen vergessen, obwohl laut Hinweis die Berechnung bei KFZ und Immobilie unterschiedlich erfolgt"
+      ]
+    },
+    {
+      "aufgabe": "4da",
+      "punkte": 3,
+      "operator": "Erstellen",
+      "aufgabentyp": "sql",
+      "klausur_seiten": [9, 13, 14],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Die KFZ-Schadensregulierung nutzt eine relationale Datenbank mit der Tabelle KFZ_Versicherung (u. a. VID, km_Leistung, Versicherung_Summe, Vertragsbeginn, Garage, VNID#).",
+      "fragestellung_kurz": "Eine SQL-Abfrage erstellen, um die durchschnittliche Versicherungssumme (Versicherung_Summe) über alle KFZ-Versicherungsverträge (KFZ_Versicherung) zu ermitteln.",
+      "canonical_topics": [
+        "SQL-Aggregatfunktionen und Gruppierung",
+        "SQL-Grundlagen und SELECT-Abfragen"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": "33-34"
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": "37-38"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "Korrekte Verwendung von SELECT AVG(Versicherung_Summe) (1,5–2 P.)",
+        "Korrekte Tabellenangabe FROM KFZ_Versicherung (1–1,5 P.)",
+        "Musterlösung: SELECT AVG(Versicherung_Summe) FROM KFZ_Versicherung"
+      ],
+      "typische_fallen": [
+        "Falschen Spalten- oder Tabellennamen verwenden (z. B. Unterstrich in Versicherung_Summe oder KFZ_Versicherung vergessen)",
+        "SUM statt AVG verwenden"
+      ]
+    },
+    {
+      "aufgabe": "4db",
+      "punkte": 4,
+      "operator": "Erstellen",
+      "aufgabentyp": "sql",
+      "klausur_seiten": [9, 13, 14],
+      "loesung_seiten": [5],
+      "handlungsfeld_kontext": "Aus der Tabelle KFZ_Versicherung sollen gezielt Versicherungsverträge nach Abschlussmonat, Versicherungssumme und Garagenmerkmal (BOOLEAN) gefiltert werden.",
+      "fragestellung_kurz": "Eine SQL-Abfrage erstellen, die die Versicherungsnummern (VID) aller Verträge liefert, die im Mai 2022 abgeschlossen wurden (Vertragsbeginn), eine Versicherung_Summe > 100.000,00 EUR haben und bei denen kein Garagenfahrzeug vorliegt (Garage = FALSE).",
+      "canonical_topics": [
+        "SQL-Grundlagen und SELECT-Abfragen",
+        "Datenbankmodellierung und ER-Modell"
+      ],
+      "quell_belege": [
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
+          "pages": "25-32, 42-47"
+        },
+        {
+          "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift.md",
+          "pages": "29-36"
+        }
+      ],
+      "erwartungshorizont_punkte": [
+        "SELECT VID FROM KFZ_Versicherung (1 P.)",
+        "Datumsfilter für Mai 2022: WHERE Year(Vertragsbeginn) = 2022 AND Month(Vertragsbeginn) = 5 (1,5 P.)",
+        "Summen- und Garagenfilter: AND Versicherung_Summe > 100000 AND Garage = FALSE (1,5 P.)",
+        "Musterlösung: SELECT VID FROM KFZ_Versicherung WHERE Year(Vertragsbeginn)= 2022 AND Month(Vertragsbeginn)= 5 AND Versicherung_Summe > 100000 AND Garage = FALSE"
+      ],
+      "typische_fallen": [
+        "Im Belegsatz (SQL-Syntax S. 5) nachsehen: YEAR(Datum) und MONTH(Datum) nutzen oder gültigen Datumsbereich 01.05.2022–31.05.2022 korrekt angeben",
+        "Garage = FALSE vergessen oder stattdessen Garage = 1 / TRUE schreiben",
+        "Tausenderpunkt in 100.000 im SQL-Literal mitgeben (100.000 statt 100000)"
+      ]
+    }
+  ]
+}
