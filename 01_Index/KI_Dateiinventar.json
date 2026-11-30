@@ -108,7 +108,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/SKILL.md",
       "extension": "md",
-      "bytes": 37354,
+      "bytes": 40076,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -116,7 +116,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/references/antwort-layouts.md",
       "extension": "md",
-      "bytes": 17365,
+      "bytes": 18743,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -164,7 +164,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/scripts/vault_lookup.rb",
       "extension": "rb",
-      "bytes": 91028,
+      "bytes": 99169,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -372,7 +372,7 @@
     {
       "path": "01_Index/Altklausuren_Index.json",
       "extension": "json",
-      "bytes": 524540,
+      "bytes": 420390,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -1117,7 +1117,7 @@
     {
       "path": "01_Index/Tools/import_altklausur.rb",
       "extension": "rb",
-      "bytes": 29207,
+      "bytes": 29224,
       "role": "maintenance_tool",
       "ai_use": "operational",
       "reason": "Lokales Prüf- oder Wartungswerkzeug"

@@ -310,7 +310,12 @@ class VaultLookup
   BM25_K1 = 1.2
   BM25_B = 0.75
 
-  def initialize
+  def initialize(mode: :full)
+    @altklausuren = ALTKLAUSUREN_INDEX_PATH.file? ? JSON.parse(File.read(ALTKLAUSUREN_INDEX_PATH, encoding: "UTF-8")) : { "exams" => [], "tasks" => [] }
+    @source_cache = {}
+    @bm25_index = nil
+    return if mode == :exam_only
+
     abort "FEHLER: Index fehlt (#{MAPPING_PATH})" unless MAPPING_PATH.file?
     @data = JSON.parse(File.read(MAPPING_PATH, encoding: "UTF-8"))
     @sources = @data.fetch("sources")
@@ -320,9 +325,6 @@ class VaultLookup
     backfill_content_types_from_audit! if @pages_by_id.values.none? { |p| p.key?("content_type") } && AUDIT_PATH.file?
     @exam_topics = EXAM_MAPPING_PATH.file? ? JSON.parse(File.read(EXAM_MAPPING_PATH, encoding: "UTF-8")).fetch("topics", {}) : {}
     @confusion_clusters = CONFUSION_PAIRS_PATH.file? ? JSON.parse(File.read(CONFUSION_PAIRS_PATH, encoding: "UTF-8")).fetch("clusters", []) : []
-    @altklausuren = ALTKLAUSUREN_INDEX_PATH.file? ? JSON.parse(File.read(ALTKLAUSUREN_INDEX_PATH, encoding: "UTF-8")) : { "exams" => [], "tasks" => [] }
-    @source_cache = {}
-    @bm25_index = nil
   end
 
   def backfill_content_types_from_audit!
@@ -1557,7 +1559,7 @@ class VaultLookup
     selected.sort_by { |e| [e[:source_rel], e[:page_num]] }
   end
 
-  def cmd_tasks(query, exam_filter: nil, max_pages: 8, max_chars: MAX_PAGE_CHARS_DEFAULT)
+  def cmd_tasks(query, exam_filter: nil, max_pages: 8, max_chars: MAX_PAGE_CHARS_DEFAULT, ihk_only: false, with_solution: false)
     topic_name, info, related_search_topics = resolve_topic(query, best_match: true)
     entries = filter_task_entries(collect_topic_entries(info, include_support: false), topic_name, info)
 
@@ -1580,7 +1582,7 @@ class VaultLookup
                      .uniq
                      .first(6)
 
-    if direct_topic_hits.any?
+    if !ihk_only && direct_topic_hits.any?
       direct_topic_hits.each do |dt|
         dt_entries = filter_task_entries(collect_topic_entries(@topics[dt], include_support: false), dt, @topics[dt])
         matching_dt = dt_entries.select do |de|
@@ -1600,33 +1602,35 @@ class VaultLookup
       puts "- **Gekoppelte Themen (für Transfer & Hybrid-IHK-Aufgaben):** #{coupled_str}"
     end
 
-    # 1. Quellen & Uebungsseiten-Ueberblick
-    puts "\n## 1. Verifizierte Quellen & behandelter Unterrichtsumfang (nur diesen Stoff voraussetzen!)"
-    entries.group_by { |e| e[:source_rel] }.each do |source_rel, list|
-      pdf = list.first[:original_pdf]
-      all_nums = format_page_ranges(list.map { |e| e[:page_num] })
-      aufgabe_nums = format_page_ranges(list.select { |e| e[:meta]["content_type"] == "aufgabe" }.map { |e| e[:page_num] })
-      loesung_nums = format_page_ranges(list.select { |e| e[:meta]["content_type"] == "loesung" }.map { |e| e[:page_num] })
-      beispiel_nums = format_page_ranges(list.select { |e| e[:meta]["content_type"] == "beispiel" }.map { |e| e[:page_num] })
-      parts = ["Gesamt S. **#{all_nums}** (von #{list.first[:total_pages]} S.)"]
-      parts << "Aufgaben: S. **#{aufgabe_nums}**" unless aufgabe_nums.empty?
-      parts << "Lösungen: S. **#{loesung_nums}**" unless loesung_nums.empty?
-      parts << "Beispiele: S. **#{beispiel_nums}**" unless beispiel_nums.empty?
-      puts "- **#{list.first[:fach_label]}** · `#{File.basename(pdf)}` (#{file_url_for(pdf, page: list.first[:page_num])}) → #{parts.join(' · ')}"
+    unless ihk_only
+      # 1. Quellen & Uebungsseiten-Ueberblick
+      puts "\n## 1. Verifizierte Quellen & behandelter Unterrichtsumfang (nur diesen Stoff voraussetzen!)"
+      entries.group_by { |e| e[:source_rel] }.each do |source_rel, list|
+        pdf = list.first[:original_pdf]
+        all_nums = format_page_ranges(list.map { |e| e[:page_num] })
+        aufgabe_nums = format_page_ranges(list.select { |e| e[:meta]["content_type"] == "aufgabe" }.map { |e| e[:page_num] })
+        loesung_nums = format_page_ranges(list.select { |e| e[:meta]["content_type"] == "loesung" }.map { |e| e[:page_num] })
+        beispiel_nums = format_page_ranges(list.select { |e| e[:meta]["content_type"] == "beispiel" }.map { |e| e[:page_num] })
+        parts = ["Gesamt S. **#{all_nums}** (von #{list.first[:total_pages]} S.)"]
+        parts << "Aufgaben: S. **#{aufgabe_nums}**" unless aufgabe_nums.empty?
+        parts << "Lösungen: S. **#{loesung_nums}**" unless loesung_nums.empty?
+        parts << "Beispiele: S. **#{beispiel_nums}**" unless beispiel_nums.empty?
+        puts "- **#{list.first[:fach_label]}** · `#{File.basename(pdf)}` (#{file_url_for(pdf, page: list.first[:page_num])}) → #{parts.join(' · ')}"
 
-      headings = list.map { |e| "S.#{e[:page_num]} [#{e[:meta]['content_type'] || 'theorie'}]: #{first_heading_preview(e[:text], repeated_headers: e[:repeated_headers], max_len: 70)}" }
-      puts "  Kapitel/Seiten im Skript:"
-      headings.each { |h| puts "  - #{h}" }
-    end
+        headings = list.map { |e| "S.#{e[:page_num]} [#{e[:meta]['content_type'] || 'theorie'}]: #{first_heading_preview(e[:text], repeated_headers: e[:repeated_headers], max_len: 70)}" }
+        puts "  Kapitel/Seiten im Skript:"
+        headings.each { |h| puts "  - #{h}" }
+      end
 
-    # 2. Unterrichts-Konventionen & Stilregeln
-    conventions = extract_script_conventions(entries)
-    puts "\n## 2. Erkannte Unterrichts-Konventionen & Merksätze im Skript"
-    if conventions.empty?
-      puts "- Keine speziellen Sonderkonventionen erkannt — halte dich exakt an die Begriffe und Notation der unten geladenen Skriptseiten."
-    else
-      conventions.each do |c|
-        puts "- (`#{c[:source_name]}` S. #{c[:page_num]}) #{c[:snippet]}"
+      # 2. Unterrichts-Konventionen & Stilregeln
+      conventions = extract_script_conventions(entries)
+      puts "\n## 2. Erkannte Unterrichts-Konventionen & Merksätze im Skript"
+      if conventions.empty?
+        puts "- Keine speziellen Sonderkonventionen erkannt — halte dich exakt an die Begriffe und Notation der unten geladenen Skriptseiten."
+      else
+        conventions.each do |c|
+          puts "- (`#{c[:source_name]}` S. #{c[:page_num]}) #{c[:snippet]}"
+        end
       end
     end
 
@@ -1638,20 +1642,26 @@ class VaultLookup
     puts "\n## 3. Original-IHK-Prüfungsaufgaben (`06_Altklausuren/`)"
     if !direct_ihk.empty? || !related_ihk.empty?
       chosen_ihk = (direct_ihk + related_ihk).first(5)
-      puts "> Gefunden: **#{direct_ihk.length} direkte** und **#{related_ihk.length} verwandte** Original-IHK-Aufgaben (aus #{total_indexed_exams} importierten Prüfungen). Nutze deren Operator, Punkteverteilung und Erwartungshorizont als Vorlage (für Variationsaufgaben Zahlen/Szenario abwandeln oder auf Wunsch Originalaufgabe stellen)!"
+      puts "> Gefunden: **#{direct_ihk.length} direkte** und **#{related_ihk.length} verwandte** Original-IHK-Aufgaben (aus #{total_indexed_exams} importierten Prüfungen). Einzelaufgabe inkl. Erwartungshorizont per `vault_lookup.rb exam-task \"<task_id>\"` laden!"
       chosen_ihk.each do |t|
-        k_link = t["klausur_pdf"] ? "[Klausur](#{file_url_for(t['klausur_pdf'], page: Array(t['klausur_seiten']).first)})" : "Klausur"
-        l_link = t["loesung_pdf"] ? " · [Offizielle Lösung](#{file_url_for(t['loesung_pdf'], page: Array(t['loesung_seiten']).first)})" : ""
-        puts "\n### 🏆 #{t['pruefung']} #{t['termin']} #{t['jahr']} · Aufgabe #{t['aufgabe']} (#{t['punkte']} Punkte) · Operator: **#{t['operator']}**"
+        k_pages = Array(t["klausur_seiten"]).join(",")
+        l_pages = Array(t["loesung_seiten"]).join(",")
+        k_link = t["klausur_pdf"] ? "[Klausur S. #{k_pages}](#{file_url_for(t['klausur_pdf'], page: Array(t['klausur_seiten']).first)})" : "Klausur"
+        l_link = t["loesung_pdf"] ? " · [Lösung S. #{l_pages}](#{file_url_for(t['loesung_pdf'], page: Array(t['loesung_seiten']).first)})" : ""
+        puts "\n### 🏆 #{t['pruefung']} #{t['termin']} #{t['jahr']} · Aufgabe #{t['aufgabe']} (`#{t['task_id']}`, #{t['punkte']} P.) · Operator: **#{t['operator']}**"
         puts "- **Typ:** `#{t['aufgabentyp']}` · **Themen:** #{Array(t['canonical_topics']).join(', ')} · #{k_link}#{l_link}"
         puts "- **Handlungssituation:** #{t['handlungsfeld_kontext']}" if t["handlungsfeld_kontext"]
         puts "- **Gefordert:** #{t['fragestellung_kurz']}"
-        unless Array(t["erwartungshorizont_punkte"]).empty?
-          puts "- **Offizieller IHK-Erwartungshorizont (NICHT vorab spoilern — erst zur Bewertung nutzen!):**"
-          Array(t["erwartungshorizont_punkte"]).each { |ep| puts "  - #{ep}" }
-        end
-        unless Array(t["typische_fallen"]).empty?
-          puts "- **Typische Prüfungsfallen:** #{Array(t['typische_fallen']).join(' | ')}"
+        if with_solution
+          unless Array(t["erwartungshorizont_punkte"]).empty?
+            puts "- **Offizieller IHK-Erwartungshorizont (NICHT vorab spoilern — erst zur Bewertung nutzen!):**"
+            Array(t["erwartungshorizont_punkte"]).each { |ep| puts "  - #{ep}" }
+          end
+          unless Array(t["typische_fallen"]).empty?
+            puts "- **Typische Prüfungsfallen:** #{Array(t['typische_fallen']).join(' | ')}"
+          end
+        else
+          puts "- **Bewertung nachladen:** `vault_lookup.rb exam-task \"#{t['task_id']}\"`"
         end
       end
     else
@@ -1668,6 +1678,8 @@ class VaultLookup
       end
     end
 
+    return if ihk_only
+
     # 4. Priorisierte Skript-Uebungs-, Loesungs- und Beispielseiten im Volltext (balanciert Aufgaben & Loesungen)
     selected = select_balanced_task_entries(entries, topic_name, max_pages)
 
@@ -1678,7 +1690,7 @@ class VaultLookup
     selected.each { |e| print_page_block(e, max_chars: max_chars) }
   end
 
-  def cmd_exams(query = nil, exam_filter: nil)
+  def cmd_exams(query = nil, exam_filter: nil, compact: false, type_filter: nil, operator_filter: nil, limit: 20)
     exams = Array(@altklausuren["exams"])
     tasks = Array(@altklausuren["tasks"])
 
@@ -1689,30 +1701,133 @@ class VaultLookup
       return
     end
 
+    allowed_types = type_filter ? type_filter.split(",").map { |s| normalize(s) }.reject(&:empty?) : []
+    op_norm = operator_filter && !operator_filter.strip.empty? ? normalize(operator_filter) : nil
     q_norm = query ? normalize(query) : nil
     filtered = tasks.select do |t|
       ok_exam = exam_matches?(t["pruefung"], exam_filter)
+      ok_type = allowed_types.empty? || allowed_types.include?(normalize(t["aufgabentyp"].to_s))
+      ok_op = op_norm.nil? || normalize(t["operator"].to_s).include?(op_norm)
       ok_q = if q_norm.nil? || q_norm.empty?
                true
              else
-               hay = normalize([t["pruefung"], t["jahr"], t["termin"], t["aufgabe"], t["operator"], t["fragestellung_kurz"], Array(t["canonical_topics"]).join(" ")].join(" "))
+               hay = normalize([t["task_id"], t["pruefung"], t["jahr"], t["termin"], t["aufgabe"], t["operator"], t["fragestellung_kurz"], Array(t["canonical_topics"]).join(" ")].join(" "))
                q_norm.split(" ").all? { |tok| hay.include?(tok) }
              end
-      ok_exam && ok_q
+      ok_exam && ok_type && ok_op && ok_q
     end
 
     puts "# Importierte IHK-Altklausuren (#{exams.length} Prüfungen · #{filtered.length} passende Aufgaben von #{tasks.length})"
-    exams.each do |ex|
-      next unless exam_matches?(ex["pruefung"], exam_filter)
-      puts "- **#{ex['pruefung']} #{ex['termin']} #{ex['jahr']}** (`#{ex['exam_id']}`) — #{ex['aufgaben_anzahl']} Aufgaben, #{ex['gesamt_punkte']} P."
+    unless compact
+      exams.each do |ex|
+        next unless exam_matches?(ex["pruefung"], exam_filter)
+        puts "- **#{ex['pruefung']} #{ex['termin']} #{ex['jahr']}** (`#{ex['exam_id']}`) — #{ex['aufgaben_anzahl']} Aufgaben, #{ex['gesamt_punkte']} P."
+      end
     end
 
     unless filtered.empty?
-      puts "\n## Passende Einzelaufgaben"
-      filtered.first(20).each do |t|
-        puts "- **#{t['pruefung']} #{t['termin']} #{t['jahr']} · Aufg. #{t['aufgabe']}** (#{t['punkte']} P., *#{t['operator']}*, `#{t['aufgabentyp']}`): #{t['fragestellung_kurz']}"
-        puts "  Themen: #{Array(t['canonical_topics']).join(', ')}"
+      shown = filtered.first(limit)
+      puts "\n## Passende Einzelaufgaben (#{shown.length} von #{filtered.length} · Abruf: `vault_lookup.rb exam-task \"<task_id>\"`)"
+      shown.each do |t|
+        k_pages = Array(t["klausur_seiten"]).join(",")
+        l_pages = Array(t["loesung_seiten"]).join(",")
+        puts "- `#{t['task_id']}` · **#{t['pruefung']} #{t['termin']} #{t['jahr']} · Aufg. #{t['aufgabe']}** (#{t['punkte']} P., *#{t['operator']}*, `#{t['aufgabentyp']}`, Klausur S. #{k_pages}#{l_pages.empty? ? '' : ", Lösung S. #{l_pages}"}): #{t['fragestellung_kurz']}"
+        puts "  Themen: #{Array(t['canonical_topics']).join(', ')}" unless compact
       end
+    end
+  end
+
+  def cmd_exam_task(task_query, no_solution: false)
+    tasks = Array(@altklausuren["tasks"])
+    abort "Keine Altklausuren in #{ALTKLAUSUREN_INDEX_PATH} hinterlegt." if tasks.empty?
+
+    raw = task_query.to_s.strip
+    abort "Bitte eine task_id angeben (z. B. AP1_2025_Herbst#3f)." if raw.empty?
+
+    q_norm = raw.downcase.gsub(/\s+/, "#")
+    task = tasks.find { |t| t["task_id"].to_s.downcase == raw.downcase } ||
+           tasks.find { |t| t["task_id"].to_s.downcase == q_norm }
+
+    unless task
+      parts = raw.split(/[\s#]+/, 2)
+      if parts.length == 2
+        ex_q, aufg_q = parts.map(&:downcase)
+        task = tasks.find { |t| t["exam_id"].to_s.downcase.include?(ex_q) && t["aufgabe"].to_s.downcase == aufg_q }
+      end
+    end
+
+    abort "Keine Altklausur-Aufgabe für '#{raw}' gefunden. Prüfe `vault_lookup.rb exams`." unless task
+
+    k_pages = Array(task["klausur_seiten"])
+    l_pages = Array(task["loesung_seiten"])
+    k_link = task["klausur_pdf"] ? "[#{File.basename(task['klausur_pdf'])} S. #{k_pages.join(',')}](#{file_url_for(task['klausur_pdf'], page: k_pages.first)})" : "Klausur"
+    l_link = task["loesung_pdf"] ? " · [#{File.basename(task['loesung_pdf'])} S. #{l_pages.join(',')}](#{file_url_for(task['loesung_pdf'], page: l_pages.first)})" : ""
+
+    puts "# 🏆 #{task['pruefung']} #{task['termin']} #{task['jahr']} · Aufgabe #{task['aufgabe']} (#{task['punkte']} Punkte) · Operator: **#{task['operator']}**"
+    puts "- **Task-ID:** `#{task['task_id']}` · **Typ:** `#{task['aufgabentyp']}` · **Themen:** #{Array(task['canonical_topics']).join(', ')}"
+    puts "- **Quellen:** #{k_link}#{l_link}"
+
+    belege = Array(task["quell_belege"])
+    unless belege.empty?
+      beleg_str = belege.map { |b| "`#{File.basename(b['source_note'].to_s, '.md')}` (S. #{Array(b['pages']).join(',')})" }.join(", ")
+      puts "- **Skript-Belege:** #{beleg_str}"
+    end
+
+    puts "\n## Aufgabenstellung"
+    puts "- **Handlungssituation:** #{task['handlungsfeld_kontext']}" if task["handlungsfeld_kontext"]
+    puts "- **Gefordert:** #{task['fragestellung_kurz']}"
+
+    combined_text = [task["handlungsfeld_kontext"], task["fragestellung_kurz"]].join(" ")
+    if combined_text.match?(/Abb\.|Abbildung|Skizze|Diagramm|Tabelle/i) && !k_pages.empty?
+      puts "- **Original-Abbildung rendern:** `ruby .agents/skills/ap-lerncoach/scripts/vault_lookup.rb render-exam \"#{task['exam_id']}\" \"#{k_pages.join(',')}\"`"
+    end
+
+    return if no_solution
+
+    unless Array(task["erwartungshorizont_punkte"]).empty?
+      puts "\n## Offizieller IHK-Erwartungshorizont"
+      Array(task["erwartungshorizont_punkte"]).each { |ep| puts "- #{ep}" }
+    end
+    unless Array(task["typische_fallen"]).empty?
+      puts "\n## Typische Prüfungsfallen"
+      Array(task["typische_fallen"]).each { |f| puts "- #{f}" }
+    end
+  end
+
+  def cmd_render_exam(exam_query, range_spec, loesung: false, out_dir: "/tmp/ap_lerncoach_render/exams", width: 1500, crop: nil)
+    exams = Array(@altklausuren["exams"])
+    abort "Keine Altklausuren in #{ALTKLAUSUREN_INDEX_PATH} hinterlegt." if exams.empty?
+
+    q_norm = exam_query.to_s.strip.downcase
+    exam = exams.find { |ex| ex["exam_id"].to_s.downcase == q_norm } ||
+           exams.find { |ex| ex["exam_id"].to_s.downcase.include?(q_norm) }
+    abort "Prüfung '#{exam_query}' nicht in Altklausuren_Index.json gefunden." unless exam
+
+    pdf_rel = loesung ? exam["loesung_pdf"] : exam["klausur_pdf"]
+    abort "Keine #{loesung ? 'Lösungs' : 'Klausur'}-PDF für #{exam['exam_id']} hinterlegt." if pdf_rel.to_s.empty?
+    abort "FAIL-CLOSED: Pfad ausserhalb von 06_Altklausuren/." unless pdf_rel.start_with?("06_Altklausuren/")
+    abort "FAIL-CLOSED: Posteingang ausgeschlossen." if pdf_rel.start_with?("06_Altklausuren/00_Posteingang/")
+
+    pdf_path = ROOT.join(pdf_rel)
+    abort "PDF fehlt: #{pdf_rel}" unless pdf_path.file?
+
+    pages = parse_range_spec(range_spec)
+    abort "Keine gueltigen Seitenzahlen angegeben." if pages.empty?
+
+    binary = ensure_render_binary!
+    out = File.expand_path(out_dir)
+    slug = "#{exam['exam_id']}_#{loesung ? 'loesung' : 'klausur'}"
+    cmd_args = [binary, pdf_path.to_s, out, pages.join(","), width.to_s, slug]
+    cmd_args << crop.to_s if crop && !crop.to_s.strip.empty?
+    stdout, stderr, status = Open3.capture3(*cmd_args)
+    abort "Rendern fehlgeschlagen:\n#{stderr}" unless status.success?
+
+    pdf_bn = File.basename(pdf_rel)
+    puts "# Gerenderte Altklausur-Seiten: `#{pdf_bn}` (#{exam['exam_id']})"
+    stdout.lines.map(&:strip).reject(&:empty?).each_with_index do |png, i|
+      num = pages[i]
+      puts "- S. #{num}: `#{png}`"
+      puts "  Einbetten: `![#{pdf_bn} S. #{num}](#{png})`"
     end
   end
 
@@ -1935,10 +2050,23 @@ def usage
     Befehle:
       tasks "<thema_oder_anfrage>"     Aufgaben- & Pruefungspaket laden (Skript-Regeln + Uebungen + IHK-Altklausuren!)
         --exam <AP1|AP2|BS>            IHK-Aufgaben auf Pruefungsphase filtern
+        --ihk-only                     Nur IHK-Altklausuren ohne 8 Skript-Volltextseiten laden
+        --with-solution                Auch Erwartungshorizont & Fallen direkt in Sektion 3 ausgeben
         --max-pages <n>                Max. geladene Uebungs-/Beispielseiten (Standard: 8)
         --max-chars <n>                Max. Zeichen je Seite (Standard: 6000, 0 = unbegrenzt)
       exams [suchbegriff]              Importierte Original-IHK-Altklausuren & Aufgaben durchsuchen
         --exam <AP1|AP2>               Auf AP1 oder AP2 eingrenzen
+        --compact                      Nur passende Aufgaben (ohne Pruefungs-Kopfzeilen & Themenzeile)
+        --type <typ,...>               Aufgabentyp filtern (z. B. berechnung,freitext,sql)
+        --operator <op>                IHK-Operator filtern (z. B. Berechnen, Erläutern)
+        --limit <n>                    Max. Treffer (Standard: 20)
+      exam-task <task_id>              Genau 1 IHK-Aufgabe gezielt laden (z. B. AP1_2025_Herbst_3f)
+        --no-solution                  Ohne Erwartungshorizont & Fallen (ideal zum Aufgaben-Stellen!)
+      render-exam <exam_id> <seiten>   Altklausur-/Loesungsseiten als PNG rendern (z. B. fuer Abb. 1)
+        --loesung                      Loesungs-PDF statt Klausur-PDF rendern
+        --crop <x,y,w,h>               Ausschnitt in Prozent (z. B. 11,4,82,46 gegen Scan-Raender)
+        --out <ordner>                 Zielordner fuer PNGs (Standard: /tmp/ap_lerncoach_render/exams)
+        --width <px>                   Bildbreite (Standard: 1500)
       list [kategorie]                 Alle kanonischen Themen (optional nach Kategorie & Pruefung)
         --exam <AP1|AP2|BS>            Auf Pruefungsphase filtern (z. B. AP1 schliesst AP1 + AP1/AP2 ein)
       find "<suchbegriff>"             BM25-Volltextsuche + Fachkuerzel-, Synonym- & Tippfehler-Toleranz
@@ -1976,25 +2104,37 @@ opts = {
   category: nil,
   exam: nil,
   type: nil,
-  limit: 8,
+  operator: nil,
+  limit: nil,
   compact: false,
+  ihk_only: false,
+  with_solution: false,
+  no_solution: false,
+  loesung: false,
   max_pages: nil,
   pages: nil,
   source: nil,
   query: nil,
   include_support: false,
   max_chars: MAX_PAGE_CHARS_DEFAULT,
-  out: "/tmp/ap_lerncoach_render/pages",
-  width: 1500
+  out: nil,
+  width: 1500,
+  crop: nil
 }
 
 parser = OptionParser.new do |o|
   o.on("--category CAT") { |v| opts[:category] = v }
   o.on("--exam EXAM") { |v| opts[:exam] = v }
   o.on("--type TYPES") { |v| opts[:type] = v }
+  o.on("--operator OP") { |v| opts[:operator] = v }
   o.on("--limit N", Integer) { |v| opts[:limit] = v }
   o.on("--count N", Integer) { |v| opts[:limit] = v }
   o.on("--compact") { opts[:compact] = true }
+  o.on("--ihk-only") { opts[:ihk_only] = true }
+  o.on("--with-solution") { opts[:with_solution] = true }
+  o.on("--no-solution") { opts[:no_solution] = true }
+  o.on("--loesung") { opts[:loesung] = true }
+  o.on("--crop SPEC") { |v| opts[:crop] = v }
   o.on("--max-pages N", Integer) { |v| opts[:max_pages] = v }
   o.on("--pages SPEC") { |v| opts[:pages] = v }
   o.on("--source SRC") { |v| opts[:source] = v }
@@ -2006,7 +2146,8 @@ parser = OptionParser.new do |o|
 end
 parser.parse!(ARGV)
 
-lookup = VaultLookup.new
+exam_only_cmds = %w[exams altklausuren exam-task exam_task render-exam render_exam]
+lookup = VaultLookup.new(mode: exam_only_cmds.include?(cmd) ? :exam_only : :full)
 
 case cmd
 when "tasks", "aufgaben", "exercises"
@@ -2014,10 +2155,31 @@ when "tasks", "aufgaben", "exercises"
     ARGV.join(" "),
     exam_filter: opts[:exam],
     max_pages: opts[:max_pages] || 8,
-    max_chars: opts[:max_chars]
+    max_chars: opts[:max_chars],
+    ihk_only: opts[:ihk_only],
+    with_solution: opts[:with_solution]
   )
 when "exams", "altklausuren"
-  lookup.cmd_exams(ARGV.join(" "), exam_filter: opts[:exam])
+  lookup.cmd_exams(
+    ARGV.join(" "),
+    exam_filter: opts[:exam],
+    compact: opts[:compact],
+    type_filter: opts[:type],
+    operator_filter: opts[:operator],
+    limit: opts[:limit] || 20
+  )
+when "exam-task", "exam_task"
+  lookup.cmd_exam_task(ARGV.join(" "), no_solution: opts[:no_solution])
+when "render-exam", "render_exam"
+  abort "Verwendung: render-exam \"<exam_id>\" \"<seitenbereich>\" [--loesung] [--crop x,y,w,h] [--out <ordner>]" if ARGV.length < 2
+  lookup.cmd_render_exam(
+    ARGV[0],
+    ARGV[1],
+    loesung: opts[:loesung],
+    out_dir: opts[:out] || "/tmp/ap_lerncoach_render/exams",
+    width: opts[:width],
+    crop: opts[:crop]
+  )
 when "list"
   lookup.cmd_list(ARGV.first || opts[:category], exam_filter: opts[:exam])
 when "find"
@@ -2026,7 +2188,7 @@ when "find"
     category_filter: opts[:category],
     exam_filter: opts[:exam],
     type_filter: opts[:type],
-    limit: opts[:limit]
+    limit: opts[:limit] || 8
   )
 when "topic"
   lookup.cmd_topic(
@@ -2045,9 +2207,9 @@ when "pages"
   lookup.cmd_pages(ARGV[0], ARGV[1], max_chars: opts[:max_chars])
 when "render"
   abort "Verwendung: render \"<quelle>\" \"<seitenbereich>\" [--out <ordner>]" if ARGV.length < 2
-  lookup.cmd_render(ARGV[0], ARGV[1], out_dir: opts[:out], width: opts[:width])
+  lookup.cmd_render(ARGV[0], ARGV[1], out_dir: opts[:out] || "/tmp/ap_lerncoach_render/pages", width: opts[:width])
 when "mix"
-  lookup.cmd_mix(ARGV.join(" "), exam_filter: opts[:exam], limit: opts[:limit])
+  lookup.cmd_mix(ARGV.join(" "), exam_filter: opts[:exam], limit: opts[:limit] || 6)
 else
   warn "Unbekannter Befehl: #{cmd}"
   usage

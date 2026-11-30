@@ -41,9 +41,12 @@ Das Skript liest ausschließlich `01_Index/Themenreferenzen_Visuell_Geprueft.jso
 ```bash
 # 0. WICHTIG BEI AUFGABEN-WUNSCH ("Mach mir Aufgaben zu AE Python" / "Übungen zu X"):
 #    Lädt in EINEM Aufruf: behandelten Skript-Umfang, Unterrichts-Konventionen, alle Übungs-/Lösungsseiten
-#    UND passende Original-IHK-Altklausuren (inkl. Erwartungshorizont) aus 01_Index/Altklausuren_Index.json!
+#    UND passende Original-IHK-Altklausuren aus 01_Index/Altklausuren_Index.json!
 ruby .agents/skills/ap-lerncoach/scripts/vault_lookup.rb tasks "ae python"
-ruby .agents/skills/ap-lerncoach/scripts/vault_lookup.rb exams "subnetting" --exam AP1
+ruby .agents/skills/ap-lerncoach/scripts/vault_lookup.rb tasks "subnetting" --exam AP1 --ihk-only
+ruby .agents/skills/ap-lerncoach/scripts/vault_lookup.rb exams "subnetting" --exam AP1 --compact
+ruby .agents/skills/ap-lerncoach/scripts/vault_lookup.rb exam-task "AP1_2025_Herbst_3f" --no-solution
+ruby .agents/skills/ap-lerncoach/scripts/vault_lookup.rb render-exam "AP1_2024_Fruehjahr" "6" --out "<Artefakt-Ordner>/exam"
 
 # 1. Begriff, Abkürzung oder Fachfrage per BM25 + Fachkürzel- & Tippfehlertoleranz finden:
 ruby .agents/skills/ap-lerncoach/scripts/vault_lookup.rb find "GROUP BY"
@@ -101,7 +104,7 @@ Nutze gezielt die im Skill verknüpften **Google-Drive-Quellen / NotebookLM-Note
    - **Unten am Ende der Antwort — vollständiger Quellenblock mit Text (Fach, PDF-Link, Seite(n) & Gesamtseitenanzahl + ggf. Lösungs-PDF):**
      Nenne am Ende **jeder** fachlichen Antwort weiterhin zwingend den ausführlichen Quellenblock:
      `**Quellen:** **<Fach (Lehrjahr)>** · [<Dateiname.pdf>](file:///.../99_Originale/.../<Dateiname.pdf>#page=<X>) · **S. <X–Y> (von <N> Seiten)**` *(plus optional klickbare Quellnotiz; Leerzeichen im `file://`-Pfad immer als `%20` kodieren, damit der Link direkt klickbar bleibt)*.
-     **Wichtig bei Aufgaben / Altklausuren mit eigener Lösungs-PDF:** Hänge im Quellenblock **immer auch die Lösungs-Original-PDF** mit klickbarem `file://`-Link und exakter Seitenzahl (`#page=<Y>`) an (z. B. `· **IHK-Altklausur:** [<Aufgaben.pdf>](file:///.../06_Altklausuren/.../<Aufgaben.pdf>#page=<X>) · **S. <X>** · **Lösung:** [<Loesung.pdf>](file:///.../06_Altklausuren/Loesungen/<Loesung.pdf>#page=<Y>) · **S. <Y>**`).
+     **Wichtig bei Aufgaben / Altklausuren mit eigener Lösungs-PDF:** Hänge im Quellenblock **immer auch die Lösungs-Original-PDF** mit klickbarem `file://`-Link und exakter Seitenzahl (`#page=<Y>`) an (z. B. `· **IHK-Altklausur:** [<Aufgaben.pdf>](file:///.../06_Altklausuren/.../<Aufgaben.pdf>#page=<X>) · **S. <X–Y>** · **Lösung:** [<Loesung.pdf>](file:///.../06_Altklausuren/Loesungen/<Loesung.pdf>#page=<Y>) · **S. <Y>**`). **Mehrseitige Aufgaben:** Geht eine Aufgabe (inkl. zugehöriger `Abb. 1` / Handlungssituation) über 2 oder mehr Seiten, gib sowohl oben im Kurzlink als auch unten in den Quellen immer den vollen Seitenbereich an (z. B. `S. 5–6`, Linkziel `#page=5`).
    - **OCR-/Original-Hinweis (unten im Quellenblock):** Wenn Textschicht unsicher ist (`partial`, `ocr_error`, `missing`, `ocr_verified`), unten im Quellenblock kurz markieren.
    - **Ergänzende Erklärung / Praxisbeispiel (unten im Quellenblock):** Wenn du didaktisch über die Schulmitschrift hinaus ergänzt (z. B. Analogie, Zusatzbeispiel, aktuelle Norm), trenne das unten sichtbar vom Vault-Beleg.
    - **Fachkontext klären:** Bei mehrdeutigen Begriffen (z. B. *Netzplan* in BGWP vs. *Netzwerk* in ITT; *Normalisierung* in DB vs. Elektrotechnik) sofort das gemeinte Fach klarstellen.
@@ -183,8 +186,12 @@ Erkenne aus der Nutzeranfrage automatisch den passenden Modus:
 
 4. **Echte Hybrid-Brücke in Stufe 4 (Skript-Wissen × IHK-Prüfungsaufgabe):**
    - **Fall A — Original-IHK-Altklausuren in `Altklausuren_Index.json` vorhanden:**
-     Nutze Operator, Punkteverteilung, Aufgabentyp und den **offiziellen IHK-Erwartungshorizont** der gefundenen Altklausur-Aufgaben!
-     **1:1-Prüfungsdarstellung (Pflicht bei Originalaufgaben!):** Wenn der Nutzer eine **Original-IHK-Prüfungsaufgabe** möchte (oder in Modus 5 / Stufe 4 eine Originalaufgabe gestellt wird), gib **immer die gesamte Aufgabenstellung 1:1 wie in der IHK-Prüfung** wieder (inkl. kompletter Handlungssituation, originaler Konsolen-/Code-/Tabellen-Blöcke, Teilaufgaben und Punktzahlen — ohne künstliche `____`-Ausfülltabellen bei einfachen Antwortzeilen, solange Inhalt und Sinn 1:1 erhalten bleiben; bei nötigen Grafiken/Skizzen den Originalausschnitt einbetten) — verrate den Erwartungshorizont aber **erst nach dem Lösungsversuch**!
+     Nutze `tasks "<thema>" --ihk-only` (für reines IHK-Training ohne Skript-Ballast) bzw. `exam-task "<task_id>" --no-solution` zum Stellen einer einzelnen Aufgabe und erst nach dem Lösungsversuch `exam-task "<task_id>"` für den **offiziellen IHK-Erwartungshorizont**!
+     **1:1-Prüfungsdarstellung (Pflicht bei Originalaufgaben!):** Wenn der Nutzer eine **Original-IHK-Prüfungsaufgabe** möchte (oder in Modus 5 / Stufe 4 eine Originalaufgabe gestellt wird), gib **immer die gesamte Aufgabenstellung 1:1 wie in der IHK-Prüfung** wieder (inkl. kompletter Handlungssituation, Teilaufgaben und Punktzahlen — ohne künstliche `____`-Ausfülltabellen bei einfachen Antwortzeilen, solange Inhalt und Sinn 1:1 erhalten bleiben).
+     **Relevante Abbildungen & Bilder direkt im Chat sichtbar einbetten (Pflicht!):**
+     - **Reine Text-/Konsolen-/Code-/Tabellen-Abbildungen** (z. B. `Abb. 1` mit `ipconfig /all`): 1:1 inkl. Bezeichnung (`Abb. 1`) als Codeblock oder Markdown-Tabelle im Aufgabenkontext abbilden — niemals nur verkürzt zusammenfassen.
+     - **Grafiken, Skizzen, Netzwerkpläne, Diagramme, Screenshots oder Formulare** (auch wenn sie nicht explizit `Abb. 1` heißen, sondern auf der Klausurseite zur Aufgabe gehören): **Immer sofort** beim Stellen der Aufgabe per `ruby .agents/skills/ap-lerncoach/scripts/vault_lookup.rb render-exam "<exam_id>" "<klausur_seiten>" [--crop "x,y,w,h"] --out "<Artefakt-Ordner>/exam"` als PNG rendern (bei Scan-/Korrekturrändern oder halbleeren Seiten direkt mit `--crop` in Prozent auf den Aufgabenbereich zuschneiden) und **direkt im Chat als Bild (`![<exam_id> S. <seite>](<pfad_zur_png>)`) sichtbar einbetten** — niemals nur auf die PDF verlinken! Im Zweifel kurz rendern und prüfen, ob auf der Seite eine relevante Grafik steckt.
+     - Den Erwartungshorizont erst **nach** dem Lösungsversuch verraten!
      *(Für reine Übungsvarianten in Stufe 4 darfst du Zahlen/Szenario abwandeln, behältst aber ebenfalls das IHK-Layout bei.)*
    - **Fall B — Noch keine Original-Altklausur zu diesem Thema hochgeladen:**
      Konstruiere eine prüfungsechte **IHK-Handlungssituation** (2–3 Sätze Betriebskontext) mit explizitem **IHK-Operator** und realistischer **Punktzahl (6–10 Punkte)** nach AkA-Katalog (`Pruefungskatalog_Mapping.json` + gekoppelte Themen aus `tasks`).
@@ -284,7 +291,7 @@ Prüfe intern vor dem Absenden jeder Lernantwort:
 - [ ] Stammen alle Fachfakten aus `03_Themen/Visuell_geprueft/` + den erlaubten Seiten der verlinkten Quellnotizen (und nichts aus `98_Archiv_nicht_lernen/` oder `ki_exclude_seiten`)?
 - [ ] Steht **oben direkt unter der Hauptüberschrift** pro PDF genau **ein kompakter klickbarer `file://`-Link mit Seitenbereich komplett ohne Begleittext** (`[<Dateiname.pdf> · S. <X–Y>](file:///...#page=<X>)`, ohne einzelne `[S. 7]`-Zusatzlinks) — und steht der **ausführliche Quellentext** (**Fach**, **Original-PDF**, **konkrete Seite(n) von Gesamtseiten**, **ggf. Lösungs-Original-PDF mit Seite**, **OCR-Vorbehalt**, **eigene Ergänzung**) weiterhin **unten am Ende**?
 - [ ] Vermeide ich Cognitive Offloading (kein vorzeitiges Komplettlösungs-Spoiler bei Übungsaufgaben)?
-- [ ] Habe ich beim **Erstellen von Aufgaben (Modus 8 / Modus 5)** zuerst `vault_lookup.rb tasks`/`exams` genutzt, **genau 1 Aufgabe pro Zug** gestellt, den exakten **Unterrichtsumfang & die Skript-Konventionen** eingehalten und bei **Original-IHK-Aufgaben** die **gesamte Aufgabenstellung 1:1 im nahezu selben IHK-Layout** (inkl. Tabellen/Eingabefeldern/Handlungssituation, ohne Lösungs-Spoiler) wiedergegeben?
+- [ ] Habe ich beim **Erstellen von Aufgaben (Modus 8 / Modus 5)** zuerst `vault_lookup.rb tasks`/`exams` genutzt, **genau 1 Aufgabe pro Zug** gestellt, den exakten **Unterrichtsumfang & die Skript-Konventionen** eingehalten und bei **Original-IHK-Aufgaben** die **gesamte Aufgabenstellung 1:1** wiedergegeben — inkl. zugehöriger Text-/Konsolen-/Code-/Tabellen-Abbildungen (`Abb. 1` usw.) **genau wie in der Angabe oben als Text** (ohne Lösungs-Spoiler)?
 - [ ] Bei **Diagramm-/Notationsfragen** die Originalseite per `vault_lookup.rb render` eingebettet (ohne doppeltes Mermaid, und **ohne** unnötiges `read_file` aufs PNG) — und bei eigenen Beispielen exakt die **Prüfungsnotation** laut Vault-Quelle + Symbol-Legende verwendet?
 - [ ] Steht die **fette Kurz-Antwort** ohne `[!info]` ganz oben, sind **Definitionen mit `📌 **Definition:** **...**`** markiert, wichtige Begriffe in größeren Texten **fett hervorgehoben** und größere Überschriften (`#` / `##`) verwendet?
 - [ ] Habe ich bei einer **Rückfrage/Nachfrage** bewusst **kein** volles Layout neu aufgebaut, sondern das kompakte Nachfrage-Format gewählt?

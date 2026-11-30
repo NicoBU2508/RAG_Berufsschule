@@ -34,6 +34,20 @@ int main(int argc, const char *argv[]) {
         NSString *rawSlug = argc >= 6 ? [NSString stringWithUTF8String:argv[5]]
                                       : [[pdfPath lastPathComponent] stringByDeletingPathExtension];
         NSString *slug = sanitizeSlug(rawSlug);
+        NSString *cropSpec = argc >= 7 ? [NSString stringWithUTF8String:argv[6]] : @"";
+        BOOL hasCrop = NO;
+        CGFloat cropX = 0, cropY = 0, cropW = 100, cropH = 100;
+        if (cropSpec.length > 0) {
+            NSArray<NSString *> *cp = [cropSpec componentsSeparatedByString:@","];
+            if (cp.count == 4) {
+                cropX = MAX(0.0, MIN(99.0, [cp[0] doubleValue]));
+                cropY = MAX(0.0, MIN(99.0, [cp[1] doubleValue]));
+                cropW = MAX(1.0, MIN(100.0 - cropX, [cp[2] doubleValue]));
+                cropH = MAX(1.0, MIN(100.0 - cropY, [cp[3] doubleValue]));
+                hasCrop = YES;
+            }
+        }
+        NSString *cropSuffix = hasCrop ? [NSString stringWithFormat:@"_c%d_%d_%d_%d", (int)llround(cropX), (int)llround(cropY), (int)llround(cropW), (int)llround(cropH)] : @"";
 
         struct stat pdfStat;
         if (stat(pdfPath.UTF8String, &pdfStat) != 0) {
@@ -55,7 +69,7 @@ int main(int argc, const char *argv[]) {
         NSMutableDictionary<NSNumber *, NSString *> *outFiles = [NSMutableDictionary dictionary];
         for (NSNumber *pNum in pages) {
             NSString *outFile = [outDir stringByAppendingPathComponent:
-                [NSString stringWithFormat:@"%@_p%ld_w%ld.png", slug, (long)pNum.integerValue, (long)widthPx]];
+                [NSString stringWithFormat:@"%@_p%ld_w%ld%@.png", slug, (long)pNum.integerValue, (long)widthPx, cropSuffix]];
             outFiles[pNum] = outFile;
             struct stat pngStat;
             if (stat(outFile.UTF8String, &pngStat) == 0 && pngStat.st_size > 0 && pngStat.st_mtime >= pdfStat.st_mtime) {
@@ -101,6 +115,22 @@ int main(int argc, const char *argv[]) {
                 CGImageRef cgImg = CGBitmapContextCreateImage(ctx);
                 CGContextRelease(ctx);
                 if (!cgImg) continue;
+
+                if (hasCrop) {
+                    size_t fullW = CGImageGetWidth(cgImg);
+                    size_t fullH = CGImageGetHeight(cgImg);
+                    CGRect cropRect = CGRectMake(
+                        floor((cropX / 100.0) * (CGFloat)fullW),
+                        floor((cropY / 100.0) * (CGFloat)fullH),
+                        MAX(1.0, floor((cropW / 100.0) * (CGFloat)fullW)),
+                        MAX(1.0, floor((cropH / 100.0) * (CGFloat)fullH))
+                    );
+                    CGImageRef cropped = CGImageCreateWithImageInRect(cgImg, cropRect);
+                    if (cropped) {
+                        CGImageRelease(cgImg);
+                        cgImg = cropped;
+                    }
+                }
 
                 NSString *outFile = outFiles[pNum];
                 NSURL *outURL = [NSURL fileURLWithPath:outFile];

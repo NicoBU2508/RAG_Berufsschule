@@ -485,7 +485,7 @@ class AltklausurPipeline
       "exams" => exams_out,
       "tasks" => tasks_out
     }
-    VaultSupport.write_json_if_changed(INDEX_OUTPUT_PATH, index_payload)
+    VaultSupport.write_if_changed(INDEX_OUTPUT_PATH, JSON.generate(index_payload) + "\n")
 
     unless exams_out.empty?
       update_referenzmatrix(tasks_out, mapping)
