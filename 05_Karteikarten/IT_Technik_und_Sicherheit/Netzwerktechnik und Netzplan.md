@@ -2,14 +2,31 @@
 typ: karteikarten_deck
 thema: Netzwerktechnik und Netzplan
 kategorie: IT_Technik_und_Sicherheit
-pruefung: "AP1"
+pruefung: AP1
 thema_quelle: 03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Netzwerktechnik
   und Netzplan.md
-stand_karten: '2026-11-24'
-stand_quelle: '2026-11-24'
-quellseiten_anzahl: 40
-quellseiten_hash: 7913978a4b12
+stand_karten: '2026-12-14'
+stand_quelle: '2026-12-14'
+quellseiten_anzahl: 57
+quellseiten_hash: 3e4c35ab43bc
 quellseiten:
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=10
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=11
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=12
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=13
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=21
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=22
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=23
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=24
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=25
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=26
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=27
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=28
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=29
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=30
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=31
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=32
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=33
 - 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=1
 - 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=10
 - 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=11
@@ -59,7 +76,7 @@ tags:
 # 🗂️ Karteikarten: Netzwerktechnik und Netzplan
 
 > [!tip] Quellenbasis
-> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Netzwerktechnik und Netzplan|Netzwerktechnik und Netzplan]] (**40 visuell geprüfte Seiten**).
+> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Netzwerktechnik und Netzplan|Netzwerktechnik und Netzplan]] (**57 visuell geprüfte Seiten**).
 
 ---
 
@@ -144,3 +161,30 @@ Fehlendes oder falsch eingetragenes **Standardgateway (Default Gateway)** auf de
 *Quelle: ITT IT-Technik (1. LJ) · [Skript_Wittmann.pdf · S. 14](<99_Originale/Berufsschule/ITT/1_LJ/IT Sicherheit/Skript_Wittmann.pdf#page=14>) (von 103) · [[02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann|Quellnotiz]]*
 
 *(Hinweis: Spezifische Anwendungsprotokolle DHCP, DNS, Mail, HTTP/2 und SFTP befinden sich im Deck [[05_Karteikarten/IT_Technik_und_Sicherheit/OSI-Schichtenmodell|OSI-Schichtenmodell]].)*
+
+---
+
+<!-- card-id: netzwerktechnik-und-netzplan-10 | typ: abgrenzung | pruefung: AP1 -->
+**Wie unterscheiden sich das Client-Server-Modell und Peer-to-Peer-(P2P)-Netzwerke hinsichtlich Vor- und Nachteilen?**
+?
+- **Client-Server:** Zentrale Datenhaltung, Backups, Rechteverwaltung und hohe Verfügbarkeit/Skalierbarkeit – aber **Single Point of Failure**, hohe Kosten (Hardware/Lizenzen/Admin) und möglicher Flaschenhals bei vielen Anfragen.
+- **Peer-to-Peer:** Jeder Peer ist Client & Server zugleich; kostengünstig, schnell eingerichtet und **kein Single Point of Failure** – aber schwierige zentrale Backups, geringere Sicherheit/aufwendige Einzel-Rechteverwaltung und leistungsabhängig vom Einschaltzustand der Peers.
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 10–11](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=10>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*
+
+---
+
+<!-- card-id: netzwerktechnik-und-netzplan-11 | typ: anwendung | pruefung: AP1 -->
+**Welches Problem verursachen dynamische ISP-IP-Adressen für einen eigenen Server im DNS, und wie löst DynDNS dieses Problem?**
+?
+Bei regelmäßigen IP-Wechseln (z. B. 24h-Zwangstrennung) zeigt ein statischer A-/AAAA-Eintrag auf eine veraltete IP, sodass der Server nicht mehr erreichbar ist (zusätzlich verzögert durch DNS-Caching). **Dynamisches DNS (DynDNS)** löst dies: Ein Client/Router meldet jede neue IP automatisch an den DynDNS-Anbieter, der den **A-/AAAA-Record** sofort aktualisiert und eine **kurze TTL** setzt.
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 24](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=24>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*
+
+---
+
+<!-- card-id: netzwerktechnik-und-netzplan-12 | typ: abgrenzung | pruefung: AP1 -->
+**Welche drei Betriebsmodi kennt ein DHCP-Server, für welche Hosts ist dynamisches DHCP ungeeignet, und warum löste DHCP BOOTP ab?**
+?
+- **Betriebsmodi:** **Statische Zuweisung** (feste MAC-IP-Reservierung), **automatische Zuordnung** (dauerhafte IP mit unbegrenzter Lease-Time aus Pool) und **dynamische Zuordnung** (zeitlich begrenzte Lease-Time, Rückgabe in Pool).
+- **Ungeeignet für:** Server (Datei, Web, DNS, Print), Netzwerkdrucker, Router, Switches, Firewalls und NAS-Systeme (brauchen feste IP).
+- **BOOTP vs. DHCP:** BOOTP hat keine Adressverwaltung, kein Timeout/Lease und keine Rückgabe – bei größeren Netzen drohen IP-Doppelvergaben.
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 28, 31](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=28>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*

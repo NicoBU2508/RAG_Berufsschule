@@ -2,7 +2,7 @@
 typ: fach_index
 fach: "Religion"
 status: "visuell_geprueft"
-stand: 2026-11-29
+stand: 2026-12-14
 rag_include: false
 ---
 # Religion

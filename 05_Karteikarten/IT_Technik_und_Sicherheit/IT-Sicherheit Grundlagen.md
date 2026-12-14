@@ -1,35 +1,38 @@
 ---
 typ: karteikarten_deck
-thema: "IT-Sicherheit Grundlagen"
+thema: IT-Sicherheit Grundlagen
 kategorie: IT_Technik_und_Sicherheit
-pruefung: "AP1/AP2"
-thema_quelle: "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen.md"
-stand_karten: 2026-11-24
-stand_quelle: 2026-11-24
-quellseiten_anzahl: 11
-quellseiten_hash: 79f8db7a8b72
+pruefung: AP1/AP2
+thema_quelle: 03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen.md
+stand_karten: '2026-12-14'
+stand_quelle: '2026-12-14'
+quellseiten_anzahl: 14
+quellseiten_hash: 812afe49b727
 quellseiten:
-  - "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA#page=100"
-  - "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA#page=99"
-  - "02_Faecher/Allgemein_Berufsschule/Quellen/Gescanntes_Dokument_16_09_25_um_11_21_41#page=2"
-  - "02_Faecher/Allgemein_Berufsschule/Quellen/Gescanntes_Dokument_16_09_25_um_11_21_41#page=4"
-  - "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=5"
-  - "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement#page=2"
-  - "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann#page=100"
-  - "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann#page=70"
-  - "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann#page=83"
-  - "02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift#page=12"
-  - "02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift#page=5"
+- 02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA#page=100
+- 02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA#page=99
+- 02_Faecher/Allgemein_Berufsschule/Quellen/Gescanntes_Dokument_16_09_25_um_11_21_41#page=2
+- 02_Faecher/Allgemein_Berufsschule/Quellen/Gescanntes_Dokument_16_09_25_um_11_21_41#page=4
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=16
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=26
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=33
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=5
+- 02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement#page=2
+- 02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann#page=100
+- 02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann#page=70
+- 02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann#page=83
+- 02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift#page=12
+- 02_Faecher/ITT_IT_Technik/Quellen/IT_Tech_2LJ_Liebscher_Mitschrift#page=5
 rag_include: false
 canonical_evidence: false
 tags:
-  - karteikarten
-  - flashcards/it-technik-und-sicherheit/it-sicherheit-grundlagen
+- karteikarten
+- flashcards/it-technik-und-sicherheit/it-sicherheit-grundlagen
 ---
 # 🗂️ Karteikarten: IT-Sicherheit Grundlagen
 
 > [!tip] Quellenbasis
-> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen|IT-Sicherheit Grundlagen]] (**11 visuell geprüfte Seiten**).
+> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen|IT-Sicherheit Grundlagen]] (**14 visuell geprüfte Seiten**).
 
 ---
 
@@ -81,3 +84,19 @@ Der Sender verschlüsselt die E-Mail mit dem **öffentlichen Schlüssel des Empf
 - **Klima/Umwelt (Temperatur, Feuchtigkeit, Staub):** Klimaanlage, Umgebungskontrollen, Reinigung
 - **Hardwareausfall:** Fehlertoleranz durch redundante Komponenten und RAID
 *Quelle: Allgemein Berufsschule (1. LJ) · [Gescanntes Dokument 16.09.25 um 11.21.41.pdf · S. 2](<99_Originale/Berufsschule/Allgemein/1_LJ/Gescanntes Dokument 16.09.25 um 11.21.41.pdf#page=2>) (von 4) · [[02_Faecher/Allgemein_Berufsschule/Quellen/Gescanntes_Dokument_16_09_25_um_11_21_41|Quellnotiz]], OCR/Original prüfen*
+
+---
+
+<!-- card-id: it-sicherheit-grundlagen-07 | typ: fallentscheidung | pruefung: AP1/AP2 -->
+**Wann ist passives FTP erforderlich, und welchen Sicherheits-/Firewall-Vorteil bietet es gegenüber aktivem FTP?**
+?
+Passives FTP wird benötigt, wenn der Client hinter einer **Firewall oder einem NAT-Router** sitzt. Beim passiven FTP baut immer der **Client** sowohl den Steuer- (`21`) als auch den Datenkanal (`>1023`) ausgehend zum Server auf – eingehende Verbindungsversuche des Servers (die Client-Firewalls beim aktiven FTP blockieren) entfallen.
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 26](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=26>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*
+
+---
+
+<!-- card-id: it-sicherheit-grundlagen-08 | typ: abgrenzung | pruefung: AP1/AP2 -->
+**Worin unterscheiden sich SNMPv1, SNMPv2c und SNMPv3 hinsichtlich der IT-Sicherheit?**
+?
+**SNMPv1** und **SNMPv2c** authentifizieren nur über unverschlüsselte **Community-Strings im Klartext** (SNMPv2c ergänzt u. a. `GETBULK` und 64-Bit-Zähler, bleibt aber unsicher). Erst **SNMPv3** bietet mit USM/VACM echte **Benutzer-Authentifizierung, Integritätsprüfung und Verschlüsselung** der übertragenen Managementdaten.
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 33](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=33>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*

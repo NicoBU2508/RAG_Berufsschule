@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-11-29",
+  "generated_on": "2026-12-14",
   "policy": "exact_file_allowlist_fail_closed",
   "entries": [
     "00_KI_QUELLENSTART.md",

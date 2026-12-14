@@ -12,7 +12,7 @@ tags:
   - quelle
   - itt_it_technik
 seitenaudit: "visuell_vollstaendig"
-seitenaudit_datum: "2026-11-29"
+seitenaudit_datum: "2026-12-14"
 kanonische_referenzen: true
 kanonische_themen: 7
 seiten_mit_kanonischem_thema: 37
@@ -21,7 +21,7 @@ ki_exclude_grund: "Siehe vollständigen visuellen Seitenaudit und neutrale Sperr
 ki_support_seiten: [14]
 lernstatus: "aktiv"
 textstatus: "gemischt: visuell geprüft (ok=16, ocr_verified=19, partial=2)"
-textzeichen: 34696
+textzeichen: 38659
 ---
 # 📄 Einf Funktsw OSI 23-3
 > [!quelle] Quellenstatus
@@ -1141,6 +1141,12 @@ ____________________________________________________________________
 ____________________________________________________________________
 ____________________________________________________________________
 ____________________________________________________________________
+• 4. Einführung: Kanonisches, menschenlesbares Textformat nach RFC 5952 (kompatibel mit RFC 4291).
+• 4.1 Führende Nullen: Führende Nullen weglassen (z. B. 0db8 → db8); einzelner Block 0000 wird zu 0.
+• 4.2.1 / 4.2.2 '::'-Nutzung: '::' maximal nutzen, aber NIEMALS für nur einen einzelnen 16-Bit-Nullblock.
+• 4.2.3 Platzierung von '::': Längste Nullblock-Folge kürzen; bei gleicher Länge immer die erste Folge kürzen.
+• 4.3 Kleinschreibung: Hexadezimalbuchstaben (a, b, c, d, e, f) müssen immer kleingeschrieben werden.
+Shortenas much as possible
 ```
 
 ### Seite 39
@@ -1173,6 +1179,12 @@ ____________________________________________________________________
 ____________________________________________________________________
 3333 : 0000 : 0101 : 0020 : 0000 : 0000 : 5678 : ef00
 ____________________________________________________________________
+3ffe:1944:100:a:0:bc:2500:d0b
+ff02::5
+3ffe:0:10d:a:dd:c000:e000:1
+ff02:fe0:0:1:10::5
+2000::101:0:0:1234:abcd
+3333:0:101:20::5678:ef00
 ```
 
 ### Seite 40
@@ -1201,6 +1213,14 @@ acad:beef:ada:bee::1:0 /43:
 ___________________________________________________
 acad:beef:ada:bee::cd:0 /106:
 _________________________________________________
+e000::/3
+e::/15
+dead:beef:coed::/48
+dead::/57
+1:0:3:333::/64
+fe80::1:0:0/118
+acad:beef:ada::/43
+acad:beef:ada:bee::c0:0/106
 ```
 
 ### Seite 41
@@ -1226,6 +1246,12 @@ Aufgaben:
 4. Wieviele ISPs kann eine Registry mit IPv6-Adressen bedienen?
 5. Wie oft kann eine Registry bei der IANA einen IPv6-Block beantragen?
 6. Wie oft kann die IANA weitere Bereiche freigeben?
+→ 48 - 32 = 16 Bit → 2¹⁶ = 65.536 Firmenkunden (Netze)
+→ 64 - 48 = 16 Bit → 2¹⁶ = 65.536 Subnetze (je /64)
+→ Bei /56-Präfix: 64 - 56 = 8 Bit → 2⁸ = 256 Subnetze (bei /64-Präfix: 1 Subnetz)
+→ Bei /12-RIR-Block (RIPE) & /32-ISP-Block: 32 - 12 = 20 Bit → 2²⁰ = 1.048.576 ISPs
+→ Mehrfach bei nachgewiesenem Bedarf (Auslastungsnachweis / HD-Ratio gemäß Richtlinie)
+→ Bis der verfügbare IPv6-Adressraum (aktuell 2000::/3, gesamt 8 × /3-Blöcke) erschöpft ist
 ```
 
 ### Seite 42
@@ -1249,6 +1275,22 @@ Notieren Sie für das 2. Netz Prefix-, 1. und letzte Host-ID.
 Variante 1: 7 aufeinander folgende Netzwerke mit /64
 Variante 2: /122
 Variante 3: Netzbereich in 4 gleichgroße Netze aufteilen
+Variante 1: 7 aufeinander folgende Netzwerke mit /64 (8 Subnetz-Bits: 00–ff)
+• 1. Netz: 2000:1234:5678:100::/64 | 2. Netz: ...:101::/64 | ... | 7. Netz: ...:106::/64
+• 2. Netz Prefix: 2000:1234:5678:101::/64
+• 2. Netz 1. Host-ID: 2000:1234:5678:101::1 (Interface-ID: ::1)
+• 2. Netz letzte Host-ID: 2000:1234:5678:101:ffff:ffff:ffff:ffff (Interface-ID: :ffff:ffff:ffff:ffff)
+Variante 2: /122 (6 Host-Bits = 2⁶ = 64 Adressen, max. 63 PCs; Subnetz-Bits: 122 - 56 = 66 Bit)
+• Schrittweite im letzten Oktett: 64 (0x40) → 1. Netz: ...::0/122, 2. Netz: ...::40/122, 3. Netz: ...::80/122
+• 2. Netz Prefix: 2000:1234:5678:100::40/122
+• 2. Netz 1. Host-ID: 2000:1234:5678:100::41 (Interface-ID: ::41)
+• 2. Netz letzte Host-ID: 2000:1234:5678:100::7f (Interface-ID: ::7f)
+Variante 3: Netzbereich in 4 gleichgroße Netze aufteilen (2 Subnetz-Bits → /58; je 64 /64-Netze)
+• 1. Netz: 2000:1234:5678:100::/58 (100–13f) | 2. Netz: 2000:1234:5678:140::/58 (140–17f)
+• 3. Netz: 2000:1234:5678:180::/58 (180–1bf) | 4. Netz: 2000:1234:5678:1c0::/58 (1c0–1ff)
+• 2. Netz Prefix: 2000:1234:5678:140::/58
+• 2. Netz 1. Host-ID: 2000:1234:5678:140::1 (Interface-ID: ::1)
+• 2. Netz letzte Host-ID: 2000:1234:5678:17f:ffff:ffff:ffff:ffff (Interface-ID: :ffff:ffff:ffff:ffff)
 ```
 
 ### Seite 43
@@ -1274,4 +1316,21 @@ Variante 2 (Schlagen Sie ein Adressierungsschema vor bei dem möglichst wenige
 ungenutzte IPv6 Hostadressen entstehen.):
 Variante 3 (16 Prefixbereiche – Sie sollen nun, den Adressbereich in 16 gleich große
 Teile teilen für Ihre vorhandenen Standorte.):
+Standardschema: /64 pro Subnetz (16 Subnetz-Bits → 65.536 Netze möglich, z. B. 0000 bis 0063)
+• 1. Netz: 2000:1234:5678:0::/64 | 2. Netz: 2000:1234:5678:1::/64 | 100. Netz: 2000:1234:5678:63::/64
+• 2. Netz Prefix: 2000:1234:5678:1::/64
+• 2. Netz 1. Interface-ID: ::1 (Gesamtadresse: 2000:1234:5678:1::1)
+• 2. Netz letzte Interface-ID: :ffff:ffff:ffff:ffff (Gesamtadresse: 2000:1234:5678:1:ffff:ffff:ffff:ffff)
+Kleinstmögliches Präfix für 256 PCs: 2⁸ = 256 Adressen (/120) bzw. 2⁹ = 512 inkl. Router (/119)
+• Exakt 256 Adressen (8 Host-Bits → /120, Schritt 0x100): 1. Netz: ...::0/120 | 2. Netz: ...::100/120
+- 2. Netz Prefix: 2000:1234:5678::100/120 | 1. Interface-ID: ::101 (bzw. ::100) | Letzte: ::1ff
+• Mit Router-Adresse (9 Host-Bits = 512 Adressen → /119, Schritt 0x200): 1. ...::0/119 | 2. ...::200/119
+- 2. Netz Prefix: 2000:1234:5678::200/119 | 1. Interface-ID: ::201 | Letzte Interface-ID: ::3ff
+16 gleich große Bereiche aus /48: 16 = 2⁴ → 4 zusätzliche Präfix-Bits → /52 pro Standort (je 4.096 /64)
+• 1. Standort: 2000:1234:5678:0000::/52 (0000–0fff) | 2. Standort: 2000:1234:5678:1000::/52 (1000–1fff)
+• 3. Standort: 2000:1234:5678:2000::/52 (2000–2fff) | ... | 16. Standort: 2000:1234:5678:f000::/52
+• 2. Netz (Standort) Prefix: 2000:1234:5678:1000::/52
+• 2. Netz (Standort) 1. Interface-ID: ::1 (Gesamtadresse: 2000:1234:5678:1000::1)
+• 2. Netz (Standort) letzte Interface-ID: :ffff:ffff:ffff:ffff (Gesamt: 2000:1234:5678:1fff:ffff:ffff:ffff:ffff)
 ```
+

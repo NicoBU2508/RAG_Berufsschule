@@ -2,8 +2,8 @@
 id: vault.thema.visuell.datenbankmodellierung.und.er.modell
 typ: visuell_geprueftes_thema
 status: visuell_geprueft
-stand: 2026-11-29
-reviewed_on: 2026-11-29
+stand: 2026-12-14
+reviewed_on: 2026-12-14
 generated_by: build_verified_topics.rb
 rag_include: true
 canonical_evidence: false
@@ -30,7 +30,7 @@ Diese Themenseite wurde ausschließlich aus der vollständigen visuellen PDF-Sei
 | Aktive Quellnotiz | PDF-Seiten | Inhaltstyp | Text-/Zitatstatus |
 |---|---:|---|---|
 | [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift\|AE_2LJ_Kislik_Mitschrift]] | [7–8, 14–26](<99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kis_Mitschrift.pdf#page=7>) | beispiel, theorie | 1 Seite(n): OCR/Original prüfen |
-| [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript\|AE_2LJ_Kislik_Skript]] | [6–7, 10–22, 58–63](<99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf#page=6>) | aufgabe, beispiel, loesung, theorie | 4 Seite(n): OCR/Original prüfen |
+| [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript\|AE_2LJ_Kislik_Skript]] | [6–7, 10–22, 58–63](<99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf#page=6>) | beispiel, loesung, theorie | 5 Seite(n): OCR/Original prüfen |
 
 ## Belegregel für GPT
 

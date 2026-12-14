@@ -2,16 +2,16 @@
 id: vault.thema.visuell.netzwerktechnik.und.netzplan
 typ: visuell_geprueftes_thema
 status: visuell_geprueft
-stand: 2026-11-24
-reviewed_on: 2026-11-24
+stand: 2026-12-14
+reviewed_on: 2026-12-14
 generated_by: build_verified_topics.rb
 rag_include: true
 canonical_evidence: false
 thema: "Netzwerktechnik und Netzplan"
 kategorie: IT_Technik_und_Sicherheit
 pruefung: "AP1"
-quellen: 6
-seiten: 40
+quellen: 7
+seiten: 57
 tags:
   - ki_quelle
   - visuell_geprueft
@@ -29,6 +29,7 @@ Diese Themenseite wurde ausschließlich aus der vollständigen visuellen PDF-Sei
 
 | Aktive Quellnotiz | PDF-Seiten | Inhaltstyp | Text-/Zitatstatus |
 |---|---:|---|---|
+| [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften\|FU_IT_2LJ_Abded_Mitschriften]] | [10–13, 21–33](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=10>) | loesung, theorie | 17 Seite(n): OCR/Original prüfen |
 | [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell\|FU_IT_2LJ_Ott_OSI_Modell]] | [1, 3–11, 13, 15–16, 19, 22, 24–25, 28, 34–37](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=1>) | aufgabe, loesung, theorie | 16 Seite(n): OCR/Original prüfen |
 | [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung\|FU_IT_2LJ_Zielske_IPv4_Wiederholung]] | [5](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Zielske/00_IPv4_Wiederholung.pdf#page=5>) | theorie | Text für Zitate geeignet |
 | [[02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Netzplan_251022_160116\|IT_Sicherheit_Netzplan_251022_160116]] | [1–2](<99_Originale/Berufsschule/ITT/1_LJ/IT Sicherheit/Netzplan_251022_160116.pdf#page=1>) | loesung | 2 Seite(n): OCR/Original prüfen |

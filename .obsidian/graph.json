@@ -9,19 +9,31 @@
   "colorGroups": [
     {
       "query": "path:03_Themen/Visuell_geprueft",
-      "color": { "a": 1, "rgb": 2327522 }
+      "color": {
+        "a": 1,
+        "rgb": 2327522
+      }
     },
     {
       "query": "path:Quellen",
-      "color": { "a": 1, "rgb": 3120708 }
+      "color": {
+        "a": 1,
+        "rgb": 3120708
+      }
     },
     {
       "query": "path:04_Pruefung",
-      "color": { "a": 1, "rgb": 8279490 }
+      "color": {
+        "a": 1,
+        "rgb": 8279490
+      }
     },
     {
       "query": "path:05_Karteikarten",
-      "color": { "a": 1, "rgb": 16088064 }
+      "color": {
+        "a": 1,
+        "rgb": 16088064
+      }
     }
   ],
   "collapse-display": true,
@@ -34,6 +46,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 240,
-  "scale": 0.55,
+  "scale": 0.6804725341396515,
   "close": true
 }

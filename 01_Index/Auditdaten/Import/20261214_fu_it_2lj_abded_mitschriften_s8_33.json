@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "scope": "GoodNotes-Import: 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md (Seiten 8–33)",
+  "replaces_existing": false,
+  "topic_categories": {},
+  "pages": [
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 8,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": null,
+        "secondary_topics": [],
+        "recommended_topics": [],
+        "content_type": "index",
+        "source_text_match": "missing",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": "Reine Titelseite ohne Lerninhalt; nur Navigation",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 9,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": null,
+        "secondary_topics": [],
+        "recommended_topics": [],
+        "content_type": "index",
+        "source_text_match": "missing",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": "Reine Index-, Inhaltsverzeichnis- oder Metaseite; nur Navigation",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 10,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 11,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Netzwerktechnik und Netzplan",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 12,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 13,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 14,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Kryptografie, Hash und Signatur"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Kryptografie, Hash und Signatur"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 15,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Kryptografie, Hash und Signatur",
+        "secondary_topics": [
+          "OSI-Schichtenmodell"
+        ],
+        "recommended_topics": [
+          "Kryptografie, Hash und Signatur",
+          "OSI-Schichtenmodell"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 16,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Kryptografie, Hash und Signatur",
+        "secondary_topics": [
+          "IT-Sicherheit Grundlagen"
+        ],
+        "recommended_topics": [
+          "Kryptografie, Hash und Signatur",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 17,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Kryptografie, Hash und Signatur"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Kryptografie, Hash und Signatur"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 18,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "OSI-Schichtenmodell"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 19,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "OSI-Schichtenmodell"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 20,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "OSI-Schichtenmodell"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 21,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 22,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 23,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 24,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 25,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 26,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 27,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 28,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 29,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan",
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan",
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 30,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 31,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 32,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 33,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    }
+  ]
+}

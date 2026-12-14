@@ -2,7 +2,7 @@
 id: vault.index.ki-quellenqualitaet
 typ: qualitaetsbericht
 status: abgeschlossen
-stand: 2026-11-29
+stand: 2026-12-14
 rag_include: false
 tags:
   - seitenaudit
@@ -14,11 +14,11 @@ tags:
 
 ## Ergebnis
 
-- **53 nicht-private PDFs / 1410 Seiten** vollständig berücksichtigt.
-- **53 aktive PDFs / 1410 Seiten** seitenweise visuell geprüft.
+- **53 nicht-private PDFs / 1453 Seiten** vollständig berücksichtigt.
+- **53 aktive PDFs / 1453 Seiten** seitenweise visuell geprüft.
 - **0 inaktive PDFs / 0 Seiten** als pixelidentische Dubletten nachgewiesen.
 - **141 kanonische Themen** mit exakten Seitenbelegen erzeugt.
-- **1143 Evidenzseiten**, **11 nur unterstützende Fragmentseiten**, **256 ausgeschlossene aktive Seiten**.
+- **1178 Evidenzseiten**, **12 nur unterstützende Fragmentseiten**, **263 ausgeschlossene aktive Seiten**.
 - Der private Notenbereich und seine PDF wurden nicht geöffnet, gerendert, geOCRt oder inhaltlich inventarisiert.
 
 ## Ausschlussgründe
@@ -36,16 +36,22 @@ tags:
 | Nahezu unausgefüllte Arbeitsblatt-Vorlage (Seite 4/4, nur kurze handschriftliche Notiz bei Aufgabe 11); die vollständig ausgefüllte Version inkl. dieser Notiz befindet sich auf Seite 37. | 1 |
 | Nur Index- und Lernhinweisseiten ohne eigenständigen fachlichen Lerninhalt | 2 |
 | Personenbezogenes oder persönliches Bild/Fragment ohne Lernbezug | 6 |
-| Reine Index-, Inhaltsverzeichnis- oder Metaseite; nur Navigation | 21 |
+| Reine Index-, Inhaltsverzeichnis- oder Metaseite; nur Navigation | 22 |
 | Reine Titel- oder Dekorationsfolie (Wortwolke IDE) ohne eigenständigen Lerninhalt | 1 |
+| Reine Titelseite ohne Lerninhalt; nur Navigation | 1 |
 | Unausgefüllte Arbeitsblatt-Vorlage (Seite 1/4); die vollständig ausgefüllte Version befindet sich auf Seite 34. | 1 |
 | Unausgefüllte Arbeitsblatt-Vorlage (Seite 2/4); die vollständig ausgefüllte Version befindet sich auf Seite 35. | 1 |
 | Unausgefüllte Arbeitsblatt-Vorlage (Seite 3/4); die vollständig ausgefüllte Version befindet sich auf Seite 36. | 1 |
 | Unausgefüllte Arbeitsvorlage ohne eigenen Lerninhalt | 1 |
 | Unausgefüllte Aufgaben-/Vorlagenseite ohne fachliche Lösung | 1 |
-| Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 zu Übung 2 ohne Lerninhalt) | 1 |
-| Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 zu Übung 2 ohne Lerninhalt) | 1 |
-| Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 zu Übung 2 ohne Lerninhalt) | 1 |
+| Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 ohne Lerninhalt) | 1 |
+| Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 zu Übung 3 ohne Lerninhalt) | 1 |
+| Unausgefüllte Schreibvorlage (leere liniierte Zeilen 10–36 zu Teil C ohne Lerninhalt) | 1 |
+| Unausgefüllte Schreibvorlage (leere liniierte Zeilen 13–39 zu Teil B ohne Lerninhalt) | 1 |
+| Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 ohne Lerninhalt) | 1 |
+| Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 zu Übung 3 ohne Lerninhalt) | 1 |
+| Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 ohne Lerninhalt) | 1 |
+| Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 zu Übung 3 ohne Lerninhalt) | 1 |
 | Unbearbeitetes Duplikat der ausgefüllten Arbeitsblattseite S.79 | 1 |
 | Unbearbeitetes Duplikat der ausgefüllten Arbeitsblattseite S.80 | 1 |
 | Unbearbeitetes Duplikat der ausgefüllten Arbeitsblattseite S.81 | 1 |
@@ -72,10 +78,10 @@ tags:
 | `02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Mitschrift.md` | 35 |
 | `02_Faecher/BGWP_Betriebswirtschaft/Quellen/BGWP_2LJ_Unbenannt_Einzelseite.md` | 1 |
 | `02_Faecher/BGWP_Betriebswirtschaft/Quellen/Bgwp_schredl.md` | 16, 20 |
-| `02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md` | 1–2, 6, 42–44 |
+| `02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md` | 1–2, 6, 43–48, 52, 54 |
 | `02_Faecher/Englisch/Quellen/Englisch.md` | 1, 9 |
 | `02_Faecher/Englisch/Quellen/Englisch_2LJ_Conditionals.md` | 3, 13–14 |
-| `02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md` | 1–2 |
+| `02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md` | 1–2, 8–9 |
 | `02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md` | 12, 26, 30–33 |
 | `02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT.md` | 14, 16 |
 | `02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Aufgabe_1_1.md` | 1 |

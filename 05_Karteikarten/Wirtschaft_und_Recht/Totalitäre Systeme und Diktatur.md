@@ -5,10 +5,10 @@ kategorie: Wirtschaft_und_Recht
 pruefung: BS
 thema_quelle: 03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Totalitäre Systeme und
   Diktatur.md
-stand_karten: '2026-11-26'
-stand_quelle: '2026-11-26'
-quellseiten_anzahl: 6
-quellseiten_hash: 1858228a29e0
+stand_karten: '2026-12-14'
+stand_quelle: '2026-12-14'
+quellseiten_anzahl: 10
+quellseiten_hash: a31709a0f4ab
 quellseiten:
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=14
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=15
@@ -16,6 +16,10 @@ quellseiten:
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=17
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=18
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=19
+- 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=22
+- 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=23
+- 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=24
+- 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=26
 rag_include: false
 canonical_evidence: false
 tags:
@@ -25,7 +29,7 @@ tags:
 # 🗂️ Karteikarten: Totalitäre Systeme und Diktatur
 
 > [!tip] Quellenbasis
-> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Totalitäre Systeme und Diktatur|Totalitäre Systeme und Diktatur]] (**6 visuell geprüfte Seiten**).
+> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Totalitäre Systeme und Diktatur|Totalitäre Systeme und Diktatur]] (**10 visuell geprüfte Seiten**).
 
 ---
 
@@ -80,3 +84,12 @@ Die Grenze war mit **Zäunen, Minen, Wachtürmen, Grenzsoldaten** und **Selbstsc
 5. Keine Reisefreiheit (durfte nicht frei reisen)
 6. Keine freie Berufswahl
 *Quelle: PuG Politik und Gesellschaft (2. LJ) · [PUG_Mitschrift.pdf · S. 18–19](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=18>) (von 19), OCR/Original prüfen · [[02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift|Quellnotiz]]*
+
+---
+
+<!-- card-id: totalitaere-systeme-und-diktatur-07 | typ: abgrenzung | pruefung: BS -->
+**Worin liegt der Unterschied zwischen „Radikalismus“ und „Extremismus“ bzw. „extremistisch“?**
+?
+- **Radikal / Radikalismus:** Mit Rücksichtslosigkeit/Härte vorgehend; politische Einstellung, die grundlegende Veränderungen der Gesellschaftsordnung anstrebt.
+- **Extrem / Extremistisch:** Bis an die äußerste Grenze gehend; **fundamentale Ablehnung des demokratischen Verfassungsstaates**.
+*Quelle: PuG Politik und Gesellschaft (2. LJ) · [PUG_Mitschrift.pdf · S. 26](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=26>) (von 26) · [[02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift|Quellnotiz]]*

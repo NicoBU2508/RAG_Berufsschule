@@ -2,12 +2,12 @@
 typ: karteikarten_deck
 thema: Geschäftsmail
 kategorie: Deutsch_Englisch_Kommunikation
-pruefung: "AP1"
+pruefung: AP1
 thema_quelle: 03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Geschäftsmail.md
-stand_karten: '2026-11-24'
-stand_quelle: '2026-11-24'
-quellseiten_anzahl: 13
-quellseiten_hash: 0cc1a42dd452
+stand_karten: '2026-12-14'
+stand_quelle: '2026-12-14'
+quellseiten_anzahl: 18
+quellseiten_hash: 49192854f776
 quellseiten:
 - 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=29
 - 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=30
@@ -22,6 +22,11 @@ quellseiten:
 - 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=39
 - 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=40
 - 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=41
+- 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=42
+- 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=49
+- 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=50
+- 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=51
+- 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=53
 rag_include: false
 canonical_evidence: false
 tags:
@@ -31,7 +36,7 @@ tags:
 # 🗂️ Karteikarten: Geschäftsmail
 
 > [!tip] Quellenbasis
-> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Geschäftsmail|Geschäftsmail]] (**13 visuell geprüfte Seiten**).
+> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Geschäftsmail|Geschäftsmail]] (**18 visuell geprüfte Seiten**).
 
 ---
 
@@ -80,3 +85,13 @@ Nach der Anrede steht stets ein **Komma**, gefolgt von einer Leerzeile; danach b
 ?
 Mehrere Empfänger ordnet man hierarchisch nach Dienstgrad (z. B. zuerst Leitungsebene), bei Gleichgestellten i. d. R. Frauen vor Männern und Ältere vor Jüngeren. Die Einleitung nennt Anlass/Bezug, der Hauptteil liefert prägnante Kerninfos in Absätzen, und der Schluss formuliert eine konkrete Handlungsaufforderung.
 *Quelle: Deutsch (2. LJ) · [Skript_Deutsch.pdf · S. 35–36](<99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=35>) (von 40) · [[02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript|Quellnotiz]]*
+
+---
+
+<!-- card-id: geschaeftsmail-07 | typ: pruefungsfalle | pruefung: AP1 -->
+**Welche typischen Fehler müssen bei einer formellen Geschäftsmail (z. B. Kündigung oder Reklamation) bei Adressfeldern, Betreff, Aufbau und Ton vermieden werden?**
+?
+- **Adressfelder:** Hauptadresse in `An`, Kopie in `Cc`, verdeckte Kopie in `Bcc` (nicht umgekehrt).
+- **Betreff:** Sachlich, präzise, ohne Ausrufezeichen oder Umgangssprache (ggf. mit Mitglieds-/Bestellnummer).
+- **Anrede/Text:** Formelle Anrede mit Komma + Kleinbeginn, keine Umgangssprache (*„Hey Leute“*, *„Das wars erstmal“*, *„LG“*), alle Pflichtinfos/Fristen nennen und auf Rechtschreibung achten (*Mitgliedschaft*, *trainieren*).
+*Quelle: Deutsch (2. LJ) · [Skript_Deutsch.pdf · S. 49–51](<99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=49>) (von 54) · [[02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript|Quellnotiz]]*

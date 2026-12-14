@@ -138,34 +138,36 @@ Nach **jeder** Antwort des Nutzers verwenden — präzise, farbcodiert, ohne Flo
 
 ---
 
-## Layout 5: IHK-Prüfungssimulation (AP1 / AP2 — 1:1 wie in der Originalprüfung!)
+## Layout 5: IHK-Prüfungssimulation (AP1 / AP2 — identisches IHK-Layout & Original-Abbildungen!)
 
-**Pflicht bei Original-IHK-Aufgaben:** Immer die **gesamte Aufgabenstellung 1:1** (exakter Wortlaut aus der Klausur-PDF, komplette Handlungssituation, alle originalen Konsolen-/Code-/Tabellen-Blöcke, alle Teilaufgaben und Punktzahlen) wiedergeben. Bei einfachen Antwortzeilen (z. B. *Netzadresse / Hostadresse / Broadcastadresse*) genügt eine normale, übersichtliche Auflistung ohne künstliche `____`-Ausfülltabellen — entscheidend ist, dass **alle Vorgaben und der Sinn 1:1 wie in der Prüfung** erhalten bleiben (**ohne** Lösungs-Spoiler!).
+**Pflicht bei Original-IHK-Aufgaben:**
+1. **Klausurseite immer zuerst per `render-exam` prüfen** (und mit `read_file` kurz sichten), niemals nur den verkürzten Steckbrief aus `exam-task` abtippen!
+2. **Identisches IHK-Layout, exakte Abfolge & Original-Wortlaut:** Übernimm die exakte Aufgabennummer (`4. Aufgabe` / `c)`), den vollständigen Originaltext Absatz für Absatz (keine Umdichtung von Fließtext in künstliche Bullet-Listen!), alle `Hinweis:`-Zeilen und die Punktzahl (`8 Punkte`) 1:1 wie auf dem Prüfungsbogen (**ohne** Lösungs-Spoiler!). **Abfolge-Regel:** Halte exakt die Reihenfolge der Originalprüfung ein — steht eine Abbildung (`Abb. 1`, Screenshot, Tabelle) auf dem Prüfungsbogen (oder durch Bezug auf eine vorherige Teilaufgabe) **über** der Aufgabenstellung/Frage, bette sie **über** der Angabe ein; steht sie auf dem Prüfungsbogen **unter** dem Fragetext (z. B. Antwort-Kästchen/Vorlage), bette sie **darunter** ein.
+3. **Abbildungen & Vorlagen direkt im Chat sichtbar einbetten:** Gehört zur Aufgabe eine Abbildung, Skizze, Diagramm-Vorlage (z. B. vorgegebene Rechtecke/Kästchen, Struktogramm-Gerüst, Netzplan, Screenshot, Formular), schneide den relevanten Aufgaben-/Abbildungsbereich sauber mit `--crop "x,y,w,h"` zu und bette das PNG **direkt im Chat** (`![...](pfad.png)`) exakt an seiner Originalposition ein.
 
-```markdown
-## IHK-Übungsaufgabe · <AP1 / AP2 – Jahr · Aufgabe X>
+````markdown
+## IHK-Prüfungsaufgabe · <AP1 / AP2 – Jahr> · <z. B. 4. Aufgabe (Teil c)> *(8 Punkte)*
 [<Klausur.pdf> · S. <X>](file:///.../06_Altklausuren/.../<Klausur.pdf>#page=<X>)
 
-**<Teilaufgabe / Situation exakt 1:1 wie in der IHK-Prüfung>**
-
-> **Handlungssituation / Ausgangslage (1:1):**
-> <Vollständiger Originaltext der Situation inkl. aller Vorgaben, IP-Adressen, Konsolenausgaben, Tabellen oder Codeblöcke>
-
-### 🟡 <Aufgabennummer> *(Operator: **<Operator>** · <X> Punkte)*
-
-**<Exakte 1:1-Aufgabenstellung aus der IHK-Prüfung>**
-
-- `<Geforderter Punkt 1>`
-- `<Geforderter Punkt 2>`
-
-*(Echte inhaltliche Lückentabellen aus der Klausur als Tabelle übernehmen; bei einfachen Antwortzeilen reicht eine normale Liste.)*
-
-> [!WARNING]
-> **Operator-Hilfe:** <1-Zeilen-Regel, z. B. „Erläutern = ganze Sätze mit Ursache-Wirkungs-Zusammenhang, keine bloßen Stichpunkte“>
+**<Ggf. übergeordnete Handlungssituation 1:1 wie zu Beginn der Aufgabe>**
 
 ---
-**Quellen:** **IHK-Altklausur** · [<Klausur.pdf>](file:///.../06_Altklausuren/.../<Klausur.pdf>#page=<X>) · **S. <X>** · **Lösung:** [<Loesung.pdf>](file:///.../06_Altklausuren/Loesungen/<Loesung.pdf>#page=<Y>) · **S. <Y>**
-```
+
+**<Exakte Aufgabennummer, z. B. „Fortsetzung 4. Aufgabe“ / „c)“>** *(Operator: **<Operator>** · <X> Punkte)*
+
+*(Falls in der Originalprüfung eine Abbildung/Vorlage **über** der Angabe steht bzw. aus einer vorherigen Teilaufgabe vorangeht, hier zuerst einbetten:)*
+![<exam_id> Aufgabe <nr> – Originalabbildung](/absoluter/pfad/exam/<cropped_klausur>.png)
+
+<Exakter 1:1-Wortlaut der Aufgabenstellung exakt in den Absätzen der Originalprüfung — inkl. „Hinweis: ...“>
+
+*(Falls die Abbildung/Vorlage in der Originalprüfung **unter** der Angabe steht, stattdessen hier darunter einbetten; bei reinen Text-/Konsolen-/Tabellen-Abbildungen wie „Abb. 1“ zusätzlich 1:1 als Codeblock oder Markdown-Tabelle direkt bei der Abbildung darstellen.)*
+
+> [!WARNING]
+> **Operator-Hilfe:** <1-Zeilen-Regel, z. B. „Ergänzen = vorgegebene Entität/Vorlage im geforderten Notationsstil vervollständigen“>
+
+---
+**Quellen:** **IHK-Altklausur** · [<Klausur.pdf>](file:///.../06_Altklausuren/.../<Klausur.pdf>#page=<X>) · **S. <X>** *(· **Lösung:** [<Loesung.pdf>](file:///.../06_Altklausuren/Loesungen/<Loesung.pdf>#page=<Y>) · **S. <Y>** — falls vorhanden)*
+````
 
 ---
 

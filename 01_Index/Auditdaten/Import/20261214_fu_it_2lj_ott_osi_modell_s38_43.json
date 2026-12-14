@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "scope": "GoodNotes-Import: 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md (Seiten 38–43)",
+  "replaces_existing": true,
+  "topic_categories": {},
+  "pages": [
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 38,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 39,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 40,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 41,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 42,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false
+      }
+    },
+    {
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
+      "page": 43,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "IPv6-Adressierung und Subnetting",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false
+      }
+    }
+  ]
+}

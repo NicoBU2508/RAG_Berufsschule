@@ -2,7 +2,7 @@
 id: vault.ki.quellenmanifest
 typ: ki_quellenmanifest
 status: generiert
-stand: 2026-11-29
+stand: 2026-12-14
 ki_prioritaet: 1
 tags:
   - ki_quelle
@@ -19,14 +19,14 @@ Dieses Manifest klassifiziert jede Projektdatei nach ihrer Rolle für GPT-, RAG-
 
 ## Abdeckung
 
-- Dateien insgesamt: **587**
-- Stand: **2026-11-29**
+- Dateien insgesamt: **595**
+- Stand: **2026-12-14**
 - Generator: `ruby 01_Index/Tools/build_ki_manifest.rb`
 
 | KI-Nutzung | Dateien |
 |---|---:|
-| `excluded` | 224 |
-| `navigation` | 96 |
+| `excluded` | 227 |
+| `navigation` | 101 |
 | `operational` | 25 |
 | `primary` | 189 |
 | `verify_only` | 53 |
@@ -47,11 +47,11 @@ Dieses Manifest klassifiziert jede Projektdatei nach ihrer Rolle für GPT-, RAG-
 | `original_pdf` | 53 |
 | `private_or_archive` | 2 |
 | `project_metadata` | 4 |
-| `quality_or_navigation` | 85 |
+| `quality_or_navigation` | 90 |
 | `source_note` | 46 |
 | `subject_index` | 9 |
 | `topic_index` | 1 |
-| `unverified_exam_material` | 19 |
+| `unverified_exam_material` | 22 |
 | `workflow_guide` | 1 |
 
 ## Retrieval-Profile

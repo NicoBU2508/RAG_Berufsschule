@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "audit_date": "2026-11-29",
+  "audit_date": "2026-12-14",
   "privacy": "Private Dateien wurden nur nach Existenz, Pfad, Typ und Größe inventarisiert; ihr Inhalt wurde nicht gelesen.",
   "retrieval_order": [
     "curated_topic",
@@ -54,13 +54,14 @@
     ]
   },
   "totals": {
-    "files": 587,
+    "files": 595,
     "by_extension": {
       "css": 2,
+      "docx": 2,
       "js": 2,
-      "json": 94,
+      "json": 99,
       "m": 1,
-      "md": 398,
+      "md": 399,
       "none": 1,
       "pdf": 73,
       "rb": 15,
@@ -81,16 +82,16 @@
       "original_pdf": 53,
       "private_or_archive": 2,
       "project_metadata": 4,
-      "quality_or_navigation": 85,
+      "quality_or_navigation": 90,
       "source_note": 46,
       "subject_index": 9,
       "topic_index": 1,
-      "unverified_exam_material": 19,
+      "unverified_exam_material": 22,
       "workflow_guide": 1
     },
     "by_ai_use": {
-      "excluded": 224,
-      "navigation": 96,
+      "excluded": 227,
+      "navigation": 101,
       "operational": 25,
       "primary": 189,
       "verify_only": 53
@@ -108,7 +109,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/SKILL.md",
       "extension": "md",
-      "bytes": 40076,
+      "bytes": 42942,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -116,7 +117,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/references/antwort-layouts.md",
       "extension": "md",
-      "bytes": 18743,
+      "bytes": 19911,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -156,7 +157,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/scripts/render_pdf_page.m",
       "extension": "m",
-      "bytes": 6313,
+      "bytes": 7925,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -164,7 +165,7 @@
     {
       "path": ".agents/skills/ap-lerncoach/scripts/vault_lookup.rb",
       "extension": "rb",
-      "bytes": 99169,
+      "bytes": 102034,
       "role": "agent_customization",
       "ai_use": "operational",
       "reason": "Projekt-spezifische Agent-Anweisungen und Skills"
@@ -180,7 +181,7 @@
     {
       "path": ".gitignore",
       "extension": "none",
-      "bytes": 522,
+      "bytes": 715,
       "role": "project_metadata",
       "ai_use": "excluded",
       "reason": "Projekt-, Git- und Auditmetadaten; kein fachlicher Lernbeleg"
@@ -188,7 +189,7 @@
     {
       "path": ".obsidian/app.json",
       "extension": "json",
-      "bytes": 402,
+      "bytes": 401,
       "role": "obsidian_configuration",
       "ai_use": "excluded",
       "reason": "Lokale Konfiguration oder Plugin-Code"
@@ -196,7 +197,7 @@
     {
       "path": ".obsidian/appearance.json",
       "extension": "json",
-      "bytes": 53,
+      "bytes": 75,
       "role": "obsidian_configuration",
       "ai_use": "excluded",
       "reason": "Lokale Konfiguration oder Plugin-Code"
@@ -236,7 +237,7 @@
     {
       "path": ".obsidian/graph.json",
       "extension": "json",
-      "bytes": 1019,
+      "bytes": 1120,
       "role": "obsidian_configuration",
       "ai_use": "excluded",
       "reason": "Lokale Konfiguration oder Plugin-Code"
@@ -268,7 +269,7 @@
     {
       "path": ".obsidian/plugins/copilot/data.json",
       "extension": "json",
-      "bytes": 27596,
+      "bytes": 27598,
       "role": "obsidian_configuration",
       "ai_use": "excluded",
       "reason": "Lokale Konfiguration oder Plugin-Code"
@@ -308,7 +309,7 @@
     {
       "path": ".obsidian/workspace.json",
       "extension": "json",
-      "bytes": 8535,
+      "bytes": 9016,
       "role": "obsidian_configuration",
       "ai_use": "excluded",
       "reason": "Lokale Konfiguration oder Plugin-Code"
@@ -858,6 +859,46 @@
       "reason": "Index, Audit oder Qualitätsbericht"
     },
     {
+      "path": "01_Index/Auditdaten/Import/20261214_ae_2lj_kislik_skript_s63_63.json",
+      "extension": "json",
+      "bytes": 982,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Import/20261214_deutsch_2lj_skript_s42_54.json",
+      "extension": "json",
+      "bytes": 9605,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Import/20261214_fu_it_2lj_abded_mitschriften_s8_33.json",
+      "extension": "json",
+      "bytes": 21685,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Import/20261214_fu_it_2lj_ott_osi_modell_s38_43.json",
+      "extension": "json",
+      "bytes": 4793,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
+      "path": "01_Index/Auditdaten/Import/20261214_pug_2lj_mitschrift_s20_26.json",
+      "extension": "json",
+      "bytes": 6151,
+      "role": "quality_or_navigation",
+      "ai_use": "navigation",
+      "reason": "Index, Audit oder Qualitätsbericht"
+    },
+    {
       "path": "01_Index/Auditdaten/PDF_Duplikatnachweis.json",
       "extension": "json",
       "bytes": 1438,
@@ -868,7 +909,7 @@
     {
       "path": "01_Index/Auditdaten/PDF_Fingerprints.json",
       "extension": "json",
-      "bytes": 2900817,
+      "bytes": 2915223,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -908,7 +949,7 @@
     {
       "path": "01_Index/BM25_Seitenindex.json",
       "extension": "json",
-      "bytes": 4408991,
+      "bytes": 4408992,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -959,7 +1000,7 @@
     {
       "path": "01_Index/KI_Quellenqualitaet.md",
       "extension": "md",
-      "bytes": 6832,
+      "bytes": 7365,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht",
@@ -993,7 +1034,7 @@
     {
       "path": "01_Index/PDF_Seitenaudit.json",
       "extension": "json",
-      "bytes": 1904000,
+      "bytes": 1954690,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -1001,7 +1042,7 @@
     {
       "path": "01_Index/PDF_Seitenaudit.md",
       "extension": "md",
-      "bytes": 11290,
+      "bytes": 11379,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht",
@@ -1011,7 +1052,7 @@
     {
       "path": "01_Index/PDF_Seitenaudit_Worklist.json",
       "extension": "json",
-      "bytes": 3027051,
+      "bytes": 3118308,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -1027,7 +1068,7 @@
     {
       "path": "01_Index/Quellenmatrix.md",
       "extension": "md",
-      "bytes": 43134,
+      "bytes": 43599,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht",
@@ -1045,7 +1086,7 @@
     {
       "path": "01_Index/Themenreferenzen_Visuell_Geprueft.json",
       "extension": "json",
-      "bytes": 718536,
+      "bytes": 740112,
       "role": "quality_or_navigation",
       "ai_use": "navigation",
       "reason": "Index, Audit oder Qualitätsbericht"
@@ -1242,7 +1283,7 @@
     {
       "path": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
       "extension": "md",
-      "bytes": 94411,
+      "bytes": 95285,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1435,7 +1476,7 @@
     {
       "path": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
       "extension": "md",
-      "bytes": 90532,
+      "bytes": 99922,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1496,7 +1537,7 @@
     {
       "path": "02_Faecher/ITT_IT_Technik/ITT_IT_Technik.md",
       "extension": "md",
-      "bytes": 18430,
+      "bytes": 18895,
       "role": "subject_index",
       "ai_use": "navigation",
       "reason": "Fachnavigation",
@@ -1517,7 +1558,7 @@
     {
       "path": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
       "extension": "md",
-      "bytes": 13320,
+      "bytes": 63731,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1527,7 +1568,7 @@
     {
       "path": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
       "extension": "md",
-      "bytes": 61203,
+      "bytes": 65321,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1738,7 +1779,7 @@
     {
       "path": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
       "extension": "md",
-      "bytes": 40756,
+      "bytes": 55259,
       "role": "source_note",
       "ai_use": "primary",
       "reason": "Aktive Quellnotiz mit extrahiertem Text und PDF-Seiten",
@@ -1864,7 +1905,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/Anwendungsentwicklung/Datenbankmodellierung und ER-Modell.md",
       "extension": "md",
-      "bytes": 2097,
+      "bytes": 2088,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -2227,7 +2268,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Geschäftsmail.md",
       "extension": "md",
-      "bytes": 1704,
+      "bytes": 1717,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -2678,7 +2719,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting.md",
       "extension": "md",
-      "bytes": 1676,
+      "bytes": 2030,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -2689,7 +2730,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen.md",
       "extension": "md",
-      "bytes": 3087,
+      "bytes": 3099,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -2700,7 +2741,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Kryptografie Hash und Signatur.md",
       "extension": "md",
-      "bytes": 2100,
+      "bytes": 2338,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -2744,7 +2785,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Netzwerktechnik und Netzplan.md",
       "extension": "md",
-      "bytes": 3105,
+      "bytes": 3362,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -2766,7 +2807,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/OSI-Schichtenmodell.md",
       "extension": "md",
-      "bytes": 2275,
+      "bytes": 2536,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -3096,7 +3137,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Grundgesetz Staatsprinzipien und Grundrechte.md",
       "extension": "md",
-      "bytes": 1871,
+      "bytes": 1888,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -3283,7 +3324,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Totalitäre Systeme und Diktatur.md",
       "extension": "md",
-      "bytes": 1777,
+      "bytes": 1800,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -3327,7 +3368,7 @@
     {
       "path": "03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Weimarer Verfassung und Grundgesetz.md",
       "extension": "md",
-      "bytes": 1794,
+      "bytes": 1807,
       "role": "curated_topic",
       "ai_use": "primary",
       "reason": "Visuell geprüfte Seiteneinordnung; fachlicher Beleg bleibt die Quellnotiz",
@@ -3439,6 +3480,31 @@
       "ai_use": "excluded",
       "reason": "Planungs- oder Prüfungsschicht ohne gleichwertige seitenweise Quellenprüfung",
       "typ": "ap1_bereich"
+    },
+    {
+      "path": "04_Pruefung/AP1/AP1_Lernplan.docx",
+      "extension": "docx",
+      "bytes": 71698,
+      "role": "unverified_exam_material",
+      "ai_use": "excluded",
+      "reason": "Planungs- oder Prüfungsschicht ohne gleichwertige seitenweise Quellenprüfung"
+    },
+    {
+      "path": "04_Pruefung/AP1/AP1_Lernplan_2027-02-24.docx",
+      "extension": "docx",
+      "bytes": 82716,
+      "role": "unverified_exam_material",
+      "ai_use": "excluded",
+      "reason": "Planungs- oder Prüfungsschicht ohne gleichwertige seitenweise Quellenprüfung"
+    },
+    {
+      "path": "04_Pruefung/AP1/AP1_Lernplan_2027-02-24.md",
+      "extension": "md",
+      "bytes": 349972,
+      "role": "unverified_exam_material",
+      "ai_use": "excluded",
+      "reason": "Planungs- oder Prüfungsschicht ohne gleichwertige seitenweise Quellenprüfung",
+      "typ": "lernplan"
     },
     {
       "path": "04_Pruefung/AP2/00_AP2_Ausbauplan.md",
@@ -5338,7 +5404,7 @@
     {
       "path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf",
       "extension": "pdf",
-      "bytes": 6341645,
+      "bytes": 6386383,
       "role": "original_pdf",
       "ai_use": "verify_only",
       "reason": "Originalbeleg; bei OCR, Zahlen und Layout visuell prüfen"
@@ -5434,7 +5500,7 @@
     {
       "path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
       "extension": "pdf",
-      "bytes": 4968119,
+      "bytes": 5180015,
       "role": "original_pdf",
       "ai_use": "verify_only",
       "reason": "Originalbeleg; bei OCR, Zahlen und Layout visuell prüfen"
@@ -5586,7 +5652,7 @@
     {
       "path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
       "extension": "pdf",
-      "bytes": 3930867,
+      "bytes": 14613324,
       "role": "original_pdf",
       "ai_use": "verify_only",
       "reason": "Originalbeleg; bei OCR, Zahlen und Layout visuell prüfen"
@@ -5594,7 +5660,7 @@
     {
       "path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
       "extension": "pdf",
-      "bytes": 30117554,
+      "bytes": 30152060,
       "role": "original_pdf",
       "ai_use": "verify_only",
       "reason": "Originalbeleg; bei OCR, Zahlen und Layout visuell prüfen"
@@ -5642,7 +5708,7 @@
     {
       "path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
       "extension": "pdf",
-      "bytes": 3950793,
+      "bytes": 8015026,
       "role": "original_pdf",
       "ai_use": "verify_only",
       "reason": "Originalbeleg; bei OCR, Zahlen und Layout visuell prüfen"

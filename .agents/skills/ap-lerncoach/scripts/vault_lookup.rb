@@ -20,6 +20,7 @@ AUDIT_PATH = ROOT.join("01_Index/PDF_Seitenaudit.json")
 EXAM_MAPPING_PATH = ROOT.join("01_Index/Pruefungskatalog_Mapping.json")
 CONFUSION_PAIRS_PATH = ROOT.join("01_Index/Verwechslungspaare.json")
 ALTKLAUSUREN_INDEX_PATH = ROOT.join("01_Index/Altklausuren_Index.json")
+SOLVED_TASKS_PATH = ROOT.join("Personal/Geloeste_Aufgaben.json")
 BM25_CACHE_PATH = ROOT.join("01_Index/BM25_Seitenindex.json")
 MAX_PAGE_CHARS_DEFAULT = 7000
 
@@ -1690,7 +1691,43 @@ class VaultLookup
     selected.each { |e| print_page_block(e, max_chars: max_chars) }
   end
 
-  def cmd_exams(query = nil, exam_filter: nil, compact: false, type_filter: nil, operator_filter: nil, limit: 20)
+  def load_solved_tasks
+    return {} unless SOLVED_TASKS_PATH.file?
+
+    data = JSON.parse(File.read(SOLVED_TASKS_PATH, encoding: "UTF-8"))
+    data.is_a?(Hash) && data["solved_tasks"].is_a?(Hash) ? data["solved_tasks"] : {}
+  rescue JSON::ParserError
+    {}
+  end
+
+  def save_solved_tasks(solved_map)
+    FileUtils.mkdir_p(SOLVED_TASKS_PATH.dirname)
+    payload = { "schema_version" => 1, "updated_on" => Time.now.strftime("%Y-%m-%d"), "solved_tasks" => solved_map }
+    File.write(SOLVED_TASKS_PATH, "#{JSON.pretty_generate(payload)}\n", encoding: "UTF-8")
+  end
+
+  def cmd_solve_task(task_query, unsolve: false)
+    tasks = Array(@altklausuren["tasks"])
+    raw = task_query.to_s.strip
+    abort "Bitte eine task_id angeben (z. B. AP1_2025_Herbst_3f)." if raw.empty?
+
+    task = tasks.find { |t| t["task_id"].to_s.downcase == raw.downcase }
+    abort "Keine Altklausur-Aufgabe für '#{raw}' gefunden. Prüfe `vault_lookup.rb exams`." unless task
+
+    tid = task["task_id"]
+    solved = load_solved_tasks
+    if unsolve
+      solved.delete(tid)
+      save_solved_tasks(solved)
+      puts "⬜ Markierung entfernt: `#{tid}` gilt wieder als **ungelöst**."
+    else
+      solved[tid] = { "solved_at" => Time.now.strftime("%Y-%m-%d") }
+      save_solved_tasks(solved)
+      puts "✅ Als gelöst markiert: `#{tid}` (#{task['pruefung']} #{task['termin']} #{task['jahr']} · Aufg. #{task['aufgabe']})."
+    end
+  end
+
+  def cmd_exams(query = nil, exam_filter: nil, compact: false, type_filter: nil, operator_filter: nil, limit: 20, include_solved: false, solved_only: false)
     exams = Array(@altklausuren["exams"])
     tasks = Array(@altklausuren["tasks"])
 
@@ -1717,7 +1754,21 @@ class VaultLookup
       ok_exam && ok_type && ok_op && ok_q
     end
 
+    solved = load_solved_tasks
+    hidden_solved_count = 0
+    filtered = if solved_only
+                 filtered.select { |t| solved.key?(t["task_id"]) }
+               elsif include_solved
+                 filtered
+               else
+                 before = filtered.length
+                 res = filtered.reject { |t| solved.key?(t["task_id"]) }
+                 hidden_solved_count = before - res.length
+                 res
+               end
+
     puts "# Importierte IHK-Altklausuren (#{exams.length} Prüfungen · #{filtered.length} passende Aufgaben von #{tasks.length})"
+    puts "> ℹ️ #{hidden_solved_count} bereits gelöste Aufgabe(n) ausgeblendet (zum Wiederholen: `--solved-only` oder `--include-solved`)." if hidden_solved_count.positive?
     unless compact
       exams.each do |ex|
         next unless exam_matches?(ex["pruefung"], exam_filter)
@@ -2119,7 +2170,9 @@ opts = {
   max_chars: MAX_PAGE_CHARS_DEFAULT,
   out: nil,
   width: 1500,
-  crop: nil
+  crop: nil,
+  include_solved: false,
+  solved_only: false
 }
 
 parser = OptionParser.new do |o|
@@ -2143,10 +2196,12 @@ parser = OptionParser.new do |o|
   o.on("--max-chars N", Integer) { |v| opts[:max_chars] = v }
   o.on("--out DIR") { |v| opts[:out] = v }
   o.on("--width N", Integer) { |v| opts[:width] = v }
+  o.on("--include-solved") { opts[:include_solved] = true }
+  o.on("--solved-only") { opts[:solved_only] = true }
 end
 parser.parse!(ARGV)
 
-exam_only_cmds = %w[exams altklausuren exam-task exam_task render-exam render_exam]
+exam_only_cmds = %w[exams altklausuren exam-task exam_task render-exam render_exam solve-task unsolve-task]
 lookup = VaultLookup.new(mode: exam_only_cmds.include?(cmd) ? :exam_only : :full)
 
 case cmd
@@ -2166,8 +2221,14 @@ when "exams", "altklausuren"
     compact: opts[:compact],
     type_filter: opts[:type],
     operator_filter: opts[:operator],
-    limit: opts[:limit] || 20
+    limit: opts[:limit] || 20,
+    include_solved: opts[:include_solved],
+    solved_only: opts[:solved_only]
   )
+when "solve-task"
+  lookup.cmd_solve_task(ARGV.join(" "), unsolve: false)
+when "unsolve-task"
+  lookup.cmd_solve_task(ARGV.join(" "), unsolve: true)
 when "exam-task", "exam_task"
   lookup.cmd_exam_task(ARGV.join(" "), no_solution: opts[:no_solution])
 when "render-exam", "render_exam"

@@ -2,8 +2,8 @@
 id: vault.audit.pdf-seiten
 typ: visueller_pdf_seitenaudit
 status: vollständig
-stand: 2026-11-29
-reviewed_on: 2026-11-29
+stand: 2026-12-14
+reviewed_on: 2026-12-14
 ki_prioritaet: 1
 tags:
   - ki_quelle
@@ -13,7 +13,7 @@ tags:
 
 # Visueller PDF-Seitenaudit
 
-Alle **53 aktiven nichtprivaten PDFs mit 1410 Seiten** wurden vollständig visuell geprüft. Zusätzlich wurden **0 inaktive PDFs mit 0 Seiten** vollständig gerendert und als pixelidentische Dubletten aktiver PDFs bestätigt. Damit sind **53 nichtprivate PDFs und 1410 Seiten** abgedeckt.
+Alle **53 aktiven nichtprivaten PDFs mit 1453 Seiten** wurden vollständig visuell geprüft. Zusätzlich wurden **0 inaktive PDFs mit 0 Seiten** vollständig gerendert und als pixelidentische Dubletten aktiver PDFs bestätigt. Damit sind **53 nichtprivate PDFs und 1453 Seiten** abgedeckt.
 
 > [!privacy] Bewusst ausgeschlossen
 > Die private Noten-PDF unter `98_Archiv_nicht_lernen/Privat_Noten_nicht_fuer_KI/` wurde nicht geöffnet, gerendert, gehasht oder inhaltlich gelesen.
@@ -24,10 +24,10 @@ Jede Seite wurde über vollständig gerenderte Kontaktbögen oder Einzelseiten b
 
 ## Gesamtbefund vor der Korrektur
 
-- Textabgleich: `missing` 28, `ocr_error` 22, `ok` 945, `partial` 415
-- Themen-/Modulmapping: `correct` 86, `excluded` 23, `missing` 306, `mixed` 413, `ok` 346, `overbroad` 229, `verified` 7
-- Inhaltstypen: `aufgabe` 245, `beispiel` 130, `formular` 17, `fragment` 55, `index` 34, `leer` 19, `loesung` 324, `theorie` 586
-- Prüfsicherheit: `high` 1376, `medium` 34
+- Textabgleich: `missing` 30, `ocr_error` 22, `ok` 954, `partial` 447
+- Themen-/Modulmapping: `correct` 86, `excluded` 30, `mapped` 43, `missing` 306, `mixed` 413, `ok` 339, `overbroad` 229, `verified` 7
+- Inhaltstypen: `aufgabe` 244, `beispiel` 130, `formular` 17, `fragment` 55, `index` 36, `leer` 24, `loesung` 351, `theorie` 596
+- Prüfsicherheit: `high` 1419, `medium` 34
 
 ## Abdeckung nach Quelle
 
@@ -38,7 +38,7 @@ Jede Seite wurde über vollständig gerenderte Kontaktbögen oder Einzelseiten b
 | [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Jac_Mitschrift|AE_2LJ_Jac_Mitschrift]] | AE_Anwendungsentwicklung | 20 | `partial` 20 | `ok` 20 |
 | [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_LF1_Wiederholung|AE_2LJ_Kislik_LF1_Wiederholung]] | AE_Anwendungsentwicklung | 1 | `ok` 1 | `missing` 1 |
 | [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Mitschrift|AE_2LJ_Kislik_Mitschrift]] | AE_Anwendungsentwicklung | 45 | `ok` 39, `partial` 6 | `missing` 40, `ok` 5 |
-| [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript|AE_2LJ_Kislik_Skript]] | AE_Anwendungsentwicklung | 63 | `ok` 53, `partial` 10 | `missing` 55, `ok` 8 |
+| [[02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript|AE_2LJ_Kislik_Skript]] | AE_Anwendungsentwicklung | 63 | `ok` 52, `partial` 11 | `mapped` 1, `missing` 55, `ok` 7 |
 | [[02_Faecher/AE_Anwendungsentwicklung/Quellen/JAVA_Java_Basics|JAVA_Java_Basics]] | AE_Anwendungsentwicklung | 4 | `missing` 1, `ok` 2, `partial` 1 | `correct` 1, `missing` 1, `mixed` 2 |
 | [[02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_02_Unternehmenswiki_4_Block|Stol_02_Unternehmenswiki_4_Block]] | AE_Anwendungsentwicklung | 48 | `ok` 48 | `mixed` 47, `overbroad` 1 |
 | [[02_Faecher/AE_Anwendungsentwicklung/Quellen/Stol_02_Unternehmenswiki_5_Block|Stol_02_Unternehmenswiki_5_Block]] | AE_Anwendungsentwicklung | 56 | `ok` 56 | `mixed` 55, `overbroad` 1 |
@@ -54,14 +54,14 @@ Jede Seite wurde über vollständig gerenderte Kontaktbögen oder Einzelseiten b
 | [[02_Faecher/BGWP_Betriebswirtschaft/Quellen/Bgwp_schredl|Bgwp_schredl]] | BGWP_Betriebswirtschaft | 45 | `ok` 44, `partial` 1 | `mixed` 6, `ok` 3, `overbroad` 36 |
 | [[02_Faecher/BGWP_Betriebswirtschaft/Quellen/ZusammenfassungBGWP|ZusammenfassungBGWP]] | BGWP_Betriebswirtschaft | 7 | `missing` 1, `partial` 6 | `mixed` 3, `overbroad` 4 |
 | [[02_Faecher/Deutsch/Quellen/Deutsch|Deutsch]] | Deutsch | 46 | `ok` 46 | `mixed` 30, `overbroad` 16 |
-| [[02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript|Deutsch_2LJ_Skript]] | Deutsch | 44 | `ok` 31, `partial` 13 | `excluded` 3, `missing` 34, `ok` 7 |
+| [[02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript|Deutsch_2LJ_Skript]] | Deutsch | 54 | `ok` 41, `partial` 13 | `excluded` 8, `mapped` 5, `missing` 34, `ok` 7 |
 | [[02_Faecher/Deutsch/Quellen/Regelsammlung|Regelsammlung]] | Deutsch | 10 | `ok` 10 | `mixed` 7, `overbroad` 3 |
 | [[02_Faecher/Deutsch/Quellen/Station_1|Station_1]] | Deutsch | 2 | `ok` 2 | `overbroad` 2 |
 | [[02_Faecher/Englisch/Quellen/Englisch|Englisch]] | Englisch | 49 | `missing` 1, `ok` 47, `partial` 1 | `mixed` 45, `overbroad` 4 |
 | [[02_Faecher/Englisch/Quellen/Englisch_2LJ_Conditionals|Englisch_2LJ_Conditionals]] | Englisch | 20 | `missing` 1, `ok` 16, `partial` 3 | `missing` 14, `ok` 6 |
 | [[02_Faecher/ITT_IT_Technik/Quellen/Begriffe_Computerwelt_Gitterratsel|Begriffe_Computerwelt_Gitterratsel]] | ITT_IT_Technik | 1 | `partial` 1 | `correct` 1 |
-| [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|FU_IT_2LJ_Abded_Mitschriften]] | ITT_IT_Technik | 7 | `missing` 2, `partial` 5 | `missing` 4, `ok` 3 |
-| [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell|FU_IT_2LJ_Ott_OSI_Modell]] | ITT_IT_Technik | 43 | `ok` 20, `partial` 23 | `excluded` 4, `missing` 29, `ok` 10 |
+| [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|FU_IT_2LJ_Abded_Mitschriften]] | ITT_IT_Technik | 33 | `missing` 4, `partial` 29 | `excluded` 2, `mapped` 24, `missing` 4, `ok` 3 |
+| [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell|FU_IT_2LJ_Ott_OSI_Modell]] | ITT_IT_Technik | 43 | `ok` 20, `partial` 23 | `excluded` 4, `mapped` 6, `missing` 29, `ok` 4 |
 | [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Zielske_IPv4_Wiederholung|FU_IT_2LJ_Zielske_IPv4_Wiederholung]] | ITT_IT_Technik | 14 | `ok` 6, `partial` 8 | `missing` 13, `ok` 1 |
 | [[02_Faecher/ITT_IT_Technik/Quellen/Grundausbildung_IT|Grundausbildung_IT]] | ITT_IT_Technik | 16 | `missing` 2, `partial` 14 | `correct` 14, `excluded` 2 |
 | [[02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Aufgabe_1|IT_Sicherheit_Aufgabe_1]] | ITT_IT_Technik | 4 | `ok` 3, `partial` 1 | `mixed` 4 |
@@ -81,7 +81,7 @@ Jede Seite wurde über vollständig gerenderte Kontaktbögen oder Einzelseiten b
 | [[02_Faecher/ITT_IT_Technik/Quellen/Stol_Aufgabenblatt_mogliche_Losung|Stol_Aufgabenblatt_mogliche_Losung]] | ITT_IT_Technik | 4 | `ok` 3, `partial` 1 | `mixed` 2, `overbroad` 2 |
 | [[02_Faecher/ITT_IT_Technik/Quellen/Stol_Skript|Stol_Skript]] | ITT_IT_Technik | 54 | `ok` 38, `partial` 16 | `missing` 18, `ok` 1, `overbroad` 35 |
 | [[02_Faecher/ITT_IT_Technik/Quellen/Stol_Zusammenfassung_260120_080521|Stol_Zusammenfassung_260120_080521]] | ITT_IT_Technik | 4 | `partial` 4 | `mixed` 4 |
-| [[02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift|PuG_2LJ_Mitschrift]] | PuG_Politik_und_Gesellschaft | 19 | `ok` 7, `partial` 12 | `ok` 19 |
+| [[02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift|PuG_2LJ_Mitschrift]] | PuG_Politik_und_Gesellschaft | 26 | `ok` 7, `partial` 19 | `mapped` 7, `ok` 19 |
 | [[02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/Pug|Pug]] | PuG_Politik_und_Gesellschaft | 51 | `missing` 1, `ok` 31, `partial` 19 | `correct` 1, `mixed` 1, `ok` 16, `overbroad` 33 |
 | [[02_Faecher/Religion/Quellen/Ethik_2LJ_Skript_Gewissen|Ethik_2LJ_Skript_Gewissen]] | Religion | 14 | `missing` 2, `ok` 5, `partial` 7 | `excluded` 2, `ok` 6, `verified` 6 |
 | [[02_Faecher/Religion/Quellen/Reli_Notizen|Reli_Notizen]] | Religion | 7 | `missing` 1, `ocr_error` 5, `partial` 1 | `mixed` 2, `ok` 5 |
@@ -90,9 +90,9 @@ Jede Seite wurde über vollständig gerenderte Kontaktbögen oder Einzelseiten b
 ## Kanonische Schicht nach der Korrektur
 
 - **141 visuell geprüfte Themen**
-- **1143 direkte Evidenzseiten**
-- **11 nur unterstützende Fragmentseiten**
-- **256 ausgeschlossene aktive Seiten**
+- **1178 direkte Evidenzseiten**
+- **12 nur unterstützende Fragmentseiten**
+- **263 ausgeschlossene aktive Seiten**
 - **296 alte Lernordner-Referenzen vollständig ersetzt**
 
 Die korrigierte Zuordnung steht in [[03_Themen/00_Kuratierte_Themen|Visuell geprüfte Themen]], [[01_Index/KI_Quellenqualitaet|KI-Quellenqualität]] und [Themenreferenzen_Visuell_Geprueft.json](<Themenreferenzen_Visuell_Geprueft.json>). Die Tabelle oben bleibt als dokumentierter Ausgangsbefund **vor** der Korrektur erhalten.

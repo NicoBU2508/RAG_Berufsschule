@@ -5,11 +5,12 @@ kategorie: IT_Technik_und_Sicherheit
 pruefung: AP1/AP2
 thema_quelle: 03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung
   und Subnetting.md
-stand_karten: '2026-11-29'
-stand_quelle: '2026-11-29'
-quellseiten_anzahl: 6
-quellseiten_hash: 18b643a072a4
+stand_karten: '2026-12-14'
+stand_quelle: '2026-12-14'
+quellseiten_anzahl: 7
+quellseiten_hash: 4bfc26a24b83
 quellseiten:
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=29
 - 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=38
 - 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=39
 - 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=40
@@ -25,7 +26,7 @@ tags:
 # 🗂️ Karteikarten: IPv6-Adressierung und Subnetting
 
 > [!tip] Quellenbasis
-> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting|IPv6-Adressierung und Subnetting]] (**6 visuell geprüfte Seiten**).
+> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting|IPv6-Adressierung und Subnetting]] (**7 visuell geprüfte Seiten**).
 
 ---
 
@@ -74,3 +75,11 @@ Zwischen `/32` und `/48` liegen **`48 - 32 = 16` Subnetz-Bits**. Damit lassen si
 ?
 Von `/56` bis `/64` stehen **8 Subnetz-Bits** zur Verfügung (`2^8 = 256` `/64`-Netze). Das 1. Netz ist `2000:1234:5678:100::/64`, das **2. Netz** lautet **`2000:1234:5678:101::/64`** (1. Host: `...::1`, letzter Host: `...::ffff:ffff:ffff:ffff`).
 *Quelle: ITT IT-Technik (2. LJ) · [Einf Funktsw OSI 23-3.pdf · S. 42](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=42>) (von 43) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell|Quellnotiz]]*
+
+---
+
+<!-- card-id: ipv6-adressierung-und-subnetting-07 | typ: definition | pruefung: AP1/AP2 -->
+**Warum benötigt IPv6 für die grundlegende IP-Konfiguration häufig keinen DHCP-Server, und welches Verfahren übernimmt diese Aufgabe?**
+?
+IPv6 nutzt **SLAAC** (*Stateless Address Autoconfiguration*): Damit konfiguriert sich ein IPv6-Host anhand der Router-Informationen vollautomatisch selbst und bezieht die notwendige IP-Konfiguration ohne klassischen DHCP-Dienst.
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 29](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=29>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*

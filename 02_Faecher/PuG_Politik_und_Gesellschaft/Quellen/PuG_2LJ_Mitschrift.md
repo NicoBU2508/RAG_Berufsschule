@@ -3,7 +3,7 @@ typ: quelle
 fach: "PuG_Politik_und_Gesellschaft"
 fach_anzeige: "PuG Politik und Gesellschaft"
 original_pfad: "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf"
-seiten: 19
+seiten: 26
 pruefung: "AP1, WiSo"
 cssclasses:
   - lernquelle
@@ -12,29 +12,29 @@ tags:
   - quelle
   - pug_politik_und_gesellschaft
 seitenaudit: "visuell_vollstaendig"
-seitenaudit_datum: "2026-11-26"
+seitenaudit_datum: "2026-12-14"
 kanonische_referenzen: true
 kanonische_themen: 3
-seiten_mit_kanonischem_thema: 19
+seiten_mit_kanonischem_thema: 26
 lernstatus: "aktiv"
-textstatus: "gemischt: visuell geprüft (ok=5, ocr_verified=14)"
-textzeichen: 27186
+textstatus: "gemischt: visuell geprüft (ok=5, ocr_verified=21)"
+textzeichen: 36948
 ---
 # 📄 PUG Mitschrift
 > [!quelle] Quellenstatus
 > - **Fach:** [[02_Faecher/PuG_Politik_und_Gesellschaft/PuG_Politik_und_Gesellschaft|PuG Politik und Gesellschaft]]
 > - **Original-PDF:** [PUG_Mitschrift.pdf](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf>)
-> - **Seiten:** 19
-> - **KI-Lesbarkeit:** gemischt: visuell geprüft (ok=5, ocr_verified=14)
+> - **Seiten:** 26
+> - **KI-Lesbarkeit:** gemischt: visuell geprüft (ok=5, ocr_verified=21)
 > - **Aktive Lernquelle:** ja
 
 ## 🎯 Geprüfte und sinnvolle Referenzen
 
 | Thema | Prüfung | Seiten | Warum die Referenz sinnvoll ist |
 |---|---|---:|---|
-| [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Grundgesetz Staatsprinzipien und Grundrechte\|Grundgesetz Staatsprinzipien und Grundrechte]] | Prüfungsrahmen der Quelle | 1–10, 12–13, 15–16, 19 | Visuell bestätigt auf 15 Seite(n); bei 12 Seite(n) OCR/Original für exakte Zitate prüfen. |
-| [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Totalitäre Systeme und Diktatur\|Totalitäre Systeme und Diktatur]] | Prüfungsrahmen der Quelle | 14–19 | Visuell bestätigt auf 6 Seite(n); bei 4 Seite(n) OCR/Original für exakte Zitate prüfen. |
-| [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Weimarer Verfassung und Grundgesetz\|Weimarer Verfassung und Grundgesetz]] | Prüfungsrahmen der Quelle | 9, 11–14 | Visuell bestätigt auf 5 Seite(n); bei 4 Seite(n) OCR/Original für exakte Zitate prüfen. |
+| [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Grundgesetz Staatsprinzipien und Grundrechte\|Grundgesetz Staatsprinzipien und Grundrechte]] | Prüfungsrahmen der Quelle | 1–10, 12–13, 15–16, 19, 21, 23, 25–26 | Visuell bestätigt auf 19 Seite(n); bei 16 Seite(n) OCR/Original für exakte Zitate prüfen. |
+| [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Totalitäre Systeme und Diktatur\|Totalitäre Systeme und Diktatur]] | Prüfungsrahmen der Quelle | 14–19, 22–24, 26 | Visuell bestätigt auf 10 Seite(n); bei 8 Seite(n) OCR/Original für exakte Zitate prüfen. |
+| [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Weimarer Verfassung und Grundgesetz\|Weimarer Verfassung und Grundgesetz]] | Prüfungsrahmen der Quelle | 9, 11–14, 20–22, 25 | Visuell bestätigt auf 9 Seite(n); bei 8 Seite(n) OCR/Original für exakte Zitate prüfen. |
 
 ## 🧠 Lernstruktur
 
@@ -790,4 +790,275 @@ Handschriftliche Lösung zu Aufgabe 1 (Gründe für die Flucht aus der DDR unter
 - keine freien Wahlen
 - durfte nicht frei Reisen
 - keine freie Berufswahl
+```
+
+### Seite 20
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [PUG_Mitschrift.pdf Seite 20](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=20>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=20]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=20]]
+
+> [!ocr] Visuell transkribiert
+> Bildbasierte Lernzusammenfassung (PUG 11.1, Seite 1 von 6) inkl. Verfassungsschema der Weimarer Republik aus Sichtprüfung vollständig transkribiert.
+
+#### Verifizierte Transkription aus Sichtprüfung für Suche und KI
+
+```text
+PUG 11.1 | Staatsziele und Staatsordnung – Grundgesetz vs. Weimarer Verfassung & totalitäre Systeme
+
+Das Grundgesetz und die Weimarer Reichsverfassung (WRV) im Vergleich
+Grundprinzip: Die WRV ersetzte das monarchische Prinzip durch die Volkssouveränität und bereitete den Weg Deutschlands zur Demokratie.
+
+Entstehung der Weimarer Verfassung:
+- Annahme & Inkrafttreten: Am 31. Juli 1919 von der Nationalversammlung in Weimar angenommen (wegen Unruhen und Straßenkämpfen in Berlin -> Name „Weimarer Republik“); trat am 11. August 1919 in Kraft.
+- Vorgeschichte: Schwere Folgen des Ersten Weltkriegs -> Auflehnung der Bevölkerung gegen die kaiserliche Regierung -> Machtübergabe ans Volk und Verankerung einer parlamentarischen Demokratie.
+
+Verfassungsschema der Weimarer Republik:
+- Wahlberechtigte Bevölkerung:
+  - direkte Wahl auf 7 Jahre -> Reichspräsident
+  - Wahl auf 4 Jahre (Verhältniswahlrecht) -> Reichstag (1919: 421 Abgeordnete, 1933: 647 Abgeordnete)
+  - Volksentscheid -> Gesetzgebung (§§)
+- Reichspräsident (farblich markiert):
+  - Ernennung und Entlassung des Reichskanzlers (und der Reichsminister)
+  - Ernennung des Reichsgerichts
+  - völkerrechtliche Vertretung & Oberbefehl über die Reichswehr
+  - Notverordnungsrecht nach Art. 48 WV
+  - Auflösung des Reichstags
+- Reichskanzler & Reichsminister:
+  - Verantwortlichkeit des Kanzlers und der Minister gegenüber dem Reichstag; braucht Vertrauen des Reichstags
+  - Gesetzentwürfe in die Gesetzgebung
+- Reichstag: Verabschiedung von Gesetzentwürfen
+- Reichsrat (55 Stimmen der 18 Länder, 22 davon Preußen, 1920):
+  - Einspruch gegen Gesetzgebung; Vorschlag für Reichsgericht
+
+(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 1 of 6)
+```
+
+### Seite 21
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [PUG_Mitschrift.pdf Seite 21](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=21>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=21]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=21]]
+
+> [!ocr] Visuell transkribiert
+> Bildbasierte Lernzusammenfassung (PUG 11.1, Seite 3 von 6) zu demokratischen Neuerungen und Schwächen der WRV aus Sichtprüfung vollständig transkribiert.
+
+#### Verifizierte Transkription aus Sichtprüfung für Suche und KI
+
+```text
+Wichtige demokratische Neuerungen der WRV (vs. BRD)
+
+1. Verhältniswahlrecht:
+Erstmals allgemeines Verhältniswahlrecht für Männer und Frauen; Frauen erstmals wahlberechtigt sowie staatsbürgerlich und familienrechtlich gleichgestellt.
+- Wahlrecht in der BRD: Wahlgrundsatz „allgemein“
+
+2. Volksbegehren:
+Volksbegehren und Volksentscheide als zentrale Elemente -> Das Volk hatte erstmals direkten Einfluss und konnte Gesetze vorschlagen.
+- Volksbegehren in der BRD: nur auf Landes- und kommunaler Ebene
+
+3. Parlament der Weimarer Verfassung (Reichstag):
+Auf vier Jahre gewähltes zentrales Organ der gesetzgebenden Gewalt (Gesetzgebung inkl. Haushaltsbewilligung); Abwahl von Regierungsmitgliedern durch Misstrauensvotum möglich.
+- Parlament in der BRD: Bundestag
+
+4. Wahl des Reichspräsidenten:
+Erstmals direkt durch das Volk gewählt (7 Jahre). Staatsoberhaupt, Oberbefehlshaber der Reichswehr, ernennt/entlässt den Reichskanzler, kann den Reichstag auflösen und per Notverordnung (Art. 48 WRV) ohne das Parlament regieren.
+- Der Bundespräsident (BRD): Staatsoberhaupt der BRD, repräsentative Aufgaben (z. B. Staatsbesuche), Prüfung und Bestätigung aller Gesetze
+
+Schwächen der Weimarer Verfassung ...
+
+Fehlende Sperrklausel:
+Keine Prozenthürde für Kleinparteien -> viele kleine Parteien im Reichstag -> Zersplitterung und ständig wechselnde, instabile Koalitionen und Regierungen.
+- Sperrklausel in der BRD: 5-%-Hürde
+
+Verfassungsschutz:
+Die WRV bot keinen Schutzmechanismus gegen Parteien, die offen gegen die Demokratie hetzten (z. B. KPD, NSDAP unter Adolf Hitler).
+- Verfassungsschutz im GG: Art. 21 Abs. 2 GG (Parteienverbot)
+
+(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 3 of 6)
+```
+
+### Seite 22
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [PUG_Mitschrift.pdf Seite 22](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=22>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=22]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=22]]
+
+> [!ocr] Visuell transkribiert
+> Bildbasierte Lernzusammenfassung (PUG 11.1, Seite 4 von 6) zu Reichspräsident, Grundrechten und der Machtergreifung Adolf Hitlers aus Sichtprüfung vollständig transkribiert.
+
+#### Verifizierte Transkription aus Sichtprüfung für Suche und KI
+
+```text
+Schwächen der Weimarer Verfassung (Fortsetzung):
+
+Reichspräsident:
+Starke Stellung des Reichspräsidenten (de facto „Ersatzkaiser“) -> Risiko diktatorischer Alleinregierung durch Art. 48 (Notverordnungen) und Art. 25 (Auflösung des Reichstags).
+
+Grundrechte:
+Keine Einklagbarkeit der Grundrechte vorgesehen -> fehlender Schutz vor staatlicher Willkür.
+- Schutz der Grundrechte im GG: Art. 79 GG (Ewigkeitsklausel)
+
+... und ihre Folgen: Die Machtergreifung Adolf Hitlers
+- 30. Januar 1933: Adolf Hitler wird zum Reichskanzler ernannt.
+- 01. Februar 1933: Notverordnung: Auflösung des Parlaments durch Reichspräsident Paul von Hindenburg -> Neuwahlen.
+- 04. Februar 1933: Einschränkung von Presse- und Versammlungsfreiheit; Schikane gegen Gegner der NSDAP.
+- 28. Februar 1933: Reichstagsbrandverordnung: Grundrechte werden außer Kraft gesetzt. Propaganda: „Nur Hitler kann Deutschland schützen“.
+- Ermächtigungsgesetz: Regierung kann ohne Parlament Gesetze erlassen -> Beginn der Diktatur Hitlers; Länderparlamente werden aufgelöst.
+- Ab April 1933: Verhaftung (politischer) Gegner in KZs.
+- Verbot anderer Parteien: Einparteienstaat: Verbot aller anderen Parteien sowie Verbot von Partei-Neugründungen.
+
+Video-Hinweis aus der Mitschrift: „Errichtung der NS-Diktatur | Nationalsozialismus | musstewissen Geschichte“
+
+(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 4 of 6)
+```
+
+### Seite 23
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [PUG_Mitschrift.pdf Seite 23](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=23>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=23]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=23]]
+
+> [!ocr] Visuell transkribiert
+> Bildbasierte Lernzusammenfassung (PUG 11.1, Seite 5 von 6) zum Vergleich Demokratie vs. NS-Diktatur und Fakten zur DDR aus Sichtprüfung vollständig transkribiert.
+
+#### Verifizierte Transkription aus Sichtprüfung für Suche und KI
+
+```text
+Totalitäre Systeme – die Diktatur am Beispiel des NS-Dritten Reichs (1933–1945)
+
+Vergleich Demokratie (Grundgesetz) vs. Diktatur (Drittes Reich):
+- Demokratie (Grundgesetz):
+  - Art. 1: Schutz der Menschenwürde
+  - Art. 2: Freiheit der Person
+  - Art. 3: Gleichheit vor dem Gesetz
+  - Art. 4: Glaubens- & Gewissensfreiheit
+  - Art. 5: Freie Meinungsäußerung
+  - Art. 9: Vereinigungsfreiheit
+  - Machterwerb und Herrschaftsausübung: Freie Wahlen, Volkssouveränität, Gewaltenteilung
+- Diktatur (Drittes Reich):
+  - Ausgrenzung & Verfolgung von Juden, politischen Gegnern usw.
+  - Kennzeichnungspflicht für Juden
+  - Bestrafung bei Meinungsäußerung gegen das Regime
+  - Euthanasie: Ermordung kranker und behinderter Menschen
+  - Eigenes Reichsministerium für Propaganda
+  - Unmenschliche Lebens- & Arbeitsbedingungen in KZs (Vernichtungs- und/oder Arbeitslager)
+  - Machterwerb und Herrschaftsausübung: Seit 1933 keine regelmäßigen, geheimen und unabhängigen Wahlen; eine Person (= Diktator) hat uneingeschränkte Macht -> „Führer“ Adolf Hitler
+
+Möchtest Du tauschen? – Jugend in der DDR
+1. Fakten zur DDR (Deutsche Demokratische Republik):
+- Grunddaten & Ideologie:
+  - Entstehung: 1949 aus der sowjetischen Besatzungszone
+  - Herrschende Partei: SED
+  - Ideologie: Kommunismus / Sozialismus
+- Zahlen & historische Eckdaten:
+  - Einwohner (Mio.): 1949: 18,8 | 1961: 17,1 | 1989: 16,4
+  - Volksaufstand: 17. Juni 1953 | Mauerbau: 13.08.1961
+  - Flucht: ca. 3,8 Mio. Geflüchtete; mind. 140 „Mauertote“
+- Politisches System: Formal sozialistische Volksdemokratie, de facto lag die politische Macht bei der SED. Andere Parteien waren in der Nationalen Front eingebunden -> pluralistisches System nur auf dem Papier. Gewaltenteilung gab es nicht (Volkskammer, Ministerrat, Staatsrat eng mit SED verbunden) -> Parteidiktatur.
+
+(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 5 of 6)
+```
+
+### Seite 24
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [PUG_Mitschrift.pdf Seite 24](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=24>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=24]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=24]]
+
+> [!ocr] Visuell transkribiert
+> Bildbasierte Lernzusammenfassung (PUG 11.1, Seite 6 von 6) zu Michael Gartenschläger, Fluchtversuchen aus der DDR und Fluchtgründen aus Sichtprüfung vollständig transkribiert.
+
+#### Verifizierte Transkription aus Sichtprüfung für Suche und KI
+
+```text
+2. Das kurze Leben des Michael Gartenschläger:
+- a) Alter bei ersten Problemen mit dem DDR-Staat: 17 Jahre.
+- b) Auslösendes Hobby: Rock'n'Roll („westliche“ Musik).
+- c) Bedeutung des 14.08.1961: Einreiseverbot nach Westberlin; sein Rock'n'Roll-Club wurde vom Kulturministerium verboten.
+- d) Protestaktion (mit Freunden): Politische Parolen verbreitet und Brandstiftung an einer Scheune.
+- e) Gerichtsurteil: Lebenslanges Zuchthaus.
+
+3. Fluchtversuche aus der DDR – Mut, Verzweiflung und Freiheit:
+1. Ballonflucht (1979) | Familien Strelzyk und Wetzel | Nähten heimlich einen Heißluftballon aus über 1.200 m² Stoff. | Nach einem Fehlversuch gelang am 16.09.1979 die Flucht nach Bayern.
+2. Peter Fechter (1962) | 18-jähriger Maurer | Wollte mit einem Freund über die Berliner Mauer fliehen. | Von Grenzsoldaten angeschossen, verblutete ohne Hilfe im Todesstreifen -> weltweite Empörung über Brutalität des Grenzregimes.
+3. Wolfgang Engels (1963) | Soldat der Nationalen Volksarmee (NVA) | Entwendete einen Schützenpanzer und rammte die Berliner Mauer. | Angeschossen, aber mit Hilfe von West-Berlinern gerettet.
+4. Peter Döbler (1971) | Leistungsschwimmer | Schwamm über 45 km durch die Ostsee nach Schleswig-Holstein. | Erreichte nach über 20 Stunden erschöpft die BRD.
+5. Michael Gartenschläger (1976) | Ehemaliger DDR-Häftling | Kehrte nach Freilassung heimlich an die Grenze zurück und baute zwei Selbstschussanlagen (SM-70) ab, um deren Existenz zu beweisen. | 1976 bei weiterem Versuch von einem Stasi-Spezialkommando erschossen. Besonderheit: Wollte nicht fliehen, sondern die Welt informieren.
+
+Grenzsicherung & Risiko (1949–1989): Die Flucht aus der DDR in die BRD war lebensgefährlich: Die Grenze war mit Zäunen, Minen, Wachtürmen, Grenzsoldaten und später Selbstschussanlagen (SM-70) gesichert. Viele Menschen wurden bei Fluchtversuchen verletzt oder getötet.
+
+Fluchtgründe – Warum riskierten Menschen ihr Leben? (Aufgabe 1):
+- Hoffnung auf ein besseres / selbstbestimmtes Leben
+- Überwachung durch die Stasi und politische Verfolgung
+- Keine Meinungsfreiheit
+- Keine freien Wahlen
+- Reiseverbote (man durfte nicht frei reisen)
+- Keine freie Berufswahl
+
+(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 6 of 6)
+```
+
+### Seite 25
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [PUG_Mitschrift.pdf Seite 25](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=25>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=25]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=25]]
+
+> [!ocr] Visuell transkribiert
+> Handschriftlich ausgefülltes Verlaufsdiagramm „Der Weg zum Grundgesetz“ (PUG 11.1) aus Sichtprüfung vollständig transkribiert.
+
+#### Verifizierte Transkription aus Sichtprüfung für Suche und KI
+
+```text
+PUG 11.1 | Staatsziele und Staatsordnung – Geschichte des GG
+
+Der Weg zum Grundgesetz (handschriftlich ausgefülltes Ablaufschema):
+1. Stunde Null (Mai 1945)
+2. Aufteilung Deutschlands in 4 Besatzungszonen
+3. Vermehrt Konflikte zwischen Ost und West -> Berlinblockade (in Handschrift: „Berlinblokade“)
+4. 1. Juli 1948: Auftrag: Entwurf einer demokratischen Verfassung
+5. Entwurf des GG durch den Parlamentarischen Rat (in Handschrift: „Parlamentarischer Rat“) in Bonn
+   - Mitglieder: 65
+   - Vorsitz: Adenauer
+6. 24. Mai 1949: Inkrafttreten des Grundgesetzes
+```
+
+### Seite 26
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [PUG_Mitschrift.pdf Seite 26](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=26>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=26]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=26]]
+
+> [!ocr] Visuell transkribiert
+> Foto einer Folie/Beamer-Projektion zu den Begriffen Radikal, Radikalismus, Extrem und Extremistisch aus Sichtprüfung vollständig transkribiert.
+
+#### Verifizierte Transkription aus Sichtprüfung für Suche und KI
+
+```text
+Abgrenzung politischer Begriffe (Tafel-/Beamer-Foto):
+- Radikal: mit Rücksichtslosigkeit und Härte vorgehend
+- Radikalismus: eine politische Einstellung, die grundlegende Veränderungen an einer herrschenden Gesellschaftsordnung anstrebt
+- Extrem: bis an die äußerste Grenze gehend
+- Extremistisch: fundamentale Ablehnung des demokratischen Verfassungsstaates
 ```

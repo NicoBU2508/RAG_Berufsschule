@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "audit_date": "2026-11-29",
+  "audit_date": "2026-12-14",
   "basis": "01_Index/PDF_Seitenaudit.json",
   "privacy": "Der private Notenbereich wurde nicht gelesen. Personenbilder in aktiven Quellen wurden aus indexierbaren Seitenblöcken entfernt.",
   "totals": {
     "audited_active_pdfs": 53,
-    "audited_active_pages": 1410,
+    "audited_active_pages": 1453,
     "canonical_topics": 141,
-    "canonical_evidence_pages": 1143,
-    "support_only_pages": 11,
-    "excluded_active_pages": 256,
+    "canonical_evidence_pages": 1178,
+    "support_only_pages": 12,
+    "excluded_active_pages": 263,
     "proven_duplicate_pdfs": 0,
     "proven_duplicate_pages": 0
   },
@@ -536,18 +536,24 @@
       ]
     },
     "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md": {
-      "pages": 44,
-      "canonical_pages": 38,
+      "pages": 54,
+      "canonical_pages": 43,
       "excluded_pages": [
         1,
         2,
         6,
-        42,
         43,
-        44
+        44,
+        45,
+        46,
+        47,
+        48,
+        52,
+        54
       ],
       "support_only_pages": [
-        21
+        21,
+        50
       ],
       "topics": [
         "Arbeitszeugnis",
@@ -649,11 +655,13 @@
       ]
     },
     "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md": {
-      "pages": 7,
-      "canonical_pages": 5,
+      "pages": 33,
+      "canonical_pages": 29,
       "excluded_pages": [
         1,
-        2
+        2,
+        8,
+        9
       ],
       "support_only_pages": [
 
@@ -661,7 +669,11 @@
       "topics": [
         "Backup und Datensicherung",
         "Hochverfügbarkeit und Redundanz",
+        "IPv6-Adressierung und Subnetting",
         "IT-Sicherheit Grundlagen",
+        "Kryptografie, Hash und Signatur",
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell",
         "RAID-Systeme",
         "SI- und IEC-Dateneinheiten"
       ]
@@ -1087,8 +1099,8 @@
       ]
     },
     "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md": {
-      "pages": 19,
-      "canonical_pages": 19,
+      "pages": 26,
+      "canonical_pages": 26,
       "excluded_pages": [
 
       ],
@@ -1914,7 +1926,12 @@
         "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=38",
         "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=39",
         "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=40",
-        "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=41"
+        "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=41",
+        "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=42",
+        "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=49",
+        "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=50",
+        "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=51",
+        "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=53"
       ]
     },
     "Gewissen und Verantwortung": {
@@ -1966,6 +1983,10 @@
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=16",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=19",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=2",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=21",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=23",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=25",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=26",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=3",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=4",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=5",
@@ -2035,6 +2056,7 @@
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting.md",
       "category": "IT_Technik_und_Sicherheit",
       "pages": [
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=29",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=38",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=39",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=40",
@@ -2095,6 +2117,9 @@
         "02_Faecher/AE_Anwendungsentwicklung/Quellen/01_Algorithmus_Programm_Software_EVA#page=99",
         "02_Faecher/Allgemein_Berufsschule/Quellen/Gescanntes_Dokument_16_09_25_um_11_21_41#page=2",
         "02_Faecher/Allgemein_Berufsschule/Quellen/Gescanntes_Dokument_16_09_25_um_11_21_41#page=4",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=16",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=26",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=33",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=5",
         "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement#page=2",
         "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Skript_Wittmann#page=100",
@@ -2304,6 +2329,10 @@
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Kryptografie Hash und Signatur.md",
       "category": "IT_Technik_und_Sicherheit",
       "pages": [
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=14",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=15",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=16",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=17",
         "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement#page=11",
         "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement#page=12",
         "02_Faecher/ITT_IT_Technik/Quellen/IT_Sicherheit_Sicherheitsmanagement#page=13",
@@ -2524,6 +2553,23 @@
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/Netzwerktechnik und Netzplan.md",
       "category": "IT_Technik_und_Sicherheit",
       "pages": [
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=10",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=11",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=12",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=13",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=21",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=22",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=23",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=24",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=25",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=26",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=27",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=28",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=29",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=30",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=31",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=32",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=33",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=1",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=10",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=11",
@@ -2579,6 +2625,28 @@
       "path": "03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/OSI-Schichtenmodell.md",
       "category": "IT_Technik_und_Sicherheit",
       "pages": [
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=10",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=12",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=13",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=14",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=15",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=17",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=18",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=19",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=20",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=21",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=22",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=23",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=24",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=25",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=26",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=27",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=28",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=29",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=30",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=31",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=32",
+        "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=33",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=1",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=10",
         "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=11",
@@ -3454,7 +3522,11 @@
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=16",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=17",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=18",
-        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=19"
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=19",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=22",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=23",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=24",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=26"
       ]
     },
     "UML-Diagramme": {
@@ -3652,6 +3724,10 @@
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=12",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=13",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=14",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=20",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=21",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=22",
+        "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=25",
         "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=9"
       ]
     },
@@ -6650,13 +6726,13 @@
     {
       "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=63",
       "status": "evidence",
-      "content_type": "aufgabe",
+      "content_type": "loesung",
       "primary_topic": "Datenbankmodellierung und ER-Modell",
       "canonical_topics": [
         "Datenbankmodellierung und ER-Modell"
       ],
-      "source_text_status": "ok",
-      "quote_safe": true
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
     },
     {
       "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/JAVA_Java_Basics#page=1",
@@ -12383,14 +12459,14 @@
     },
     {
       "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=42",
-      "status": "excluded",
-      "content_type": "leer",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "Geschäftsmail",
       "canonical_topics": [
-
+        "Geschäftsmail"
       ],
       "source_text_status": "ok",
-      "quote_safe": false,
-      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 zu Übung 2 ohne Lerninhalt)"
+      "quote_safe": true
     },
     {
       "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=43",
@@ -12401,7 +12477,7 @@
       ],
       "source_text_status": "ok",
       "quote_safe": false,
-      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 zu Übung 2 ohne Lerninhalt)"
+      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 zu Übung 3 ohne Lerninhalt)"
     },
     {
       "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=44",
@@ -12412,7 +12488,117 @@
       ],
       "source_text_status": "ok",
       "quote_safe": false,
-      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 zu Übung 2 ohne Lerninhalt)"
+      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 zu Übung 3 ohne Lerninhalt)"
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=45",
+      "status": "excluded",
+      "content_type": "leer",
+      "canonical_topics": [
+
+      ],
+      "source_text_status": "ok",
+      "quote_safe": false,
+      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 zu Übung 3 ohne Lerninhalt)"
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=46",
+      "status": "excluded",
+      "content_type": "leer",
+      "canonical_topics": [
+
+      ],
+      "source_text_status": "ok",
+      "quote_safe": false,
+      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 ohne Lerninhalt)"
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=47",
+      "status": "excluded",
+      "content_type": "leer",
+      "canonical_topics": [
+
+      ],
+      "source_text_status": "ok",
+      "quote_safe": false,
+      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 ohne Lerninhalt)"
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=48",
+      "status": "excluded",
+      "content_type": "leer",
+      "canonical_topics": [
+
+      ],
+      "source_text_status": "ok",
+      "quote_safe": false,
+      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 ohne Lerninhalt)"
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=49",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "Geschäftsmail",
+      "canonical_topics": [
+        "Geschäftsmail"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=50",
+      "status": "support_only",
+      "content_type": "aufgabe",
+      "primary_topic": "Geschäftsmail",
+      "canonical_topics": [
+        "Geschäftsmail"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=51",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "Geschäftsmail",
+      "canonical_topics": [
+        "Geschäftsmail"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=52",
+      "status": "excluded",
+      "content_type": "leer",
+      "canonical_topics": [
+
+      ],
+      "source_text_status": "ok",
+      "quote_safe": false,
+      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 13–39 zu Teil B ohne Lerninhalt)"
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=53",
+      "status": "evidence",
+      "content_type": "aufgabe",
+      "primary_topic": "Geschäftsmail",
+      "canonical_topics": [
+        "Geschäftsmail"
+      ],
+      "source_text_status": "ok",
+      "quote_safe": true
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=54",
+      "status": "excluded",
+      "content_type": "leer",
+      "canonical_topics": [
+
+      ],
+      "source_text_status": "ok",
+      "quote_safe": false,
+      "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 10–36 zu Teil C ohne Lerninhalt)"
     },
     {
       "id": "02_Faecher/Deutsch/Quellen/Regelsammlung#page=1",
@@ -13451,6 +13637,315 @@
       "quote_safe": false
     },
     {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=8",
+      "status": "excluded",
+      "content_type": "index",
+      "canonical_topics": [
+
+      ],
+      "source_text_status": "missing",
+      "quote_safe": false,
+      "exclusion_reason": "Reine Titelseite ohne Lerninhalt; nur Navigation"
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=9",
+      "status": "excluded",
+      "content_type": "index",
+      "canonical_topics": [
+
+      ],
+      "source_text_status": "missing",
+      "quote_safe": false,
+      "exclusion_reason": "Reine Index-, Inhaltsverzeichnis- oder Metaseite; nur Navigation"
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=10",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=11",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "Netzwerktechnik und Netzplan",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=12",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=13",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=14",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Kryptografie, Hash und Signatur",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=15",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "Kryptografie, Hash und Signatur",
+      "canonical_topics": [
+        "Kryptografie, Hash und Signatur",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=16",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "Kryptografie, Hash und Signatur",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Kryptografie, Hash und Signatur"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=17",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Kryptografie, Hash und Signatur",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=18",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=19",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=20",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=21",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=22",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=23",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=24",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=25",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=26",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=27",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=28",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=29",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "IPv6-Adressierung und Subnetting",
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=30",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=31",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=32",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=33",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "OSI-Schichtenmodell",
+      "canonical_topics": [
+        "IT-Sicherheit Grundlagen",
+        "Netzwerktechnik und Netzplan",
+        "OSI-Schichtenmodell"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=1",
       "status": "evidence",
       "content_type": "theorie",
@@ -13885,7 +14380,7 @@
     {
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=38",
       "status": "evidence",
-      "content_type": "theorie",
+      "content_type": "loesung",
       "primary_topic": "IPv6-Adressierung und Subnetting",
       "canonical_topics": [
         "IPv6-Adressierung und Subnetting"
@@ -13896,7 +14391,7 @@
     {
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=39",
       "status": "evidence",
-      "content_type": "aufgabe",
+      "content_type": "loesung",
       "primary_topic": "IPv6-Adressierung und Subnetting",
       "canonical_topics": [
         "IPv6-Adressierung und Subnetting"
@@ -13907,7 +14402,7 @@
     {
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=40",
       "status": "evidence",
-      "content_type": "aufgabe",
+      "content_type": "loesung",
       "primary_topic": "IPv6-Adressierung und Subnetting",
       "canonical_topics": [
         "IPv6-Adressierung und Subnetting"
@@ -13918,7 +14413,7 @@
     {
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=41",
       "status": "evidence",
-      "content_type": "aufgabe",
+      "content_type": "loesung",
       "primary_topic": "IPv6-Adressierung und Subnetting",
       "canonical_topics": [
         "IPv6-Adressierung und Subnetting"
@@ -13929,7 +14424,7 @@
     {
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=42",
       "status": "evidence",
-      "content_type": "aufgabe",
+      "content_type": "loesung",
       "primary_topic": "IPv6-Adressierung und Subnetting",
       "canonical_topics": [
         "IPv6-Adressierung und Subnetting"
@@ -13940,7 +14435,7 @@
     {
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=43",
       "status": "evidence",
-      "content_type": "aufgabe",
+      "content_type": "loesung",
       "primary_topic": "IPv6-Adressierung und Subnetting",
       "canonical_topics": [
         "IPv6-Adressierung und Subnetting"
@@ -18925,6 +19420,88 @@
       "status": "evidence",
       "content_type": "loesung",
       "primary_topic": "Totalitäre Systeme und Diktatur",
+      "canonical_topics": [
+        "Grundgesetz Staatsprinzipien und Grundrechte",
+        "Totalitäre Systeme und Diktatur"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=20",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "Weimarer Verfassung und Grundgesetz",
+      "canonical_topics": [
+        "Weimarer Verfassung und Grundgesetz"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=21",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "Weimarer Verfassung und Grundgesetz",
+      "canonical_topics": [
+        "Grundgesetz Staatsprinzipien und Grundrechte",
+        "Weimarer Verfassung und Grundgesetz"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=22",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "Weimarer Verfassung und Grundgesetz",
+      "canonical_topics": [
+        "Totalitäre Systeme und Diktatur",
+        "Weimarer Verfassung und Grundgesetz"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=23",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "Totalitäre Systeme und Diktatur",
+      "canonical_topics": [
+        "Grundgesetz Staatsprinzipien und Grundrechte",
+        "Totalitäre Systeme und Diktatur"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=24",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "Totalitäre Systeme und Diktatur",
+      "canonical_topics": [
+        "Totalitäre Systeme und Diktatur"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=25",
+      "status": "evidence",
+      "content_type": "loesung",
+      "primary_topic": "Weimarer Verfassung und Grundgesetz",
+      "canonical_topics": [
+        "Grundgesetz Staatsprinzipien und Grundrechte",
+        "Weimarer Verfassung und Grundgesetz"
+      ],
+      "source_text_status": "ocr_verified",
+      "quote_safe": false
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=26",
+      "status": "evidence",
+      "content_type": "theorie",
+      "primary_topic": "Grundgesetz Staatsprinzipien und Grundrechte",
       "canonical_topics": [
         "Grundgesetz Staatsprinzipien und Grundrechte",
         "Totalitäre Systeme und Diktatur"

@@ -1,44 +1,45 @@
 {
   "schema_version": 2,
-  "audit_date": "2026-11-29",
-  "scope": "Alle 1410 aktiven, nichtprivaten PDF-Seiten wurden visuell geprüft; private Inhalte blieben ungelesen.",
+  "audit_date": "2026-12-14",
+  "scope": "Alle 1453 aktiven, nichtprivaten PDF-Seiten wurden visuell geprüft; private Inhalte blieben ungelesen.",
   "method": "Jede aktive PDF-Seite wurde über vollständig gerenderte Kontaktbögen oder Einzelseiten bei Originaldetail visuell geprüft und mit Quelltext sowie bestehenden Modul-/Themenlinks verglichen.",
   "privacy": "Der private Notenordner wurde nur als ausgeschlossener Pfad inventarisiert und nicht geöffnet.",
   "totals": {
     "active_pdfs": 53,
-    "active_pages": 1410,
+    "active_pages": 1453,
     "visually_identical_duplicate_pdfs": 0,
     "visually_identical_duplicate_pages": 0,
     "nonprivate_pdfs_accounted_for": 53,
-    "nonprivate_pages_accounted_for": 1410,
+    "nonprivate_pages_accounted_for": 1453,
     "private_pdfs_unread": 1,
     "source_text_match": {
-      "missing": 28,
+      "missing": 30,
       "ocr_error": 22,
-      "ok": 945,
-      "partial": 415
+      "ok": 954,
+      "partial": 447
     },
     "mapping_status_before_correction": {
       "correct": 86,
-      "excluded": 23,
+      "excluded": 30,
+      "mapped": 43,
       "missing": 306,
       "mixed": 413,
-      "ok": 346,
+      "ok": 339,
       "overbroad": 229,
       "verified": 7
     },
     "content_type": {
-      "aufgabe": 245,
+      "aufgabe": 244,
       "beispiel": 130,
       "formular": 17,
       "fragment": 55,
-      "index": 34,
-      "leer": 19,
-      "loesung": 324,
-      "theorie": 586
+      "index": 36,
+      "leer": 24,
+      "loesung": 351,
+      "theorie": 596
     },
     "confidence": {
-      "high": 1376,
+      "high": 1419,
       "medium": 34
     }
   },
@@ -156,12 +157,13 @@
       "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf",
       "pages": 63,
       "source_text_match": {
-        "ok": 53,
-        "partial": 10
+        "ok": 52,
+        "partial": 11
       },
       "mapping_status_before_correction": {
+        "mapped": 1,
         "missing": 55,
-        "ok": 8
+        "ok": 7
       }
     },
     {
@@ -375,13 +377,14 @@
       "subject": "Deutsch",
       "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
       "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
-      "pages": 44,
+      "pages": 54,
       "source_text_match": {
-        "ok": 31,
+        "ok": 41,
         "partial": 13
       },
       "mapping_status_before_correction": {
-        "excluded": 3,
+        "excluded": 8,
+        "mapped": 5,
         "missing": 34,
         "ok": 7
       }
@@ -457,12 +460,14 @@
       "subject": "ITT_IT_Technik",
       "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
-      "pages": 7,
+      "pages": 33,
       "source_text_match": {
-        "missing": 2,
-        "partial": 5
+        "missing": 4,
+        "partial": 29
       },
       "mapping_status_before_correction": {
+        "excluded": 2,
+        "mapped": 24,
         "missing": 4,
         "ok": 3
       }
@@ -478,8 +483,9 @@
       },
       "mapping_status_before_correction": {
         "excluded": 4,
+        "mapped": 6,
         "missing": 29,
-        "ok": 10
+        "ok": 4
       }
     },
     {
@@ -754,12 +760,13 @@
       "subject": "PuG_Politik_und_Gesellschaft",
       "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
       "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
-      "pages": 19,
+      "pages": 26,
       "source_text_match": {
         "ok": 7,
-        "partial": 12
+        "partial": 19
       },
       "mapping_status_before_correction": {
+        "mapped": 7,
         "ok": 19
       }
     },
@@ -9591,6 +9598,101 @@
     {
       "report": "01_Index/Auditdaten/Import/20261129_fu_it_2lj_ott_osi_modell_s38_43.json",
       "scope": "GoodNotes-Import: 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md (Seiten 38–43)",
+      "coverage": null,
+      "counts": null,
+      "validation": null,
+      "critical_findings": [
+
+      ],
+      "text_issues": [
+
+      ],
+      "mapping_issues": [
+
+      ],
+      "canonical_topic_candidates": [
+
+      ]
+    },
+    {
+      "report": "01_Index/Auditdaten/Import/20261214_ae_2lj_kislik_skript_s63_63.json",
+      "scope": "GoodNotes-Import: 02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md (Seiten 63–63)",
+      "coverage": null,
+      "counts": null,
+      "validation": null,
+      "critical_findings": [
+
+      ],
+      "text_issues": [
+
+      ],
+      "mapping_issues": [
+
+      ],
+      "canonical_topic_candidates": [
+
+      ]
+    },
+    {
+      "report": "01_Index/Auditdaten/Import/20261214_deutsch_2lj_skript_s42_54.json",
+      "scope": "GoodNotes-Import: 02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md (Seiten 42–54)",
+      "coverage": null,
+      "counts": null,
+      "validation": null,
+      "critical_findings": [
+
+      ],
+      "text_issues": [
+
+      ],
+      "mapping_issues": [
+
+      ],
+      "canonical_topic_candidates": [
+
+      ]
+    },
+    {
+      "report": "01_Index/Auditdaten/Import/20261214_fu_it_2lj_abded_mitschriften_s8_33.json",
+      "scope": "GoodNotes-Import: 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md (Seiten 8–33)",
+      "coverage": null,
+      "counts": null,
+      "validation": null,
+      "critical_findings": [
+
+      ],
+      "text_issues": [
+
+      ],
+      "mapping_issues": [
+
+      ],
+      "canonical_topic_candidates": [
+
+      ]
+    },
+    {
+      "report": "01_Index/Auditdaten/Import/20261214_fu_it_2lj_ott_osi_modell_s38_43.json",
+      "scope": "GoodNotes-Import: 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md (Seiten 38–43)",
+      "coverage": null,
+      "counts": null,
+      "validation": null,
+      "critical_findings": [
+
+      ],
+      "text_issues": [
+
+      ],
+      "mapping_issues": [
+
+      ],
+      "canonical_topic_candidates": [
+
+      ]
+    },
+    {
+      "report": "01_Index/Auditdaten/Import/20261214_pug_2lj_mitschrift_s20_26.json",
+      "scope": "GoodNotes-Import: 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md (Seiten 20–26)",
       "coverage": null,
       "counts": null,
       "validation": null,
@@ -19730,8 +19832,8 @@
       "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
       "pdf_path": "99_Originale/Berufsschule/AE/2_LJ/AE_Kislik/AE_Kislik.pdf",
       "page": 63,
-      "source_text_status": "text",
-      "source_section_chars": 1389,
+      "source_text_status": "ocr",
+      "source_section_chars": 2208,
       "previous_modules": [
 
       ],
@@ -19743,9 +19845,9 @@
         "secondary_topics": [
 
         ],
-        "content_type": "aufgabe",
-        "source_text_match": "ok",
-        "mapping_status": "ok",
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
         "confidence": "high",
         "recommended_modules": [
 
@@ -19756,10 +19858,11 @@
         "issues": [
 
         ],
-        "audit_date": "2026-11-29",
+        "audit_date": "2026-12-14",
         "support_only": false,
         "sensitive": false,
-        "ocr_verified": false,
+        "ocr_verified": true,
+        "replaces_existing": true,
         "visual_checked": true
       }
     },
@@ -39891,7 +39994,7 @@
       "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
       "page": 42,
       "source_text_status": "text",
-      "source_section_chars": 267,
+      "source_section_chars": 1452,
       "previous_modules": [
 
       ],
@@ -39899,25 +40002,24 @@
 
       ],
       "audit": {
-        "primary_topic": null,
+        "primary_topic": "Geschäftsmail",
         "secondary_topics": [
 
         ],
-        "content_type": "leer",
+        "content_type": "aufgabe",
         "source_text_match": "ok",
-        "mapping_status": "excluded",
+        "mapping_status": "mapped",
         "confidence": "high",
         "recommended_modules": [
 
         ],
         "recommended_topics": [
-
+          "Geschäftsmail"
         ],
         "issues": [
 
         ],
-        "audit_date": "2026-11-24",
-        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 zu Übung 2 ohne Lerninhalt)",
+        "audit_date": "2026-12-14",
         "support_only": false,
         "sensitive": false,
         "ocr_verified": false,
@@ -39932,7 +40034,7 @@
       "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
       "page": 43,
       "source_text_status": "text",
-      "source_section_chars": 261,
+      "source_section_chars": 534,
       "previous_modules": [
 
       ],
@@ -39957,8 +40059,8 @@
         "issues": [
 
         ],
-        "audit_date": "2026-11-24",
-        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 zu Übung 2 ohne Lerninhalt)",
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 zu Übung 3 ohne Lerninhalt)",
         "support_only": false,
         "sensitive": false,
         "ocr_verified": false,
@@ -39973,7 +40075,7 @@
       "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
       "page": 44,
       "source_text_status": "text",
-      "source_section_chars": 261,
+      "source_section_chars": 556,
       "previous_modules": [
 
       ],
@@ -39998,8 +40100,414 @@
         "issues": [
 
         ],
-        "audit_date": "2026-11-24",
-        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 zu Übung 2 ohne Lerninhalt)",
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 zu Übung 3 ohne Lerninhalt)",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=45",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 45,
+      "source_text_status": "text",
+      "source_section_chars": 547,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": "leer",
+        "source_text_match": "ok",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 zu Übung 3 ohne Lerninhalt)",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=46",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 46,
+      "source_text_status": "text",
+      "source_section_chars": 534,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": "leer",
+        "source_text_match": "ok",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 ohne Lerninhalt)",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=47",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 47,
+      "source_text_status": "text",
+      "source_section_chars": 556,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": "leer",
+        "source_text_match": "ok",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 ohne Lerninhalt)",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=48",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 48,
+      "source_text_status": "text",
+      "source_section_chars": 547,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": "leer",
+        "source_text_match": "ok",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 ohne Lerninhalt)",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=49",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 49,
+      "source_text_status": "text",
+      "source_section_chars": 1821,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Geschäftsmail",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Geschäftsmail"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=50",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 50,
+      "source_text_status": "text",
+      "source_section_chars": 794,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Geschäftsmail",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Geschäftsmail"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": true,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=51",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 51,
+      "source_text_status": "text",
+      "source_section_chars": 1770,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Geschäftsmail",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Geschäftsmail"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=52",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 52,
+      "source_text_status": "text",
+      "source_section_chars": 571,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": "leer",
+        "source_text_match": "ok",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 13–39 zu Teil B ohne Lerninhalt)",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=53",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 53,
+      "source_text_status": "text",
+      "source_section_chars": 1949,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Geschäftsmail",
+        "secondary_topics": [
+
+        ],
+        "content_type": "aufgabe",
+        "source_text_match": "ok",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Geschäftsmail"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=54",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "page": 54,
+      "source_text_status": "text",
+      "source_section_chars": 570,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": "leer",
+        "source_text_match": "ok",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Unausgefüllte Schreibvorlage (leere liniierte Zeilen 10–36 zu Teil C ohne Lerninhalt)",
         "support_only": false,
         "sensitive": false,
         "ocr_verified": false,
@@ -43468,6 +43976,1048 @@
       }
     },
     {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=8",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 8,
+      "source_text_status": "ocr",
+      "source_section_chars": 671,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": "index",
+        "source_text_match": "missing",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Reine Titelseite ohne Lerninhalt; nur Navigation",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=9",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 9,
+      "source_text_status": "ocr",
+      "source_section_chars": 644,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": "index",
+        "source_text_match": "missing",
+        "mapping_status": "excluded",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "exclusion_reason": "Reine Index-, Inhaltsverzeichnis- oder Metaseite; nur Navigation",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": false,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=10",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 10,
+      "source_text_status": "ocr",
+      "source_section_chars": 2333,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=11",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 11,
+      "source_text_status": "ocr",
+      "source_section_chars": 1471,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Netzwerktechnik und Netzplan",
+        "secondary_topics": [
+
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=12",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 12,
+      "source_text_status": "ocr",
+      "source_section_chars": 1457,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=13",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 13,
+      "source_text_status": "ocr",
+      "source_section_chars": 2096,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=14",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 14,
+      "source_text_status": "ocr",
+      "source_section_chars": 2205,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Kryptografie, Hash und Signatur"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Kryptografie, Hash und Signatur"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=15",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 15,
+      "source_text_status": "ocr",
+      "source_section_chars": 1542,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Kryptografie, Hash und Signatur",
+        "secondary_topics": [
+          "OSI-Schichtenmodell"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Kryptografie, Hash und Signatur",
+          "OSI-Schichtenmodell"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=16",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 16,
+      "source_text_status": "ocr",
+      "source_section_chars": 1981,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Kryptografie, Hash und Signatur",
+        "secondary_topics": [
+          "IT-Sicherheit Grundlagen"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Kryptografie, Hash und Signatur",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=17",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 17,
+      "source_text_status": "ocr",
+      "source_section_chars": 2114,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Kryptografie, Hash und Signatur"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Kryptografie, Hash und Signatur"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=18",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 18,
+      "source_text_status": "ocr",
+      "source_section_chars": 2443,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=19",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 19,
+      "source_text_status": "ocr",
+      "source_section_chars": 1954,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=20",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 20,
+      "source_text_status": "ocr",
+      "source_section_chars": 1567,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=21",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 21,
+      "source_text_status": "ocr",
+      "source_section_chars": 1877,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=22",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 22,
+      "source_text_status": "ocr",
+      "source_section_chars": 1215,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=23",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 23,
+      "source_text_status": "ocr",
+      "source_section_chars": 1846,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=24",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 24,
+      "source_text_status": "ocr",
+      "source_section_chars": 2492,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=25",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 25,
+      "source_text_status": "ocr",
+      "source_section_chars": 2510,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=26",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 26,
+      "source_text_status": "ocr",
+      "source_section_chars": 2024,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=27",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 27,
+      "source_text_status": "ocr",
+      "source_section_chars": 1785,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=28",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 28,
+      "source_text_status": "ocr",
+      "source_section_chars": 2549,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=29",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 29,
+      "source_text_status": "ocr",
+      "source_section_chars": 3124,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan",
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan",
+          "IPv6-Adressierung und Subnetting"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=30",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 30,
+      "source_text_status": "ocr",
+      "source_section_chars": 1564,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=31",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 31,
+      "source_text_status": "ocr",
+      "source_section_chars": 1882,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=32",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 32,
+      "source_text_status": "ocr",
+      "source_section_chars": 2303,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=33",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "page": 33,
+      "source_text_status": "ocr",
+      "source_section_chars": 1771,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "OSI-Schichtenmodell",
+        "secondary_topics": [
+          "Netzwerktechnik und Netzplan",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "OSI-Schichtenmodell",
+          "Netzwerktechnik und Netzplan",
+          "IT-Sicherheit Grundlagen"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=1",
       "subject": "ITT_IT_Technik",
       "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell.md",
@@ -44952,7 +46502,7 @@
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
       "page": 38,
       "source_text_status": "text",
-      "source_section_chars": 2906,
+      "source_section_chars": 3452,
       "previous_modules": [
 
       ],
@@ -44964,9 +46514,9 @@
         "secondary_topics": [
 
         ],
-        "content_type": "theorie",
+        "content_type": "loesung",
         "source_text_match": "ok",
-        "mapping_status": "ok",
+        "mapping_status": "mapped",
         "confidence": "high",
         "recommended_modules": [
 
@@ -44977,10 +46527,11 @@
         "issues": [
 
         ],
-        "audit_date": "2026-11-29",
+        "audit_date": "2026-12-14",
         "support_only": false,
         "sensitive": false,
         "ocr_verified": false,
+        "replaces_existing": true,
         "visual_checked": true
       }
     },
@@ -44991,7 +46542,7 @@
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
       "page": 39,
       "source_text_status": "text",
-      "source_section_chars": 1439,
+      "source_section_chars": 1573,
       "previous_modules": [
 
       ],
@@ -45003,9 +46554,9 @@
         "secondary_topics": [
 
         ],
-        "content_type": "aufgabe",
+        "content_type": "loesung",
         "source_text_match": "ok",
-        "mapping_status": "ok",
+        "mapping_status": "mapped",
         "confidence": "high",
         "recommended_modules": [
 
@@ -45016,10 +46567,11 @@
         "issues": [
 
         ],
-        "audit_date": "2026-11-29",
+        "audit_date": "2026-12-14",
         "support_only": false,
         "sensitive": false,
         "ocr_verified": false,
+        "replaces_existing": true,
         "visual_checked": true
       }
     },
@@ -45030,7 +46582,7 @@
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
       "page": 40,
       "source_text_status": "text",
-      "source_section_chars": 1250,
+      "source_section_chars": 1374,
       "previous_modules": [
 
       ],
@@ -45042,9 +46594,9 @@
         "secondary_topics": [
 
         ],
-        "content_type": "aufgabe",
+        "content_type": "loesung",
         "source_text_match": "ok",
-        "mapping_status": "ok",
+        "mapping_status": "mapped",
         "confidence": "high",
         "recommended_modules": [
 
@@ -45055,10 +46607,11 @@
         "issues": [
 
         ],
-        "audit_date": "2026-11-29",
+        "audit_date": "2026-12-14",
         "support_only": false,
         "sensitive": false,
         "ocr_verified": false,
+        "replaces_existing": true,
         "visual_checked": true
       }
     },
@@ -45069,7 +46622,7 @@
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
       "page": 41,
       "source_text_status": "text",
-      "source_section_chars": 999,
+      "source_section_chars": 1451,
       "previous_modules": [
 
       ],
@@ -45081,9 +46634,9 @@
         "secondary_topics": [
 
         ],
-        "content_type": "aufgabe",
+        "content_type": "loesung",
         "source_text_match": "ok",
-        "mapping_status": "ok",
+        "mapping_status": "mapped",
         "confidence": "high",
         "recommended_modules": [
 
@@ -45094,10 +46647,11 @@
         "issues": [
 
         ],
-        "audit_date": "2026-11-29",
+        "audit_date": "2026-12-14",
         "support_only": false,
         "sensitive": false,
         "ocr_verified": false,
+        "replaces_existing": true,
         "visual_checked": true
       }
     },
@@ -45108,7 +46662,7 @@
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
       "page": 42,
       "source_text_status": "text",
-      "source_section_chars": 907,
+      "source_section_chars": 2153,
       "previous_modules": [
 
       ],
@@ -45120,9 +46674,9 @@
         "secondary_topics": [
 
         ],
-        "content_type": "aufgabe",
+        "content_type": "loesung",
         "source_text_match": "ok",
-        "mapping_status": "ok",
+        "mapping_status": "mapped",
         "confidence": "high",
         "recommended_modules": [
 
@@ -45133,10 +46687,11 @@
         "issues": [
 
         ],
-        "audit_date": "2026-11-29",
+        "audit_date": "2026-12-14",
         "support_only": false,
         "sensitive": false,
         "ocr_verified": false,
+        "replaces_existing": true,
         "visual_checked": true
       }
     },
@@ -45147,7 +46702,7 @@
       "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf",
       "page": 43,
       "source_text_status": "text",
-      "source_section_chars": 1047,
+      "source_section_chars": 2509,
       "previous_modules": [
 
       ],
@@ -45159,9 +46714,9 @@
         "secondary_topics": [
 
         ],
-        "content_type": "aufgabe",
+        "content_type": "loesung",
         "source_text_match": "ok",
-        "mapping_status": "ok",
+        "mapping_status": "mapped",
         "confidence": "high",
         "recommended_modules": [
 
@@ -45172,10 +46727,11 @@
         "issues": [
 
         ],
-        "audit_date": "2026-11-29",
+        "audit_date": "2026-12-14",
         "support_only": false,
         "sensitive": false,
         "ocr_verified": false,
+        "replaces_existing": true,
         "visual_checked": true
       }
     },
@@ -62247,7 +63803,7 @@
       "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
       "page": 19,
       "source_text_status": "ocr",
-      "source_section_chars": 826,
+      "source_section_chars": 827,
       "previous_modules": [
 
       ],
@@ -62278,6 +63834,284 @@
         "sensitive": false,
         "ocr_verified": true,
         "replaces_existing": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=20",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 20,
+      "source_text_status": "ocr",
+      "source_section_chars": 2316,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Weimarer Verfassung und Grundgesetz",
+        "secondary_topics": [
+
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Weimarer Verfassung und Grundgesetz"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=21",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 21,
+      "source_text_status": "ocr",
+      "source_section_chars": 2312,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Weimarer Verfassung und Grundgesetz",
+        "secondary_topics": [
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Weimarer Verfassung und Grundgesetz",
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=22",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 22,
+      "source_text_status": "ocr",
+      "source_section_chars": 2016,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Weimarer Verfassung und Grundgesetz",
+        "secondary_topics": [
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Weimarer Verfassung und Grundgesetz",
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=23",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 23,
+      "source_text_status": "ocr",
+      "source_section_chars": 2509,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Totalitäre Systeme und Diktatur",
+        "secondary_topics": [
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Totalitäre Systeme und Diktatur",
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=24",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 24,
+      "source_text_status": "ocr",
+      "source_section_chars": 2869,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Totalitäre Systeme und Diktatur",
+        "secondary_topics": [
+
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=25",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 25,
+      "source_text_status": "ocr",
+      "source_section_chars": 1157,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Weimarer Verfassung und Grundgesetz",
+        "secondary_topics": [
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Weimarer Verfassung und Grundgesetz",
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
+        "visual_checked": true
+      }
+    },
+    {
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=26",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 26,
+      "source_text_status": "ocr",
+      "source_section_chars": 973,
+      "previous_modules": [
+
+      ],
+      "previous_curated_topics": [
+
+      ],
+      "audit": {
+        "primary_topic": "Grundgesetz Staatsprinzipien und Grundrechte",
+        "secondary_topics": [
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "recommended_modules": [
+
+        ],
+        "recommended_topics": [
+          "Grundgesetz Staatsprinzipien und Grundrechte",
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "issues": [
+
+        ],
+        "audit_date": "2026-12-14",
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true,
         "visual_checked": true
       }
     },

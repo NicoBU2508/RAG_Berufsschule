@@ -5,10 +5,10 @@ kategorie: Wirtschaft_und_Recht
 pruefung: AP2
 thema_quelle: 03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Grundgesetz Staatsprinzipien
   und Grundrechte.md
-stand_karten: '2026-11-26'
-stand_quelle: '2026-11-26'
-quellseiten_anzahl: 15
-quellseiten_hash: 3b1555862906
+stand_karten: '2026-12-14'
+stand_quelle: '2026-12-14'
+quellseiten_anzahl: 19
+quellseiten_hash: 518c56799b79
 quellseiten:
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=1
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=10
@@ -18,6 +18,10 @@ quellseiten:
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=16
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=19
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=2
+- 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=21
+- 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=23
+- 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=25
+- 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=26
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=3
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=4
 - 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=5
@@ -34,7 +38,7 @@ tags:
 # 🗂️ Karteikarten: Grundgesetz Staatsprinzipien und Grundrechte
 
 > [!tip] Quellenbasis
-> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Grundgesetz Staatsprinzipien und Grundrechte|Grundgesetz Staatsprinzipien und Grundrechte]] (**15 visuell geprüfte Seiten**).
+> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Grundgesetz Staatsprinzipien und Grundrechte|Grundgesetz Staatsprinzipien und Grundrechte]] (**19 visuell geprüfte Seiten**).
 
 ---
 
@@ -115,3 +119,20 @@ Das GG schützt u. a. **Menschenwürde** (Art. 1), **Freiheit der Person** (Art.
 ?
 Es gab **keine Gewaltenteilung** (Volkskammer, Ministerrat und Staatsrat waren eng mit der SED verbunden), **keine freien Wahlen** (Scheinpluralismus der Nationalen Front), **Überwachung durch die Stasi** sowie massive Grundrechtseinschränkungen: **keine Meinungsfreiheit** (vgl. Art. 5 GG), **keine Reisefreiheit/Freizügigkeit** (vgl. Art. 11 GG) und **keine freie Berufswahl** (vgl. Art. 12 GG).
 *Quelle: PuG Politik und Gesellschaft (2. LJ) · [PUG_Mitschrift.pdf · S. 16, 19](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=16>) (von 19) · [[02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift|Quellnotiz]], OCR/Original prüfen*
+
+---
+
+<!-- card-id: grundgesetz-staatsprinzipien-und-grundrechte-11 | typ: definition | pruefung: AP2 -->
+**Wie entstand das Grundgesetz der Bundesrepublik Deutschland zwischen Mai 1945 und Mai 1949?**
+?
+Nach der **Stunde Null (Mai 1945)** und der Aufteilung Deutschlands in **4 Besatzungszonen** führten Konflikte zwischen Ost und West (u. a. Berlinblockade) am **1. Juli 1948** zum Auftrag, eine demokratische Verfassung zu entwerfen. Der **Parlamentarische Rat** in **Bonn** (**65 Mitglieder**, Vorsitz: **Konrad Adenauer**) erarbeitete das Grundgesetz; es trat am **24. Mai 1949** in Kraft.
+*Quelle: PuG Politik und Gesellschaft (2. LJ) · [PUG_Mitschrift.pdf · S. 25](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=25>) (von 26) · [[02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift|Quellnotiz]]*
+
+---
+
+<!-- card-id: grundgesetz-staatsprinzipien-und-grundrechte-12 | typ: abgrenzung | pruefung: AP2 -->
+**Wie grenzt man die Begriffe „Radikal / Radikalismus“ und „Extrem / Extremistisch“ im Verfassungsschutz voneinander ab?**
+?
+- **Radikal:** mit Rücksichtslosigkeit und Härte vorgehend; **Radikalismus:** politische Einstellung, die grundlegende Veränderungen an einer herrschenden Gesellschaftsordnung anstrebt (noch nicht zwingend verfassungsfeindlich).
+- **Extrem:** bis an die äußerste Grenze gehend; **Extremistisch:** **fundamentale Ablehnung des demokratischen Verfassungsstaates**.
+*Quelle: PuG Politik und Gesellschaft (2. LJ) · [PUG_Mitschrift.pdf · S. 26](<99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf#page=26>) (von 26) · [[02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift|Quellnotiz]]*

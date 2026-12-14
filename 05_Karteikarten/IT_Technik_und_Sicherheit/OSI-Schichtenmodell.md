@@ -2,13 +2,35 @@
 typ: karteikarten_deck
 thema: OSI-Schichtenmodell
 kategorie: IT_Technik_und_Sicherheit
-pruefung: "AP1"
+pruefung: AP1
 thema_quelle: 03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/OSI-Schichtenmodell.md
-stand_karten: '2026-11-24'
-stand_quelle: '2026-11-24'
-quellseiten_anzahl: 28
-quellseiten_hash: 81c895ca6947
+stand_karten: '2026-12-14'
+stand_quelle: '2026-12-14'
+quellseiten_anzahl: 50
+quellseiten_hash: 7cb4019d873e
 quellseiten:
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=10
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=12
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=13
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=14
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=15
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=17
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=18
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=19
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=20
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=21
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=22
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=23
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=24
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=25
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=26
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=27
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=28
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=29
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=30
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=31
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=32
+- 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=33
 - 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=1
 - 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=10
 - 02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=11
@@ -46,7 +68,7 @@ tags:
 # 🗂️ Karteikarten: OSI-Schichtenmodell
 
 > [!tip] Quellenbasis
-> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/OSI-Schichtenmodell|OSI-Schichtenmodell]] (**28 visuell geprüfte Seiten**).
+> Alle Karten basieren ausschließlich auf [[03_Themen/Visuell_geprueft/IT_Technik_und_Sicherheit/OSI-Schichtenmodell|OSI-Schichtenmodell]] (**50 visuell geprüfte Seiten**).
 
 ---
 
@@ -165,3 +187,51 @@ Präambel (**7 B**) + SFD (**1 B**) + Empfänger-MAC (**6 B**) + Absender-MAC (*
 - **SFTP vs. FTPS:** **SFTP** (SSH File Transfer Protocol) überträgt Dateien verschlüsselt über **SSH (Port 22)**; **FTPS** nutzt FTP mit **TLS/SSL**.
 - **SMB / CIFS:** Server Message Block / Common Internet File System – Protokolle für Datei-, Ordner- und Druckerfreigabe im lokalen Netzwerk (Windows und Linux via Samba).
 *Quelle: ITT IT-Technik (2. LJ) · [Einf Funktsw OSI 23-3.pdf · S. 37](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Ott/Einf Funktsw OSI 23-3.pdf#page=37>) (von 37) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell|Quellnotiz]], OCR/Original prüfen*
+
+---
+
+<!-- card-id: osi-schichtenmodell-12 | typ: definition | pruefung: AP1 -->
+**Welche konkreten Aufgaben übernehmen der Presentation-Layer (Schicht 6) und der Session-Layer (Schicht 5) im OSI-Modell?**
+?
+- **Presentation-Layer (Schicht 6):** Datendarstellung, Codierung, Konvertierung, Kompression und Verschlüsselung.
+- **Session-Layer (Schicht 5):** Verbindungs- (Sitzungs-)aufbau und -verwaltung (Protokolle z. B. NFS, RCP, SCP, X-Window).
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 10](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=10>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*
+
+---
+
+<!-- card-id: osi-schichtenmodell-13 | typ: abgrenzung | pruefung: AP1 -->
+**Wie unterscheiden sich URI und URL, aus welchen fünf Bestandteilen besteht eine URI, und was leisten die HTTP-Methoden `GET`, `POST` und `PUT`?**
+?
+- **URI vs. URL:** Jede **URL** (Locator) ist eine **URI** (Identifier), aber nicht jede URI ist eine URL (kann auch nur ein Name sein).
+- **5 URI-Teile** (z. B. `http://randomexample.de/shop/produkte/hoodies?groesse=m#section`): **Schema** (`http`), **Authority** (`randomexample.de`), **Pfad** (`/shop/...`), **Query** (`?groesse=m`), **Fragment** (`#section`).
+- **HTTP:** **`GET`** liest eine Ressource ohne Server-Änderung; **`POST`** sendet Daten im Body zur Verarbeitung/Neuanlage; **`PUT`** ersetzt/aktualisiert eine Ressource vollständig an einer Ziel-URI.
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 13–14](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=13>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*
+
+---
+
+<!-- card-id: osi-schichtenmodell-14 | typ: anwendung | pruefung: AP1 -->
+**Wie ist die DNS-Hierarchie aufgebaut und welche Aufgaben haben DNS-Resolver, Root-Server, TLD-Nameserver und Authoritative Nameserver bei einer Abfrage?**
+?
+- **Zonen (oben → unten):** **DNS-root** (`.`) → **Top-Level-Domain** (`de`, `com`) → **Second-Level-Domain** (`bs1in`) → **Subdomain** (`www`, `mail`); ein **FQDN** endet mit `.` (`www.bs1in.de.`).
+- **Ablauf (iterativ durch Resolver):** **DNS-Resolver** nimmt Client-Anfrage an (nutzt TTL-Cache) → fragt **Root-Server** (verweist auf TLD) → fragt **TLD-Nameserver** (z. B. DENIC für `.de`, verweist auf Domain-NS) → fragt **Authoritative Nameserver** (liefert aus Zonendatei die verbindliche IP) → Antwort an Client.
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 21–23](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=21>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*
+
+---
+
+<!-- card-id: osi-schichtenmodell-15 | typ: abgrenzung | pruefung: AP1 -->
+**Welche Ports nutzen FTP, TFTP und SMB, und wie unterscheiden sich aktives FTP, passives FTP und TFTP?**
+?
+- **FTP (TCP `21` Steuerkanal, `20` Datenkanal):** *Aktiv* = Server (`20`) baut Datenkanal zum Client auf; *Passiv* = Client baut auch Datenkanal ausgehend zum Server (`>1023`) auf (Firewall-/NAT-freundlich).
+- **TFTP (UDP `69`):** Leichtgewichtiges LAN-Protokoll ohne Authentifizierung; übernimmt Paketverlust-Sicherung selbst statt TCP.
+- **SMB:** Historisch über NetBIOS (`137–139` UDP/TCP), heute direkt über **TCP `445`** (Samba als Unix-Schnittstelle).
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 25–27](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=25>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*
+
+---
+
+<!-- card-id: osi-schichtenmodell-16 | typ: definition | pruefung: AP1 -->
+**Welche Aufgaben, Ports und Komponenten gehören zu SNMP (Manager/NMS, Agent, MIB, OID, GET/SET/TRAP)?**
+?
+- **Zweck:** Zentrales Monitoring, Steuern und Verwalten von Netzgeräten durch eine **NMS** (*Network Management Station*).
+- **Ports:** **UDP `161`** für Anfragen (`GET`, `GETNEXT`/`GETBULK`, `SET`); **UDP `162`** für unaufgeforderte Alarmmeldungen (**`TRAP`**) des **SNMP-Agenten**.
+- **MIB & OID:** Die **MIB** (*Management Information Base*) beschreibt hierarchisch alle Geräteparameter; jeder Wert hat eine weltweit eindeutige **OID**-Nummer (z. B. `1.3.6.1.2.1.1.5.0`).
+*Quelle: ITT IT-Technik (2. LJ) · [Mitschriften_Abde.pdf · S. 32–33](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=32>) (von 33) · [[02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften|Quellnotiz]]*

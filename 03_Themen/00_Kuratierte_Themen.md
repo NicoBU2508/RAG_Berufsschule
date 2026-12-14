@@ -2,8 +2,8 @@
 id: vault.themen.kuratierter-index
 typ: themenindex
 status: visuell_geprueft
-stand: 2026-11-29
-reviewed_on: 2026-11-29
+stand: 2026-12-14
+reviewed_on: 2026-12-14
 generated_by: build_verified_topics.rb
 ki_prioritaet: 1
 canonical_evidence: false

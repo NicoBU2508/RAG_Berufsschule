@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "validated_on": "2026-11-29",
+  "validated_on": "2026-12-14",
   "scope": "Alle nicht-privaten Markdown-Dateien; private Pfade wurden weder geöffnet noch gelesen",
-  "markdown_files": 397,
-  "wiki_links": 6431,
-  "local_markdown_links": 2998,
+  "markdown_files": 398,
+  "wiki_links": 6802,
+  "local_markdown_links": 3057,
   "unresolved": 0,
   "failures": [
 

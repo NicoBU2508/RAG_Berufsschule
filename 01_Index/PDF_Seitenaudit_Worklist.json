@@ -3,7 +3,7 @@
   "scope": "Alle aktiven, nichtprivaten Quell-PDFs; private Inhalte werden nicht gelesen.",
   "totals": {
     "source_notes": 53,
-    "pages": 1410,
+    "pages": 1453,
     "pages_with_modules": 0,
     "pages_with_curated_topics": 221
   },
@@ -8588,9 +8588,9 @@
     },
     {
       "page": 63,
-      "source_section_chars": 1389,
-      "source_text": "Aufgabe zu ER-Diagrammen:\nIm Obst- und Gemüsebau für eine Region sollen die entsprechenden\nAnforderungen in einem ER-Diagramm dargestellt werden. Jede Groß-\ngärtnerei - von ihnen sind jeweils Name, Mail-Adresse, Telefonnum-\nmer und Homepage erfasst - hat eine Vielzahl von Anbauflächen, die\njeweils in Zonen unterteilt sind. In jeder Zone wächst eine bestimmte\nTomatensorte, deren Name und Farbe erfasst wird. Von jeder Zone\nsind die Nummer und die Lage bekannt. Die Anbauflächen sind eben-\nfalls bezeichnet. Damit die Tomaten einen maximalen Ertrag liefern,\nwerden in den Zonen Düngemittel eingesetzt, wobei in einer Zone\nauch mehrere Dünger zum Einsatz kommen können. Jeder Düngerein-\nsatz wird mit Datum und Menge dokumentiert. Der Dünger hat einen\nNamen und es gibt dafür die zugehörige Dosierungsanleitung sowie\nentsprechende Gefahrenhinweise.\nErstelle nun das zugehörige ER-Modell, wobei die Angabe der Primär-\nschlüssel hier nicht erforderlich ist!\nLösung:",
-      "source_text_status": "text",
+      "source_section_chars": 2208,
+      "source_text": "Aufgabe zu ER-Diagrammen (Obst- und Gemüsebau):\nIm Obst- und Gemüsebau für eine Region sollen die entsprechenden Anforderungen in einem ER-Diagramm dargestellt werden. Jede Großgärtnerei – von ihnen sind jeweils Name, Mail-Adresse, Telefonnummer und Homepage erfasst – hat eine Vielzahl von Anbauflächen, die jeweils in Zonen unterteilt sind. In jeder Zone wächst eine bestimmte Tomatensorte, deren Name und Farbe erfasst wird. Von jeder Zone sind die Nummer und die Lage bekannt. Die Anbauflächen sind ebenfalls bezeichnet. Damit die Tomaten einen maximalen Ertrag liefern, werden in den Zonen Düngemittel eingesetzt, wobei in einer Zone auch mehrere Dünger zum Einsatz kommen können. Jeder Düngereinsatz wird mit Datum und Menge dokumentiert. Der Dünger hat einen Namen und es gibt dafür die zugehörige Dosierungsanleitung sowie entsprechende Gefahrenhinweise.\n\nArbeitsauftrag:\nErstelle nun das zugehörige ER-Modell, wobei die Angabe der Primärschlüssel hier nicht erforderlich ist!\n\nLösung (ER-Modell in Chen-Notation, ohne Primärschlüssel):\n- Entitätsmengen (Rechtecke) und Attribute (Ovale):\n  - [Großgärtnerei]: Name, Mail-Adresse, Telefonnr., Homepage\n  - [Anbaufläche]: Bezeichnung\n  - [Zone]: Nummer, Lage\n  - [Tomatensorte]: Name, Farbe\n  - [Dünger]: Name, Dosierungsanleitung, Gefahrenhinweise\n- Beziehungen (Rauten) und Kardinalitäten:\n  - [Großgärtnerei] — 1 — <hat> — n — [Anbaufläche] (1:n)\n  - [Anbaufläche] — 1 — <unterteilt> — n — [Zone] (1:n)\n  - [Zone] — n — <wächst> — 1 — [Tomatensorte] (n:1)\n  - [Zone] — n — <eingesetzt> — m — [Dünger] (n:m)\n    - Beziehungsattribute an <eingesetzt>: Datum, Menge",
+      "source_text_status": "ocr",
       "id": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript#page=63",
       "subject": "AE_Anwendungsentwicklung",
       "source_note": "02_Faecher/AE_Anwendungsentwicklung/Quellen/AE_2LJ_Kislik_Skript.md",
@@ -25572,8 +25572,8 @@
     },
     {
       "page": 42,
-      "source_section_chars": 267,
-      "source_text": "> Grund: Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 zu Übung 2 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.",
+      "source_section_chars": 1452,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\nÜbung 3: Schulaufgabenvorbereitung\nDu schreibst eine E-Mail an den Getränkemarkt Ingobier (ingobier@zisch.de), in der du\nein Angebot über eine Getränkebestellung mit der Hoffnung auf Mengenrabatt\neinforderst. Auch den Verkäufer, der dir empfohlen hat, eine E-Mail an die\nGeschäftsleitung zu senden, möchtest du in Kopie in Kenntnis setzen\n(kassenkare@zisch.de). Als „geheime“ Kopie schickst du die E-Mail zudem an deinen\nKumpel (otto@bierprofi.de).\nMit Blick auf die anstehende Faschingsparty möchtest du 20 Kästen des Produkts\n„Festbier SüdBräu 0,5l“ bestellen. Vor dem Hintergrund deiner langjährigen Kundentreue\nbittest du um einen Mengenrabatt. Die Bestellung würdest du gerne am 01.03.2025 an\ndie Adresse Rathausplatz 15, 85049 Ingolstadt liefern lassen. Du bittest außerdem um\nzeitnahe Rückmeldung, denn schließlich möchtest du die Getränke alsbald bestellen.\nFür weitere Rückfragen stehst du jederzeit auch per Mobiltelefon unter 0190 123456 zur\nVerfügung.",
       "source_text_status": "text",
       "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=42",
       "subject": "Deutsch",
@@ -25605,8 +25605,8 @@
     },
     {
       "page": 43,
-      "source_section_chars": 261,
-      "source_text": "> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 zu Übung 2 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.",
+      "source_section_chars": 534,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\n2\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n￼",
       "source_text_status": "text",
       "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=43",
       "subject": "Deutsch",
@@ -25638,10 +25638,340 @@
     },
     {
       "page": 44,
-      "source_section_chars": 261,
-      "source_text": "> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 zu Übung 2 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.",
+      "source_section_chars": 556,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\n3\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39",
       "source_text_status": "text",
       "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=44",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 45,
+      "source_section_chars": 547,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\n4\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\n55\n56\n57\n58",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=45",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 46,
+      "source_section_chars": 534,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\n2\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n￼",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=46",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 47,
+      "source_section_chars": 556,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\n3\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=47",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 48,
+      "source_section_chars": 547,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\n4\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\n55\n56\n57\n58",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=48",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 49,
+      "source_section_chars": 1821,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\nÜbung 4: Schulaufgabenvorbereitung\nUnser Vorgehen (90 Minuten)\nTeil A Fehlerjagd: Kevins E-Mail überarbeiten ca. 15 Min.\nTeil B Reklamation schreiben, danach Selbstkontrolle mit dem\nBewertungsraster\nca. 35 Min.\nTeil C Anfrage schreiben wie in der Schulaufgabe (ohne Unterlagen),\ndanach Partnerkorrektur\nca. 40 Min.\nTeil A: Fehlerjagd\nDie Situation: Kevin möchte seine Mitgliedschaft (Mitgliedsnummer 77412) im Fitnessstudio\nFitPoint Ingolstadt (info@fitpoint-in.de) zum 31.03.27 kündigen, da er für seine Ausbildung\nnach Regensburg zieht. Der Studioleiter, Herr Maier, mit dem Kevin heute telefoniert hat, soll\neine Kopie erhalten (maier@fitpoint-in.de). Seine Mutter (mama.krause@web.de) soll die E-\nMail als „geheime“ Kopie bekommen. Kevin möchte bis spätestens 15.01.27 eine schriftliche\nKündigungsbestätigung.\nKevin hat die E-Mail schon geschrieben und bittet dich vor dem Absenden um eine\nRückmeldung:\nAn: maier@fitpoint-in.de\nCc: mama.krause@web.de\nBcc:\nBetreff: Hallo, ich will kündigen!!!\nHey Leute,\nich bin Kevin Krause und seit 2024 Mitglied bei Ihnen. Wie heute mit Herrn Maier\ntelefonisch besprochen, kündige ich hiermit meine Mitgliedschafft.\nIch ziehe wegen meiner Ausbildung nach Regensburg, deshalb kann ich nicht mehr bei\neuch Trainieren. Die Kündigung soll zum 31.03.27 wirksam werden.\nDas wars erstmal.\nLG Kevin\n1",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=49",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 50,
+      "source_section_chars": 794,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\nTo-do: In Kevins E-Mail stecken 8 Fehler bei Adressen, Betreff, Aufbau und Ausdruck.\nMarkiere sie direkt in der E-Mail und trage sie in die Tabelle ein. Das Bewertungsraster hilft dir\ndabei. Bonus: Finde zusätzlich die zwei Rechtschreibfehler.\nNr. Was ist falsch? So ist es richtig\n1\n2\n3\n4\n5\n6\n7\n8\nBonus\n2",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=50",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 51,
+      "source_section_chars": 1770,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\nTeil B: Reklamation\nDu schreibst eine E-Mail an den Onlineshop Donaublitz Elektronik (service@donaublitz.de), in\nder du eine fehlerhafte Lieferung reklamieren möchtest. Auch der Kundenberaterin Frau\nHuber, mit der du am 07.12.26 bereits telefoniert hast, möchtest du in Kopie Bescheid geben\n(huber@donaublitz.de). Als „geheime“ Kopie schickst du die E-Mail zudem an deinen Bruder\n(lukas.bauer@web.de), der dir das Gerät empfohlen hat.\nAm 28.11.26 hast du unter der Bestellnummer DB-48817 einen Kopfhörer des Modells\n„SoundMax Pro 3“ in der Farbe Schwarz zum Preis von 129,90 € bestellt. Geliefert wurde am\n04.12.26 jedoch ein Kopfhörer in der Farbe Weiß. Zudem lädt der Akku trotz mehrerer\nVersuche mit verschiedenen Ladekabeln nicht. Du forderst eine kostenlose Ersatzlieferung\ndes bestellten Modells in Schwarz bis spätestens 08.01.27. Außerdem bittest du um die\nZusendung eines kostenlosen Rücksendeetiketts für den falschen Kopfhörer. Sollte eine\nErsatzlieferung nicht möglich sein, erwartest du die vollständige Erstattung des Kaufpreises.\nFür weitere Rückfragen stehst du jederzeit zur Verfügung.\nTo-do: Verfasse die Geschäftsmail in der Vorlage. Kontrolliere sie danach selbst mit dem\nBewertungsraster zu Teil B und verbessere, was noch fehlt.\n￼\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n3",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=51",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 52,
+      "source_section_chars": 571,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n4",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=52",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 53,
+      "source_section_chars": 1949,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\nTeil C: Anfrage (wie in der Schulaufgabe)\nAls Klassensprecherin bzw. Klassensprecher planst du einen Klassenausflug und schreibst\neine E-Mail an die Kletterhalle Kletterwerk Ingolstadt (info@kletterwerk-in.de), in der du ein\nAngebot für einen Gruppenbesuch anfragst. Auch deine Klassenleitung, Frau Lehmann, die dir\ndie Kletterhalle empfohlen hat, möchtest du in Kopie in Kenntnis setzen (lehmann@bs1in.de).\nAls „geheime“ Kopie schickst du die E-Mail zudem an deine Stellvertreterin im\nKlassensprecheramt (mia.schuster@gmx.de).\nDer Besuch soll am Freitag, den 19.03.27, ab 13:00 Uhr für zwei Stunden stattfinden. Ihr seid\ninsgesamt 22 Personen (21 Schülerinnen und Schüler sowie eure Klassenleitung). Da die\nmeisten von euch noch nie geklettert sind, bittest du um eine Einweisung durch eine Trainerin\noder einen Trainer. Außerdem benötigt ihr Leihausrüstung (Kletterschuhe und Klettergurte).\nDu fragst nach einem Gruppenpreis bzw. einer Ermäßigung für Auszubildende, da eure\nKlassenkasse höchstens 15 € pro Person hergibt. Die Kletterhalle soll sich bis spätestens\n29.01.27 bei dir melden, da die Klasse in der Woche darauf über den Ausflug abstimmt. Für\nweitere Rückfragen stehst du jederzeit auch per Mobiltelefon unter 0190 654321 zur\nVerfügung.\nTo-do: Lege alle Unterlagen weg und schreibe die E-Mail wie in der Schulaufgabe in 30\nMinuten. Tauscht danach eure Blätter und bewertet euch gegenseitig mit dem\nBewertungsraster zu Teil C.\n￼\n1\n2\n3\n4\n5\n6\n7\n8\n9\n5",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=53",
+      "subject": "Deutsch",
+      "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
+      "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 54,
+      "source_section_chars": 570,
+      "source_text": "Verfassen einer Geschäftsmail\nName: Fach: Deutsch\nDatum:\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n6",
+      "source_text_status": "text",
+      "id": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript#page=54",
       "subject": "Deutsch",
       "source_note": "02_Faecher/Deutsch/Quellen/Deutsch_2LJ_Skript.md",
       "pdf_path": "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf",
@@ -28722,6 +29052,864 @@
       }
     },
     {
+      "page": 8,
+      "source_section_chars": 671,
+      "source_text": "> - PDF-Seite: [Mitschriften_Abde.pdf Seite 8](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=8>) > - Obsidian-Einbettung: `![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=8]]` > Deckblatt „Anwendungsschicht – Ein Überblick über die OSI-Schichten 5–7“ (Stand: 19.10.2026); bei Sichtprüfung als reine Titelseite ausgeschlossen. #### Extrahierter Originaltext für Suche und KI ```text ```",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=8",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 9,
+      "source_section_chars": 644,
+      "source_text": "> - PDF-Seite: [Mitschriften_Abde.pdf Seite 9](<99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=9>) > - Obsidian-Einbettung: `![[99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf#page=9]]` > Inhaltsverzeichnis „Anwendungsschicht“ (Kapitel 1–7); bei Sichtprüfung als reine Navigations-/Indexseite ausgeschlossen. #### Extrahierter Originaltext für Suche und KI ```text ```",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=9",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 10,
+      "source_section_chars": 2333,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 3\n\n1. Anwendungsschicht\n1.1 Funktionen & Protokolle\nDie Anwendungsschicht ist Quelle und Ziel der Daten bei der Kommunikation über Netzwerke.\n\nPresentation-Layer (OSI-Schicht 6):\n- Datendarstellung\n- Codierung\n- Konvertierung\n- Kompression\n- Verschlüsselung\n\nSession-Layer (OSI-Schicht 5):\n- Verbindungs- (Sitzungs-)aufbau und -verwaltung\n- Sitzungsprotokolle, wie z. B. NFS, RCP, SCP, X-Window\n\nOSI Model vs. TCP/IP Model:\n- OSI 7. Application, 6. Presentation, 5. Session (Application Layers) <-> TCP/IP Application (DNS, HTTP, SMTP, POP, DHCP)\n- OSI 4. Transport <-> TCP/IP Transport\n- OSI 3. Network <-> TCP/IP Internet\n- OSI 2. Data Link, 1. Physical (Data Flow Layers) <-> TCP/IP Network Access\nDie meisten Anwendungen wie Webbrowser, Mailclient, etc. beinhalten die Funktion der OSI-Schichten 5–7.\n\nAufgabe 1: Nenne Vor- und Nachteile der Netzwerkmodelle Client-Server und Peer-to-Peer.\n\n1.2 Netzwerkaufbau – Client / Server – Modell\n- Client: Anforderung der Daten/Informationen per „Request“.\n- Server: Reagiert darauf mit einem „Response“ und schickt dem Client die angeforderten Daten/Informationen.\n\nVorteile:\n- Zentrale Datenhaltung, Verwaltung und Datensicherung (Backups) auf dem Server.\n- Zentrale Benutzer- und Rechteverwaltung sowie hohe Datensicherheit.\n- Hohe Verfügbarkeit der Dienste (Server läuft 24/7) und gute Skalierbarkeit.\n\nNachteile:\n- Single Point of Failure: Fällt der Server aus, sind Dienste/Daten nicht erreichbar.\n- Hohe Anschaffungs-, Wartungs- und Betriebskosten (Serverhardware, Lizenzen, Admin).\n- Mögliche Überlastung (Flaschenhals) bei sehr vielen gleichzeitigen Client-Anfragen.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=10",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 11,
+      "source_section_chars": 1471,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 4\n\nPeer To Peer (P2P) Netzwerke:\n- Jedes Gerät (Peer) kann sowohl als Client wie auch Server agieren.\n- Die Peers kommunizieren direkt miteinander.\n- Datenübertragung: Ein Peer sendet einen „Request“ an einen anderen Peer und erhält von diesem einen „Response“ mit den angeforderten Daten.\n\nVorteile:\n- Kostengünstig und schnell einzurichten, da kein dedizierter Server nötig ist.\n- Kein Single Point of Failure: Ausfall eines Peers legt nicht das gesamte Netz lahm.\n- Einfache direkte Freigabe von Ressourcen/Dateien in kleinen Arbeitsgruppen.\n\nNachteile:\n- Dezentrale Datenhaltung erschwert systematische Datensicherung (Backups).\n- Geringere Sicherheit und aufwendige Rechteverwaltung (an jedem Gerät einzeln).\n- Geringere Leistung und Verfügbarkeit (abhängig vom Einschaltzustand der Peers).",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=11",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 12,
+      "source_section_chars": 1457,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 5\n\n2. Hypertext Transfer Protocol / Hypertext Transfer Protocol Secure\nWebseiten sind nichts anderes als in einem HTML-Dokument gespeicherte Informationen, die durch den Browser für den Nutzer als Webseite dargestellt werden. Diese Dokumente sind auf Webservern gespeichert und werden, sobald sie benötigt werden, auf den Client übertragen und vom Browser angezeigt.\n\nAufgabe 1: Die Anforderung und Übertragung einer Webseite erfolgen in 6 Schritten. Vervollständige die folgende Grafik.\n1. Nutzer gibt URL im Webbrowser ein.\n2. DNS-Server löst Domain in IP-Adresse auf.\n3. Client baut TCP-Verbindung zum Webserver auf.\n4. Browser sendet HTTP-Request an Webserver.\n5. Webserver verarbeitet Anfrage & lädt Daten.\n6. Webserver sendet HTML-Daten (HTTP-Response).",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=12",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 13,
+      "source_section_chars": 2096,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 6\n\n2.1 URI (Uniform Resource Identifier) vs. URL (Uniform Resource Locator)\nDie beiden Begriffe URI und URL werden oft verwechselt, weil sie ziemlich eng verwandt sind. Ein **URI** kann beispielsweise ein Name, ein Locator oder beides für eine Online-Ressource sein, bei der eine **URL** nur der Locator ist. **URLs** sind eine Teilmenge von **URIs**. Das heißt, alle **URLs** sind also auch **URIs**. Das Gegenteil ist jedoch nicht der Fall.\n\nAufbau einer URI am Beispiel `http://randomexample.de/shop/produkte/hoodies?groesse=m#section`:\n- Schema: `http`\n- Authority: `randomexample.de`\n- Pfad: `/shop/produkte/hoodies`\n- Query: `groesse=m`\n- Fragment: `#section`\n\nAufgabe 2: Beschreibe die Bestandteile einer URI.\n- Schema: Legt das Übertragungsprotokoll für den Zugriff auf die Ressource fest (z. B. http, https, ftp, mailto).\n- Authority: Bezeichnet den Zielserver (Domainname oder IP-Adresse), optional mit Benutzerinformationen und Portnummer (z. B. randomexample.de:80).\n- Pfad: Gibt den hierarchischen Speicherort bzw. die Verzeichnis- und Dateistruktur der Ressource auf dem Server an (z. B. /shop/produkte/hoodies).\n- Query: Übergibt zusätzliche Parameter als Schlüssel-Wert-Paare an den Server, eingeleitet durch '?' und getrennt durch '&' (z. B. ?groesse=m).\n- Fragment: Verweist auf einen bestimmten Abschnitt bzw. Anker innerhalb der geladenen Ressource, eingeleitet durch '#' (z. B. #section).",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=13",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 14,
+      "source_section_chars": 2205,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 7\n\n2.2 HTTP-Kommandos\nAufgabe 3: Beschreibe die Funktion der folgenden HTTP-Kommandos.\n- GET: Fordert eine Ressource (z. B. HTML-Seite, Bild, Datei) vom Webserver an. Parameter werden ggf. direkt in der URL (Query-String) übertragen; die Anfrage verändert keine Daten auf dem Server (lesender Zugriff).\n- POST: Sendet Daten (z. B. Formulardaten, Login-Daten oder Datei-Uploads) im Nachrichtenkörper (Body) an den Webserver, um eine neue Ressource zu erstellen oder Daten serverseitig zu verarbeiten.\n- PUT: Überträgt eine Ressource an eine genau angegebene Ziel-URI, um eine bestehende Ressource vollständig zu ersetzen bzw. zu aktualisieren (oder sie neu anzulegen, falls sie noch nicht existiert).\n\n2.3 Hypertext Transfer Protocol Secure\nHTTPS wird zur Herstellung von Vertraulichkeit und Integrität in der Kommunikation zwischen Webserver und Webbrowser (Client) im World Wide Web verwendet. Dies wird unter anderem durch Verschlüsselung und Authentifizierung erreicht.\nOhne Verschlüsselung sind Daten, die über das Internet übertragen werden, für jeden, der Zugang zum entsprechenden Netz hat, als Klartext lesbar. Mit der zunehmenden Verbreitung von offenen WLANs nimmt die Bedeutung von HTTPS zu, weil damit die Inhalte unabhängig vom Netz verschlüsselt werden können.\nDie Authentifizierung dient dazu, dass beide Seiten der Verbindung beim Aufbau der Kommunikation die Identität des Verbindungspartners überprüfen können (=> Zertifikate). Dadurch sollen Man-in-the-Middle-Angriffe und teilweise auch Phishing verhindert werden.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=14",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 15,
+      "source_section_chars": 1542,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 8\n\nAufgabe 4: Beschreibe den Ablauf der HTTPS-Authentifizierung mit TLS (Sequenzdiagramm Client <-> Web-Server).\n1. Client -> Web-Server: Client Hello (TLS-Version, unterstützte Cipher Suites, Zufallszahl)\n2. Web-Server -> Client: Server Hello + digitales Server-Zertifikat (inkl. Public Key) + Zufallszahl\n3. Client (intern): Client prüft Server-Zertifikat (Signatur der CA, Gültigkeit, Domainname)\n4. Client (intern): Client erzeugt Sitzungsschlüssel (Pre-Master-Secret)\n5. Client -> Web-Server: Client verschlüsselt Sitzungsschlüssel mit Public Key des Servers -> Verschlüsselter Sitzungsschlüssel + Change Cipher Spec\n6. Web-Server (intern): Server entschlüsselt Sitzungsschlüssel mit seinem Private Key\n7. Web-Server -> Client: Server bestätigt verschlüsselte Verbindung (Finished)\n8. Client <-> Web-Server: Symmetrisch verschlüsselter HTTP-Datenaustausch",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=15",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 16,
+      "source_section_chars": 1981,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 9\n\n5. Erkläre, ob die Authentizität und Integrität der versandten Daten auch durch die Verschlüsselung sichergestellt werden.\nAntwort: Nein, reine Verschlüsselung sorgt nur für Vertraulichkeit. Integrität und Authentizität werden zusätzlich durch kryptografische Prüfsummen (MAC/AEAD) und digitale Zertifikate gewährleistet.\n\n6. Beschreibe den Zweck der Zertifizierung in Zusammenhang mit HTTPS.\nAntwort: Ein digitales Zertifikat bestätigt eindeutig die Identität des Webservers (Inhaber und Domain) und verknüpft diese sicher mit dem öffentlichen Schlüssel (Public Key) des Servers. Dadurch erkennt der Client, ob er wirklich mit dem gewünschten Server kommuniziert, und Man-in-the-Middle-Angriffe werden verhindert.\n\n7. Erkläre, wozu man bei HTTPS eine Certificate Authority (CA) benötigt.\nAntwort: Jeder könnte selbst ein Zertifikat erstellen (selbstsigniertes Zertifikat). Eine Certificate Authority (CA) fungiert als vertrauenswürdige dritte Instanz (Beglaubigungsstelle). Die CA prüft vor der Ausstellung die Identität des Antragstellers und unterschreibt das Zertifikat mit ihrem eigenen privaten Schlüssel. Da die Stammzertifikate anerkannter CAs im Browser/Betriebssystem hinterlegt sind, kann der Client die Echtheit des Server-Zertifikats automatisch überprüfen.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=16",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 17,
+      "source_section_chars": 2114,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 10\n\n3. E-Mail-Protokolle (SMTP / POP / IMAP)\nSMTP ist ein Kommunikationsprotokoll für die Übertragung von E-Mails. Die Kommunikation erfolgt zwischen einem E-Mail-Client und einem SMTP-Server (Postausgangsserver) oder zwischen zwei SMTP-Servern. Für den Austausch der E-Mails sind die Mail Transfer Agents (MTAs) zuständig. Untereinander verständigen sich die MTAs mit dem SMTP-Protokoll. SMTP ist für die Entgegennahme und Weiterleitung von E-Mails zuständig. Für den Abruf kommen andere Protokolle zum Einsatz (POP und IMAP).\n\nAufgabe 8: Beschrifte die folgende Abbildung über die Funktionsweise von SMTP.\n- Sender: SMTP-Client -> SMTP-Server (mit DNS-Server-Auflösung) -> SMTP- und POP- bzw. IMAP-Server (mit Nachrichtenspeicher) -> POP- bzw. IMAP-Client (Empfänger)\n\n3.1 Verschlüsselter E-Mail-Versand\nDer Versand und Abruf von E-Mails kann mit TLS verschlüsselt werden. Dadurch werden die Zugangsdaten und E-Mail-Inhalte vor dem Mitlesen geschützt. Für den Benutzer ändert sich die Bedienung meist nicht. Je nach verwendetem Protokoll und Verschlüsselungsverfahren werden unterschiedliche Ports verwendet.\n\nAufgabe 9: Nenne die zur E-Mail-Übertragung genutzten Ports.\n- SMTP mit direkt aktivierter TLS-Verschlüsselung | E-Mail-Versand | 465 (SMTPS)\n- SMTP mit STARTTLS | E-Mail-Versand | 587 (Submission) / 25\n- POP3 über TLS | E-Mail-Abruf | 995 (POP3S)\n- IMAP über TLS | E-Mail-Abruf | 993 (IMAPS)",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=17",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 18,
+      "source_section_chars": 2443,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 11\n\n3.2 Ablauf beim Versand einer E-Mail mit SMTP\nAufgabe 10: Ordne die Zeilen (1–18) den passenden Erläuterungen zu.\n\nBeispiel-SMTP-Dialog:\n1. > 220 mail.example.com SMTP Foo Mailserver\n2. < HELO mail.randomexample.org\n3. > 250 Ok\n4. < MAIL FROM: maxine.musterfrau@randomexample.org\n5. > 250 Ok\n6. < RCPT TO: foo@example.com\n7. > 250 Ok\n8. < DATA\n9. > 354 End data with .\n10. < From: maxine.musterfrau@randomexample.org\n11. < To: foo@example.com\n12. < Subject: Test\n13. <\n14. < Testtext\n15. < .\n16. > 250 Ok\n17. < QUIT\n18. > 221 Bye\n\nZuordnungstabelle (Zeile im Bsp. -> Erläuterung):\n- 6 -> Der Client meldet die Empfänger-Adresse für den MTA.\n- 18 -> Der Server sagt \"Auf Wiedersehen\" und beendet die Verbindung.\n- 2 -> Der SMTP-Client meldet sich mit seinem Computernamen an.\n- 4 -> Der Client meldet die Absender-Adresse für den MTA.\n- 3 -> Der Server bestätigt den Erhalt und erwartet die Fortführung der Verbindung.\n- 17 -> Der Client beendet die Verbindung zum Server.\n- 13 -> Der Client signalisiert mit zweimal Zeilenumbruch den eigentlichen Nachrichtentext der E-Mail in der 4. E-Mail-Zeile.\n- 12 -> 3. E-Mail-Zeile (Betreff)\n- 1 -> Direkt nach dem Verbindungsaufbau über TCP meldet sich der SMTP-Server.\n- 8 -> Der Client leitet das Senden der E-Mail ein.\n- 5 -> Der Server bestätigt den Erhalt und erwartet die Fortführung der Verbindung.\n- 11 -> 2. E-Mail-Zeile (Empfänger)\n- 15 -> Die E-Mail wird mit dem Punkt (.) abgeschlossen.\n- 7 -> Der Server bestätigt den Erhalt und erwartet die Fortführung der Verbindung.\n- 9 -> Der Server teilt dem Client mit, dass er die E-Mail mit einem Punkt (.) abgeschlossen haben will.\n- 16 -> Der Server quittiert den erfolgreichen Empfang der E-Mail.\n- 14 -> 5. E-Mail-Zeile (Text)\n- 10 -> 1. E-Mail-Zeile (Absender)",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=18",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 19,
+      "source_section_chars": 1954,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 12\n\n3.3 Post Office Protocol, V. 3 (POP 3) vs. Internet Message Access Protocol (IMAP)\nFür das Abholen der E-Mails vom Mailserver kommen im Wesentlichen die Protokolle POP (aktuell in Version 3) und IMAP zum Einsatz.\n\nAufgabe 11: Beschreibe anhand der Grafik die Funktionsweise von IMAP.\n- Eine eingehende E-Mail wird per SMTP an den Mailserver zugestellt und verbleibt dauerhaft auf diesem Server.\n- Greift ein E-Mail-Client (PC, Smartphone, Tablet) per IMAP auf das Postfach zu, wird lediglich eine Kopie der Nachricht heruntergeladen.\n- Alle Änderungen (gelesen, gelöscht, Ordner) werden zwischen Server und allen Endgeräten synchronisiert.\n- Vorteil: Von mehreren Geräten aus hat man jederzeit denselben aktuellen Postfachstand; Datensicherung erfolgt zentral auf dem Mailserver.\n\nAufgabe 12: Beschreibe anhand der Grafik die Funktionsweise von POP3.\n- Die E-Mail trifft per SMTP auf dem Mailserver ein und wird dort zunächst zwischengespeichert.\n- Ruft der lokale Computer die Mails per POP3 ab, werden alle Nachrichten auf den lokalen Rechner heruntergeladen.\n- Standardmäßig löscht POP3 anschließend die Nachrichten vom Mailserver.\n- Folge: Die E-Mails sind danach nur noch lokal auf diesem einen Gerät verfügbar und nicht ohne Weiteres auf weiteren Geräten abrufbar.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=19",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 20,
+      "source_section_chars": 1567,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 13\n\nAufgabe 13: Vergleiche die beiden Protokolle (POP3 vs. IMAP) anhand der folgenden Tabelle.\n1. Speicherort nach dem Abrufen der Mails:\n   - POP 3: Lokal auf dem Endgerät des Benutzers (Nachrichten werden standardmäßig nach dem Abruf vom Server gelöscht).\n   - IMAP: Zentral auf dem Mailserver (Clients laden nur Kopien und synchronisieren ihren Status mit dem Server).\n2. Ordnerverwaltung auf dem Server möglich?\n   - POP 3: Nein, Ordnerstrukturen können nur lokal im jeweiligen E-Mail-Programm verwaltet werden.\n   - IMAP: Ja, Ordner werden direkt auf dem Mailserver erstellt, verwaltet und auf allen Geräten synchron gehalten.\n3. Wer muss sich üblicher Weise um die Datensicherung kümmern?\n   - POP 3: Der Benutzer selbst (lokales Backup der E-Mail-Daten auf dem eigenen Endgerät erforderlich).\n   - IMAP: Der Mailserver-Betreiber / Administrator (zentrale Datensicherung auf dem Server).",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=20",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 21,
+      "source_section_chars": 1877,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 14\n\n4. Domain Name System\nDer menschliche User merkt sich, wenn er im Internet surft oder E-Mails versendet, nicht die IP-Adressen der Server, die er ansprechen möchte. Für den Menschen ist es einfacher, sich die entsprechende Domain zu merken (z. B. bs1in.de). Um die Domain in eine vom Rechner benötigte IP-Adresse aufzulösen, wird das Domain Name System (DNS) verwendet.\nDNS kennt keine zentrale Datenbank. Die Informationen sind auf vielen tausend Nameservern (DNS-Server) verteilt, die hierarchisch angeordnet sind. Der Namensraum ist dabei in verschiedene Zonen aufgeteilt.\n\nAufgabe 14: Notiere die Namen der verschiedenen Zonen von DNS (Hierarchie von oben nach unten):\n- DNS-root: `.`\n- Top Level Domain: `com`, `de`, `org`, `net`, `com`, ...\n- Second-Level Domain: `beispiel`, `bs1in`, ...\n- Subdomain: `shop`, `mail`, ...\n\nEin korrekter, vollständiger Domainname (fully qualified domain name / FQDN) wird mit dem root (Punkt) abgeschlossen: „www.bs1in.de.“\nDie hierarchische Gliederung der Domainnamen führt dazu, dass es auf den verschiedenen Ebenen DNS-Server gibt, die sich jeweils nur mit den Auflösungen innerhalb ihrer Ebene beschäftigen und Anfragen ggf. an die nächste Ebene weiterreichen.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=21",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 22,
+      "source_section_chars": 1215,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 15\n\nAufgabe 15: Beschreibe den Ablauf einer DNS-Abfrage anhand folgender Grafik (Beteiligte: Client -> DNS Resolver -> DNS-Root-Server -> Nameserver für die TLD -> Authoritative Nameserver -> Web-Server).\n1. Eingabe von www.bs1in.de im Browser\n2. Anfrage an DNS-Resolver\n3. Anfrage an DNS-Root-Server\n4. Verweis auf .de-TLD-Server\n5. Anfrage an TLD-Nameserver\n6. Verweis auf bs1in.de-Server\n7. Anfrage an Authoritative NS\n8. Antwort: IP von www.bs1in.de\n9. IP-Adresse an Client\n10. HTTP-Request an Webserver\n11. Webseite (HTTP-Response)",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=22",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 23,
+      "source_section_chars": 1846,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 16\n\nAufgabe 16: Beschreibe die Aufgabe der folgenden Server im Zusammenhang mit DNS.\n\nDNS-Resolver:\nNimmt Namensauflösungsanfragen von Clients entgegen und führt stellvertretend die iterative Abfrage über die DNS-Hierarchie (Root -> TLD -> Authoritative) durch. Speichert bereits aufgelöste Domain-IP-Zuordnungen für die Dauer der TTL im eigenen Cache, um zukünftige Anfragen schneller zu beantworten.\n\nDNS-Root-Server:\nBildet die oberste Ebene der DNS-Hierarchie (Root-Zone '.'). Kennt nicht die endgültigen IP-Adressen einzelner Domains, verweist den Resolver aber auf die jeweils zuständigen Top-Level-Domain-Nameserver (z. B. für .de, .com, .org).\n\nTLD-Nameserver:\nVerwaltet alle Domains unterhalb einer bestimmten Top-Level-Domain (z. B. '.de' durch DENIC). Leitet die Anfrage des Resolvers an den zuständigen autoritativen Nameserver der jeweiligen Second-Level-Domain (z. B. bs1in.de) weiter.\n\nAuthoritative Nameserver:\nVerwaltet die konkreten Zonendateien (Resource Records wie A, AAAA, MX, CNAME) einer bestimmten Domain. Liefert die verbindliche, endgültige IP-Adresse für den angefragten Hostnamen (z. B. www.bs1in.de) an den DNS-Resolver zurück.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=23",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 24,
+      "source_section_chars": 2492,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 17\n\n4.1 Einträge in der DNS-Datenbank\nIn jedem beteiligten Nameserver existieren eine oder mehrere Dateien – die sogenannten Zonendateien – die alle relevanten Daten enthalten.\nRecord-Typen:\n- SOA: Ansprechpartner und Parameter zur abgefragten Zone\n- NS: Zuständiger Nameserver für die Zone\n- A: Weist einem Namen eine IPv4-Adresse zu\n- AAAA: Weist einem Namen eine IPv6-Adresse zu\n- CNAME: Verweis, Weiterleitung oder Alias (zu einem anderen Namen)\n- MX: Weist einem Mailserver einen Namen zu\n- PTR: Weist einer IP-Adresse einen Namen zu (Reverse Lookup)\n- TXT: Weist einem Namen einen frei definierbaren Text zu\n\n4.2 Über den Tellerrand geblickt\nWill man einen Host im eigenen Netzwerk dauerhaft im Internet erreichbar machen, zum Beispiel einen Server, dann braucht man eine ständig gültige (statische) IP-Adresse. Die Internet Service Provider vergeben IP-Adressen aber in der Regel dynamisch nur für begrenzte Dauer.\n\nAufgabe 17: Erkläre die Herausforderung, die diese dynamische IP-Adressvergabe für das Domain Name System bedeutet.\nAntwort: Ändert sich die öffentliche IP-Adresse eines Anschlusses regelmäßig (z. B. nach 24h-Zwangstrennung), zeigt der statisch im DNS hinterlegte A/AAAA-Eintrag auf eine veraltete IP-Adresse. Der Server ist unter seinem Domainnamen nicht mehr erreichbar, bis der DNS-Eintrag aktualisiert wurde (zusätzlich verzögert durch DNS-Caching / TTL).\n\nAufgabe 18: Erkläre, wie das Domain Name System dieses Problem löst.\nAntwort: Mithilfe von Dynamischem DNS (DynDNS): Ein Client (z. B. der Router) erkennt jeden IP-Wechsel und meldet die neue öffentliche IP-Adresse automatisch an den DynDNS-Anbieter. Dieser aktualisiert sofort den A/AAAA-Record der Subdomain und setzt eine kurze Time-to-Live (TTL), damit Änderungen schnell weltweit übernommen werden.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=24",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 25,
+      "source_section_chars": 2510,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 18\n\n5. File Transfer Protocol / Trivial File Transfer Protocol / Server Message Block (im Titel: „Sever Message Block“)\nFTP ist ein Kommunikationsprotokoll, um Dateien zwischen unterschiedlichen Hosts zu übertragen. Mit einem komfortablen FTP-Client arbeitet man ähnlich wie mit einem Dateimanager. Die Kommunikation findet nach dem Client-Server-Prinzip statt, wobei FTP zwischen Client und Server zwei logische Verbindungen herstellt.\n\nAufgabe 19: Nenne die Ports, die vom File Transfer Protokoll genutzt werden.\n- Steuerkanal: Port 21 (TCP)\n- Datenkanal: Port 20 (TCP)\n\nAm Anfang jeder FTP-Verbindung steht die Authentifizierung des Benutzers. Danach erfolgt der Aufbau des Steuerkanals (zum Senden der FTP-Befehle) und des Datenkanals (zum Übertragen der eigentlichen Daten). Wenn die Dateiübertragungen abgeschlossen sind, werden die Verbindungen vom Benutzer oder vom Server (Timeout) beendet.\nDie Fehlerkontrolle bei der Datenübertragung überlässt FTP komplett dem TCP-Protokoll. Kommt es doch zu einem Verbindungsabbruch, sieht die FTP-Spezifikation die Wiederaufnahme von unterbrochenen Übertragungen vor. Die Header der einzelnen Datenpakete enthalten Restart-Markierungen. Versucht der FTP-Client die Übertragung wieder aufzunehmen, gleichen Client und Server die Markierungen ab. Anschließend wird die Übertragung wieder aufgenommen.\n\n5.1 TFTP\nTFTP ist ähnlich wie FTP ein Protokoll für den Datei-Transfer innerhalb eines Netzwerks. Im Gegensatz zu FTP hat TFTP deutlich weniger Kommandos und verwendet den UDP-Port 69. Wegen der Verwendung des unzuverlässigen Transport-Protokolls UDP übernimmt TFTP selber die Sicherung der Datenpakete und kümmert sich eigenständig um die wiederholte Sendung bei Paketverlusten. Eine Authentifizierung entfällt. Stattdessen wird auf die Zugriffsbeschränkung des Betriebssystems vertraut.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=25",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 26,
+      "source_section_chars": 2024,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 19\n\n5.2 Aktives und Passives FTP\nAufgabe 20: Stelle aktives und passives FTP dar, indem du den Aufbau der Verbindungen als Pfeile einzeichnest, die Reihenfolge nummerierst und die Portnummern ergänzt.\n\nAktives FTP (Server: Port 20, Port 21 | Client: Port 1035, Port 1036):\n1. Client (Port 1035) -> Server (Port 21): Steuerkanal (PORT 1036)\n2. Server (Port 21) -> Client (Port 1035): Bestätigung\n3. Server (Port 20) -> Client (Port 1036): Aufbau Datenkanal\n4. Client (Port 1036) -> Server (Port 20): ACK / Datentransfer\n\nPassives FTP (Server: Port >1023, Port 21 | Client: Port 1035, Port 1036):\n1. Client (Port 1035) -> Server (Port 21): Steuerkanal (PASV)\n2. Server (Port 21) -> Client (Port 1035): Port-Nennung (>1023)\n3. Client (Port 1036) -> Server (Port >1023): Aufbau Datenkanal\n4. Server (Port >1023) -> Client (Port 1036): ACK / Datentransfer\n\nAufgabe 21: Erkläre, in welcher Netzwerkkonstellation passives FTP notwendig ist und warum es dabei Vorteile gegenüber aktivem FTP bietet.\nAntwort: Notwendig, wenn der Client hinter einer Firewall oder einem NAT-Router sitzt. Vorteil: Beim passiven FTP baut immer der Client sowohl den Steuer- als auch den Datenkanal ausgehend zum Server auf. Eingehende Verbindungsversuche des Servers (wie beim aktiven FTP) werden von Client-Firewalls nicht mehr blockiert.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=26",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 27,
+      "source_section_chars": 1785,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 20\n\n5.3 Server Message Block (SMB)\nSMB (Server Message Block) ist ein Protokoll, das in lokalen Netzwerken für die Übertragung von Daten zwischen einem Client und einem Server verantwortlich ist. Es wird verwendet, um in Windows-Netzwerken Datei- und Verzeichnis-Freigaben und Druckdienste zu realisieren. SMB sieht die vier Nachrichtentypen Sitzungssteuerung, Datei, Drucker und Nachricht für die Kommunikation zwischen Client und Server vor.\n\nObwohl SMB/CIFS für Windows-Netzwerke entwickelt wurde, existiert eine Software-Schnittstelle mit dem Namen Samba für Unix-basierte Betriebssysteme. Mit Samba kann man Dienste anbieten, die typisch für Windows-basierte Netzwerke sind. Gleichzeitig ermöglicht ein Samba-Client den Zugriff auf Windows-Server.\n\nDie SMB Version 3.0 wurde mit Windows 8 und Windows Server 2012 eingeführt. Besonderheiten sind mehrere Verbindungen pro Sitzung (Multichannel) und die Ende-zu-Ende-Verschlüsselung.\n\n- Ursprünglich wurde SMB in NetBIOS over TCP/IP über die Ports 137 - 139 (UDP/TCP) gekapselt.\n- Heutige Windows-Versionen nutzen SMB direkt auf dem TCP-Port 445.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=27",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 28,
+      "source_section_chars": 2549,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 21\n\n6. Dynamic Host Configuration Protocol (DHCP) & Bootstrap Protocol (BOOTP)\nJeder Host in einem Netzwerk benötigt Einstellungen zu IP-Adresse und Subnetzmaske, sowie ggf. die Zuweisung des zuständigen Standardgateways und des zuständigen DNS-Servers. Diese Zuweisung kann durch den Administrator „manuell“ statisch erfolgen, was jedoch in großen Netzwerken oder bei ständig wechselnden Hosts (z. B. in WLANs) sehr aufwendig werden kann. DHCP ermöglicht die automatische Adressvergabe und Konfiguration.\n\nAufgabe 22: Beschreiben Sie die Betriebsmodi eines DHCP-Servers.\n- Statische Zuweisung:\n  Der Administrator hinterlegt im DHCP-Server eine feste Zuordnung zwischen der MAC-Adresse eines Clients und einer bestimmten IP-Adresse (DHCP-Reservierung). Der Client erhält bei jeder Anfrage stets dieselbe IP-Adresse, bezieht aber dennoch alle weiteren Netzparameter (Gateway, DNS) zentral über DHCP.\n- Automatische Zuordnung:\n  Der DHCP-Server weist einem Client aus einem definierten Adresspool automatisch eine freie IP-Adresse dauerhaft (unbegrenzte Lease-Time) zu. Diese IP-Adresse bleibt fest an den Client gebunden und wird nicht automatisch an andere Geräte neu vergeben.\n- Dynamische Zuordnung:\n  Der DHCP-Server vergibt freie IP-Adressen aus einem Adresspool zeitlich begrenzt (für die Dauer der Lease-Time). Läuft die Lease-Time ab ohne Verlängerung oder gibt der Client die Adresse frei, kehrt sie in den Pool zurück und kann anderen Clients zugewiesen werden.\n\nAufgabe 23: Erkläre, für welche Hoste in einem Netzwerk eine dynamische Zuordnung der IP-Adressen nicht empfehlenswert ist.\nAntwort: Nicht empfehlenswert für Server (z. B. Datei-, Web-, DNS-, Printserver), Netzwerkdrucker, Router, Switches sowie Firewalls und NAS-Systeme. Diese Dienste müssen für Clients und Routing-Regeln unter einer stets gleichbleibenden, bekannten IP-Adresse erreichbar sein.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=28",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 29,
+      "source_section_chars": 3124,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 22\n\n6.1 Ablauf der IPv4-Adressvergabe bei DHCP\nAufgabe 24: Lies den folgenden Infotext über die Funktionsweise von DHCP durch.\n\nDer DHCP-Client verschickt ein UDP-Datagram mit der Ziel-IP-Adresse 255.255.255.255, dem Zielport 53 [Anmerkung: im Skripttext steht 53; standardmäßig nutzt DHCP UDP-Port 67/68] und der Quell-IP-Adresse 0.0.0.0. Dieser Broadcast dient als Adressanforderung an alle verfügbaren DHCP-Server (DHCP-Discovery). Im Optimalfall gibt es nur einen DHCP-Server, um Konflikte bei der Adressvergabe zu vermeiden.\n\nDer DHCP-Server antwortet auf den Broadcast mit einer freien IP-Adresse und weiteren Parametern, um die IP-Konfiguration zu vervollständigen (DHCP-Offer). Jeder angesprochene DHCP-Server schickt ein UDP-Paket mit folgenden Daten zurück:\n- MAC-Adresse des Clients\n- mögliche IP-Adresse\n- Laufzeit der IP-Adresse/-Konfiguration (Lease-Time)\n- Subnetzmaske\n- IP-Adresse des DHCP-Servers / Server-ID\n\nAus der Auswahl von evtl. mehreren DHCP-Servern sucht sich der DHCP-Client eine IP-Adresse heraus. Daraufhin verschickt er eine positive Meldung an den betreffenden DHCP-Server (DHCP-Request). Alle anderen Server erhalten die Meldung ebenso und gehen von der Annahme der IP-Adresse zugunsten eines anderen Servers aus.\nAnschließend muss die Vergabe der IP-Adresse vom DHCP-Server bestätigt werden (DHCP-Acknowledgement).\nSobald der DHCP-Client die Bestätigung erhalten hat, speichert er die Daten lokal ab. Abschließend wird der TCP/IP-Stack vollständig gestartet.\nIn der DHCP-ACK-Nachricht ist die Lease-Time (Leihdauer) angegeben, die aussagt, wie lange der Client die zugewiesene IP-Konfiguration verwenden darf. Nach der Hälfte der Lease-Time muss der standardkonforme Client einen erneuten DHCP-REQUEST senden. In der Regel wird der DHCP-Server ein DHCP-ACK mit identischen Daten und einer aktualisierten Lease-Time schicken. Damit gilt die Nutzung der IP-Adresse als verlängert.\nBenötigt der Client die IP-Adresse nicht mehr (weil er z. B. heruntergefahren wird), meldet er dem DHCP-Server, dass die Adresse freigegeben wird und anderen Clients zur Verfügung steht.\nQuelle: https://www.elektronik-kompendium.de/sites/net/0812221.htm\n\nDHCP bei IPv6:\nBei IPv6 benötigt die IP-Konfiguration eigentlich keinen DHCP-Dienst. Dafür gibt es die Stateless Address Autoconfiguration (SLAAC). Mit SLAAC kann sich ein IPv6-Host vollautomatisch konfigurieren und die notwendigen IP-Konfiguration besorgen.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=29",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 30,
+      "source_section_chars": 1564,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 23\n\nAufgabe 25: Ergänze das Schaubild anhand des Infotextes (vorherige Seite). (Akteure: DHCP-Server A, Client, DHCP-Server B)\n1. Client -> DHCP-Server A & B: DHCP-Discovery (Broadcast an alle)\n2. DHCP-Server A -> Client & DHCP-Server B -> Client: DHCP-Offer (Angebot: freie IP-Adresse, Subnetzmaske, Lease-Time, Server-ID)\n   -> Client: Angebote sammeln, eines auswählen\n3. Client -> DHCP-Server B (& A): DHCP-Request (Annahme von Angebot B; Absage an Server A)\n4. DHCP-Server B -> Client: DHCP-Acknowledgement (DHCP-ACK: Bestätigung der IP-Vergabe + Lease)\n   -> Client wird konfiguriert -> Lease läuft ab\n5. Client -> DHCP-Server B: DHCP-Request (nach 50 % Lease-Time zur Verlängerung)\n6. DHCP-Server B -> Client: DHCP-ACK (Bestätigung & neue Lease-Time)\n   -> Herunterfahren\n7. Client -> DHCP-Server B: DHCP-Release (Freigabe der IP-Adresse an Server)",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=30",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 31,
+      "source_section_chars": 1882,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 24\n\n6.2 Das Bootstrap Protocol (BOOTP)\nUrsprünglich war die Idee, dass ein Boot PROM auf einer Netzwerkkarte dafür sorgte, dass das Betriebssystem über das Netzwerk geladen wird, wenn der PC eingeschaltet wurde.\nIn dem Fall war die IP-Adresse des BOOTP-Servers statisch festgelegt. Das Bootstrap-Protocol (BOOTP) sieht vor, dass sich ein Computer ohne Festplatte zuerst eine IP-Adresse vom BOOTP-Server zuweisen lässt, um danach das Betriebssystem aus dem Netzwerk zu laden.\nDie Autokonfiguration durch BOOTP kann auch ohne das Laden des Betriebssystems erfolgen. Leider hat das Verfahren verschiedene Nachteile. Im Prinzip findet keine Verwaltung der IP-Adressen statt. Die Vergabe von IP-Adressen kann man nicht steuern. Außerdem gibt es keinen Timeout-Mechanismus für die Nutzung von IP-Adressen. Auch kann eine IP-Adresse nicht zurückgegeben werden.\nWegen dieser Umstände kann es passieren, dass der BOOTP-Server eine IPv4-Adresse vergibt, die noch vergeben ist. Doppelt vergebene IP-Adressen führen zu Fehlfunktionen im Netzwerk. Je mehr Hosts sich einen Adressbereich teilen müssen, desto wahrscheinlicher wird eine IP-Adresse mehrfach vergeben, was es zu vermeiden gilt. Aus diesem Grund wurde DHCP entwickelt.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=31",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 32,
+      "source_section_chars": 2303,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 25\n\n7. Simple Network Management Protocol (SNMP)\nAufgabe 26: Sieh dir das verlinkte Video (QR-Code) zu SMTP [gemeint: SNMP] an und beantworte folgende Fragen.\n\n1. Wozu wird SNMP eingesetzt?\nAntwort: SNMP wird zur zentralen Überwachung (Monitoring), Steuerung und Verwaltung von Netzwerkgeräten (z. B. Routern, Switches, Servern, Druckern) im Netzwerk eingesetzt.\n\n2. Welcher UDP-Port wird für GET-Anfragen bei SNMP benutzt.\nAntwort: Für SNMP-Anfragen (GET, GETNEXT, SET) wird standardmäßig der UDP-Port 161 verwendet (UDP-Port 162 für SNMP-Traps).\n\n3. Was ist ein SNMP-Agent?\nAntwort: Ein SNMP-Agent ist eine Softwarekomponente auf einem überwachten Netzwerkgerät (Managed Device). Er erfasst lokale System- und Statusdaten (z. B. CPU-Last, Schnittstellenstatus, Datenverkehr), speichert sie in der lokalen MIB und beantwortet Anfragen des SNMP-Managers bzw. sendet bei Ereignissen Traps.\n\n4. Was ist ein OID?\nAntwort: Ein Object Identifier (OID) ist eine weltweit eindeutige, hierarchisch aufgebaute Zahlenfolge (z. B. 1.3.6.1.2.1.1.5.0), die genau ein bestimmtes Objekt bzw. einen Parameter in der MIB identifiziert.\n\n5. Was ist eine Management Information Base (MIB)?\nAntwort: Die Management Information Base (MIB) ist eine strukturierte, hierarchische Datenbankbeschreibung aller abfragbaren und konfigurierbaren Parameter (Managed Objects) eines Geräts. Sie ordnet jedem überwachten Wert seinen eindeutigen OID sowie Datentyp und Zugriffsrechte zu.\n\n6. Wie wird der SNMP-Manager noch genannt, bei dem die Informationen der verschiedenen Agenten zusammenlaufen?\nAntwort: Network Management Station (NMS) bzw. Netzwerk-Management-System.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=32",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 33,
+      "source_section_chars": 1771,
+      "source_text": "IT-S | Anwendungsschicht | Skript-Seite 26\n\n7. Welches sind die drei wichtigsten SNMP-Befehle und was ist ihr jeweiliger Zweck?\n1. GET (bzw. GETNEXT / GETBULK): Der SNMP-Manager fragt gezielt aktuelle Status- oder Messwerte (OIDs) vom SNMP-Agenten ab.\n2. SET: Der SNMP-Manager ändert Konfigurationswerte bzw. Parameter auf dem überwachten Gerät (schreibender Zugriff).\n3. TRAP: Der SNMP-Agent sendet selbstständig und unaufgefordert eine Alarmmeldung an den Manager (Port 162), sobald ein kritisches Ereignis eintritt.\n\n8. Es gibt drei verschiedene SNMP-Versionen. Was unterscheidet diese voneinander? (Diese Antwort findest du nicht im angegebenen Video)\n- SNMPv1: Erste Version; nutzt unverschlüsselte Community-Strings im Klartext als Authentifizierung (geringe Sicherheit) und unterstützt nur 32-Bit-Zähler.\n- SNMPv2c: Erweiterung um neue Befehle (z. B. GETBULK für große Datenmengen) und 64-Bit-Zähler, nutzt aber weiterhin unverschlüsselte Community-Strings im Klartext.\n- SNMPv3: Bietet umfassende Sicherheitsfunktionen (USM/VACM) mit echter Benutzer-Authentifizierung, Integritätsprüfung und Verschlüsselung der übertragenen Daten.",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften#page=33",
+      "subject": "ITT_IT_Technik",
+      "source_note": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Abded_Mitschriften.md",
+      "pdf_path": "99_Originale/Berufsschule/ITT/2_LJ/FU_IT_Abded/Mitschriften_Abde.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
       "page": 1,
       "source_section_chars": 2099,
       "source_text": "Staatl. Berufsschule 1 ITS\n21.10.2025 1 / 8 otma\nEinführung in und Funktionsweise des ISO OSI-Modells\nDer Sniffer\nMit einem Snifferprogramm z.B. Wireshark kann man dem ISO OSI Modell bei der Arbeit\nzusehen!!?!\n1. Wireshark starten.\nStarten Sie im Wireshark die Aufzeichnung mit dem Icon ganz links und tragen Sie DNS als Filter ein.\n2. Nun Firefox starten und die im Bild oben „markierte Internetseite“ anwählen.\n3. Gehen Sie zurück zu Wireshark, stoppen Sie die Aufzeichnung und speichern Sie diese im Tauschordner.\n4. Wählen Sie im oberen Fenster dasjenige Frame aus mit der Größe von 92B und Protokoll DNS.\n5. Sollte es nicht geklappt haben, müssen Sie 1 Zeichen in der URL verändern.\n6. Beschreiben Sie dann zunächst den Inhalt der 3 Fenster eines Snifferprogramms.\n1. Fenster oben: _________________________________________________________________________\n________________________________________________________________________________________\n2. Fenster Mitte _________________________________________________________________________\n________________________________________________________________________________________\n3. Fenster unten _________________________________________________________________________\n________________________________________________________________________________________\n￼\n(Frame) Auswahl-Liste mit diversen Infos (aus verschiedenen Schichten)\nDie Bedeutung der einzelnen Bits oder Bitgruppen des\nausgewählten Frames\nlinks: Byte-/ Zeilenzähler\nMitte: Hex Dump- der Komplette Inhalt eines Frames\nwelches die Netzwerkkarte aufgezeichnete hat\nRechts: der Hex Dump in ASCII(-Code) decodiert",
@@ -29970,8 +31158,8 @@
     },
     {
       "page": 38,
-      "source_section_chars": 2906,
-      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 3 / 16 Pt\n4. A Recommendation for IPv6 Text Representation (RFC5952 IPv6 Text Rep.\n082010))\nA recommendation for a canonical text representation format of\nIPv6addresses is presented in this section. The recommendation in\nthisdocument is one that complies fully with [RFC4291], is implemented\nbyvarious operating systems, and is human friendly. The recommendation in\nthis section SHOULD be followed by systems when generating an address to be\nrepresented as text, but all implementations MUST accept and be able to\nhandle any legitimate [RFC4291] format.\nIt isadvised that humans also follow these recommendations when spelling an\naddress.\n4.1. Handling Leading Zeros in a 16-Bit Field\nLeading zeros MUST be suppressed. For example, 2001:0db8::0001 isnot\nacceptable and must be represented as 2001:db8::1. A single 16-bit 0000\nfield MUST be represented as 0.\n4.2. \"::\" Usage\n4.2.1. Shorten as Much as Possible\nThe use of the symbol \"::\" MUST be used to its maximum capability. For\nexample, 2001:db8:0:0:0:0:2:1 must be shortened to 2001:db8::2:1.Likewise,\n2001:db8::0:1 is not acceptable, because the symbol \"::\"could have been\nused to produce a shorter representation 2001:db8::1.\n4.2.2. Handling One 16-Bit 0 Field\nThe symbol \"::\" MUST NOT be used to shorten just one 16-bit 0 field.For\nexample, the representation 2001:db8:0:1:1:1:1:1 is correct, but\n2001:db8::1:1:1:1:1 is not correct.\n4.2.3. Choice in Placement of \"::\"\nWhen there is an alternative choice in the placement of a \"::\", the longest\nrun of consecutive 16-bit 0 fields MUST be shortened (i.e., he sequence\nwith three consecutive zero fields is shortened in 2001:0:0:1:0:0:0:1).\nWhen the length of the consecutive 16-bit 0 fields are equal (i.e.,\n2001:db8:0:0:1:0:0:1), the first sequence of zero bits MUST be shortened.\nFor example, 2001:db8::1:0:0:1 is correct representation.\n4.3. Lowercase\nThe characters \"a\", \"b\", \"c\", \"d\", \"e\", and \"f\" in an IPv6 address MUST be\nrepresented in lowercase.\nGeben Sie den Inhalt der einzelnen Kapitel in Stichpunkten wieder\n____________________________________________________________________\n____________________________________________________________________\n____________________________________________________________________\n____________________________________________________________________\n____________________________________________________________________",
+      "source_section_chars": 3452,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 3 / 16 Pt\n4. A Recommendation for IPv6 Text Representation (RFC5952 IPv6 Text Rep.\n082010))\nA recommendation for a canonical text representation format of\nIPv6addresses is presented in this section. The recommendation in\nthisdocument is one that complies fully with [RFC4291], is implemented\nbyvarious operating systems, and is human friendly. The recommendation in\nthis section SHOULD be followed by systems when generating an address to be\nrepresented as text, but all implementations MUST accept and be able to\nhandle any legitimate [RFC4291] format.\nIt isadvised that humans also follow these recommendations when spelling an\naddress.\n4.1. Handling Leading Zeros in a 16-Bit Field\nLeading zeros MUST be suppressed. For example, 2001:0db8::0001 isnot\nacceptable and must be represented as 2001:db8::1. A single 16-bit 0000\nfield MUST be represented as 0.\n4.2. \"::\" Usage\n4.2.1. Shorten as Much as Possible\nThe use of the symbol \"::\" MUST be used to its maximum capability. For\nexample, 2001:db8:0:0:0:0:2:1 must be shortened to 2001:db8::2:1.Likewise,\n2001:db8::0:1 is not acceptable, because the symbol \"::\"could have been\nused to produce a shorter representation 2001:db8::1.\n4.2.2. Handling One 16-Bit 0 Field\nThe symbol \"::\" MUST NOT be used to shorten just one 16-bit 0 field.For\nexample, the representation 2001:db8:0:1:1:1:1:1 is correct, but\n2001:db8::1:1:1:1:1 is not correct.\n4.2.3. Choice in Placement of \"::\"\nWhen there is an alternative choice in the placement of a \"::\", the longest\nrun of consecutive 16-bit 0 fields MUST be shortened (i.e., he sequence\nwith three consecutive zero fields is shortened in 2001:0:0:1:0:0:0:1).\nWhen the length of the consecutive 16-bit 0 fields are equal (i.e.,\n2001:db8:0:0:1:0:0:1), the first sequence of zero bits MUST be shortened.\nFor example, 2001:db8::1:0:0:1 is correct representation.\n4.3. Lowercase\nThe characters \"a\", \"b\", \"c\", \"d\", \"e\", and \"f\" in an IPv6 address MUST be\nrepresented in lowercase.\nGeben Sie den Inhalt der einzelnen Kapitel in Stichpunkten wieder\n____________________________________________________________________\n____________________________________________________________________\n____________________________________________________________________\n____________________________________________________________________\n____________________________________________________________________\n• 4. Einführung: Kanonisches, menschenlesbares Textformat nach RFC 5952 (kompatibel mit RFC 4291).\n• 4.1 Führende Nullen: Führende Nullen weglassen (z. B. 0db8 → db8); einzelner Block 0000 wird zu 0.\n• 4.2.1 / 4.2.2 '::'-Nutzung: '::' maximal nutzen, aber NIEMALS für nur einen einzelnen 16-Bit-Nullblock.\n• 4.2.3 Platzierung von '::': Längste Nullblock-Folge kürzen; bei gleicher Länge immer die erste Folge kürzen.\n• 4.3 Kleinschreibung: Hexadezimalbuchstaben (a, b, c, d, e, f) müssen immer kleingeschrieben werden.\nShortenas much as possible",
       "source_text_status": "text",
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=38",
       "subject": "ITT_IT_Technik",
@@ -30007,8 +31195,8 @@
     },
     {
       "page": 39,
-      "source_section_chars": 1439,
-      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 4 / 16 Pt\n____________________________________________________________________\nAn example of a written IPv6 address is:\n3ffe:1944:0100:000a:0000:00bc:2500:0d0b\n___________________________________________(Kurzschreibweise)\nVereinfachen Sie die unten stehenden IPv6-Adressen soweit möglich.\nff02 : 0000 : 0000 : 0000 : 0000 : 0000 : 0000 : 0005\n____________________________________________________________________\n3ffe : 0000 : 010d : 000a : 00dd : c000 : e000 : 0001\n____________________________________________________________________\nff02 : 0fe0 : 0000 : 0001 : 0010 : 0000 : 0000 : 0005\n____________________________________________________________________\n2000 : 0000 : 0000 : 0101 : 0000 : 0000 : 1234 : abcd\n____________________________________________________________________\n3333 : 0000 : 0101 : 0020 : 0000 : 0000 : 5678 : ef00\n____________________________________________________________________",
+      "source_section_chars": 1573,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 4 / 16 Pt\n____________________________________________________________________\nAn example of a written IPv6 address is:\n3ffe:1944:0100:000a:0000:00bc:2500:0d0b\n___________________________________________(Kurzschreibweise)\nVereinfachen Sie die unten stehenden IPv6-Adressen soweit möglich.\nff02 : 0000 : 0000 : 0000 : 0000 : 0000 : 0000 : 0005\n____________________________________________________________________\n3ffe : 0000 : 010d : 000a : 00dd : c000 : e000 : 0001\n____________________________________________________________________\nff02 : 0fe0 : 0000 : 0001 : 0010 : 0000 : 0000 : 0005\n____________________________________________________________________\n2000 : 0000 : 0000 : 0101 : 0000 : 0000 : 1234 : abcd\n____________________________________________________________________\n3333 : 0000 : 0101 : 0020 : 0000 : 0000 : 5678 : ef00\n____________________________________________________________________\n3ffe:1944:100:a:0:bc:2500:d0b\nff02::5\n3ffe:0:10d:a:dd:c000:e000:1\nff02:fe0:0:1:10::5\n2000::101:0:0:1234:abcd\n3333:0:101:20::5678:ef00",
       "source_text_status": "text",
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=39",
       "subject": "ITT_IT_Technik",
@@ -30040,8 +31228,8 @@
     },
     {
       "page": 40,
-      "source_section_chars": 1250,
-      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 5 / 16 Pt\nGeben sie die „Prefix-Adressen“ für die angegebenen IPv6-Adressen an.\nffff:: /3 : ___________________________________________________________________\nf:: /15: ____________________________________________________________________\ndead:beef:coed:1434::/48: ____________________________________________________\ndead::bef:4:3:2:1 /57: ________________________________________________________\n1:0:3:333::1 /64: ____________________________________________________________\nfe80::1:0:341/118: ___________________________________________________________\nacad:beef:ada:bee::1:0 /43:\n___________________________________________________\nacad:beef:ada:bee::cd:0 /106:\n_________________________________________________",
+      "source_section_chars": 1374,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 5 / 16 Pt\nGeben sie die „Prefix-Adressen“ für die angegebenen IPv6-Adressen an.\nffff:: /3 : ___________________________________________________________________\nf:: /15: ____________________________________________________________________\ndead:beef:coed:1434::/48: ____________________________________________________\ndead::bef:4:3:2:1 /57: ________________________________________________________\n1:0:3:333::1 /64: ____________________________________________________________\nfe80::1:0:341/118: ___________________________________________________________\nacad:beef:ada:bee::1:0 /43:\n___________________________________________________\nacad:beef:ada:bee::cd:0 /106:\n_________________________________________________\ne000::/3\ne::/15\ndead:beef:coed::/48\ndead::/57\n1:0:3:333::/64\nfe80::1:0:0/118\nacad:beef:ada::/43\nacad:beef:ada:bee::c0:0/106",
       "source_text_status": "text",
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=40",
       "subject": "ITT_IT_Technik",
@@ -30073,8 +31261,8 @@
     },
     {
       "page": 41,
-      "source_section_chars": 999,
-      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 6 / 16 Pt\nAufgaben:\n1. Ein ISP bekommt /32 IPv6-Adressen. Er verteilt diese an Firmenkunden mit einer\n/48er Subnetzmaske. Wie oft kann er das mit seiner erhaltenen tun?\n2. Wieviele Subnetze kann eine Firma mit IPv6-Adressen bedienen?\n3. Wieviele Subnetze für Privatpersonen?\n4. Wieviele ISPs kann eine Registry mit IPv6-Adressen bedienen?\n5. Wie oft kann eine Registry bei der IANA einen IPv6-Block beantragen?\n6. Wie oft kann die IANA weitere Bereiche freigeben?",
+      "source_section_chars": 1451,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 6 / 16 Pt\nAufgaben:\n1. Ein ISP bekommt /32 IPv6-Adressen. Er verteilt diese an Firmenkunden mit einer\n/48er Subnetzmaske. Wie oft kann er das mit seiner erhaltenen tun?\n2. Wieviele Subnetze kann eine Firma mit IPv6-Adressen bedienen?\n3. Wieviele Subnetze für Privatpersonen?\n4. Wieviele ISPs kann eine Registry mit IPv6-Adressen bedienen?\n5. Wie oft kann eine Registry bei der IANA einen IPv6-Block beantragen?\n6. Wie oft kann die IANA weitere Bereiche freigeben?\n→ 48 - 32 = 16 Bit → 2¹⁶ = 65.536 Firmenkunden (Netze)\n→ 64 - 48 = 16 Bit → 2¹⁶ = 65.536 Subnetze (je /64)\n→ Bei /56-Präfix: 64 - 56 = 8 Bit → 2⁸ = 256 Subnetze (bei /64-Präfix: 1 Subnetz)\n→ Bei /12-RIR-Block (RIPE) & /32-ISP-Block: 32 - 12 = 20 Bit → 2²⁰ = 1.048.576 ISPs\n→ Mehrfach bei nachgewiesenem Bedarf (Auslastungsnachweis / HD-Ratio gemäß Richtlinie)\n→ Bis der verfügbare IPv6-Adressraum (aktuell 2000::/3, gesamt 8 × /3-Blöcke) erschöpft ist",
       "source_text_status": "text",
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=41",
       "subject": "ITT_IT_Technik",
@@ -30106,8 +31294,8 @@
     },
     {
       "page": 42,
-      "source_section_chars": 907,
-      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 7 / 16 Pt\nSie erhalten von Ihrem ISP die IPv6 Prefix-Adresse 2000:1234:5678:100:: /56. Sie benötigen\n7 interne Netzwerke für je maximal 63 PC´s. Welches Adressschema schlagen Sie vor?\nNotieren Sie für das 2. Netz Prefix-, 1. und letzte Host-ID.\nVariante 1: 7 aufeinander folgende Netzwerke mit /64\nVariante 2: /122\nVariante 3: Netzbereich in 4 gleichgroße Netze aufteilen",
+      "source_section_chars": 2153,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 7 / 16 Pt\nSie erhalten von Ihrem ISP die IPv6 Prefix-Adresse 2000:1234:5678:100:: /56. Sie benötigen\n7 interne Netzwerke für je maximal 63 PC´s. Welches Adressschema schlagen Sie vor?\nNotieren Sie für das 2. Netz Prefix-, 1. und letzte Host-ID.\nVariante 1: 7 aufeinander folgende Netzwerke mit /64\nVariante 2: /122\nVariante 3: Netzbereich in 4 gleichgroße Netze aufteilen\nVariante 1: 7 aufeinander folgende Netzwerke mit /64 (8 Subnetz-Bits: 00–ff)\n• 1. Netz: 2000:1234:5678:100::/64 | 2. Netz: ...:101::/64 | ... | 7. Netz: ...:106::/64\n• 2. Netz Prefix: 2000:1234:5678:101::/64\n• 2. Netz 1. Host-ID: 2000:1234:5678:101::1 (Interface-ID: ::1)\n• 2. Netz letzte Host-ID: 2000:1234:5678:101:ffff:ffff:ffff:ffff (Interface-ID: :ffff:ffff:ffff:ffff)\nVariante 2: /122 (6 Host-Bits = 2⁶ = 64 Adressen, max. 63 PCs; Subnetz-Bits: 122 - 56 = 66 Bit)\n• Schrittweite im letzten Oktett: 64 (0x40) → 1. Netz: ...::0/122, 2. Netz: ...::40/122, 3. Netz: ...::80/122\n• 2. Netz Prefix: 2000:1234:5678:100::40/122\n• 2. Netz 1. Host-ID: 2000:1234:5678:100::41 (Interface-ID: ::41)\n• 2. Netz letzte Host-ID: 2000:1234:5678:100::7f (Interface-ID: ::7f)\nVariante 3: Netzbereich in 4 gleichgroße Netze aufteilen (2 Subnetz-Bits → /58; je 64 /64-Netze)\n• 1. Netz: 2000:1234:5678:100::/58 (100–13f) | 2. Netz: 2000:1234:5678:140::/58 (140–17f)\n• 3. Netz: 2000:1234:5678:180::/58 (180–1bf) | 4. Netz: 2000:1234:5678:1c0::/58 (1c0–1ff)\n• 2. Netz Prefix: 2000:1234:5678:140::/58\n• 2. Netz 1. Host-ID: 2000:1234:5678:140::1 (Interface-ID: ::1)\n• 2. Netz letzte Host-ID: 2000:1234:5678:17f:ffff:ffff:ffff:ffff (Interface-ID: :ffff:ffff:ffff:ffff)",
       "source_text_status": "text",
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=42",
       "subject": "ITT_IT_Technik",
@@ -30139,8 +31327,8 @@
     },
     {
       "page": 43,
-      "source_section_chars": 1047,
-      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 8 / 16 Pt\nSie erhalten von Ihrem ISP die IPv6 Prefix-Adresse 2000:1234:5678:: /48. Sie benötigen\n100 interne Netzwerke für je maximal 256 PC´s. Welches Adressschema schlagen Sie\nvor? Notieren Sie für das 2. Netz Prefix-, 1. und letzte Interface-ID.\nVariante 1:\nVariante 2 (Schlagen Sie ein Adressierungsschema vor bei dem möglichst wenige\nungenutzte IPv6 Hostadressen entstehen.):\nVariante 3 (16 Prefixbereiche – Sie sollen nun, den Adressbereich in 16 gleich große\nTeile teilen für Ihre vorhandenen Standorte.):",
+      "source_section_chars": 2509,
+      "source_text": "IPv6 Staatliche Berufsschule 1\nVernetzte Systeme\n04.02.26 8 / 16 Pt\nSie erhalten von Ihrem ISP die IPv6 Prefix-Adresse 2000:1234:5678:: /48. Sie benötigen\n100 interne Netzwerke für je maximal 256 PC´s. Welches Adressschema schlagen Sie\nvor? Notieren Sie für das 2. Netz Prefix-, 1. und letzte Interface-ID.\nVariante 1:\nVariante 2 (Schlagen Sie ein Adressierungsschema vor bei dem möglichst wenige\nungenutzte IPv6 Hostadressen entstehen.):\nVariante 3 (16 Prefixbereiche – Sie sollen nun, den Adressbereich in 16 gleich große\nTeile teilen für Ihre vorhandenen Standorte.):\nStandardschema: /64 pro Subnetz (16 Subnetz-Bits → 65.536 Netze möglich, z. B. 0000 bis 0063)\n• 1. Netz: 2000:1234:5678:0::/64 | 2. Netz: 2000:1234:5678:1::/64 | 100. Netz: 2000:1234:5678:63::/64\n• 2. Netz Prefix: 2000:1234:5678:1::/64\n• 2. Netz 1. Interface-ID: ::1 (Gesamtadresse: 2000:1234:5678:1::1)\n• 2. Netz letzte Interface-ID: :ffff:ffff:ffff:ffff (Gesamtadresse: 2000:1234:5678:1:ffff:ffff:ffff:ffff)\nKleinstmögliches Präfix für 256 PCs: 2⁸ = 256 Adressen (/120) bzw. 2⁹ = 512 inkl. Router (/119)\n• Exakt 256 Adressen (8 Host-Bits → /120, Schritt 0x100): 1. Netz: ...::0/120 | 2. Netz: ...::100/120\n- 2. Netz Prefix: 2000:1234:5678::100/120 | 1. Interface-ID: ::101 (bzw. ::100) | Letzte: ::1ff\n• Mit Router-Adresse (9 Host-Bits = 512 Adressen → /119, Schritt 0x200): 1. ...::0/119 | 2. ...::200/119\n- 2. Netz Prefix: 2000:1234:5678::200/119 | 1. Interface-ID: ::201 | Letzte Interface-ID: ::3ff\n16 gleich große Bereiche aus /48: 16 = 2⁴ → 4 zusätzliche Präfix-Bits → /52 pro Standort (je 4.096 /64)\n• 1. Standort: 2000:1234:5678:0000::/52 (0000–0fff) | 2. Standort: 2000:1234:5678:1000::/52 (1000–1fff)\n• 3. Standort: 2000:1234:5678:2000::/52 (2000–2fff) | ... | 16. Standort: 2000:1234:5678:f000::/52\n• 2. Netz (Standort) Prefix: 2000:1234:5678:1000::/52\n• 2. Netz (Standort) 1. Interface-ID: ::1 (Gesamtadresse: 2000:1234:5678:1000::1)\n• 2. Netz (Standort) letzte Interface-ID: :ffff:ffff:ffff:ffff (Gesamt: 2000:1234:5678:1fff:ffff:ffff:ffff:ffff)",
       "source_text_status": "text",
       "id": "02_Faecher/ITT_IT_Technik/Quellen/FU_IT_2LJ_Ott_OSI_Modell#page=43",
       "subject": "ITT_IT_Technik",
@@ -45154,10 +46342,241 @@
     },
     {
       "page": 19,
-      "source_section_chars": 826,
+      "source_section_chars": 827,
       "source_text": "Handschriftliche Lösung zu Aufgabe 1 (Gründe für die Flucht aus der DDR unter Lebensgefahr, Bezug S. 18):\n1.\n- Hoffnung auf ein besseres Leben\n- Überwachung durch die Stasi\n- keine Meinungsfreiheit\n- keine freien Wahlen\n- durfte nicht frei Reisen\n- keine freie Berufswahl",
       "source_text_status": "ocr",
       "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=19",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 20,
+      "source_section_chars": 2316,
+      "source_text": "PUG 11.1 | Staatsziele und Staatsordnung – Grundgesetz vs. Weimarer Verfassung & totalitäre Systeme\n\nDas Grundgesetz und die Weimarer Reichsverfassung (WRV) im Vergleich\nGrundprinzip: Die WRV ersetzte das monarchische Prinzip durch die Volkssouveränität und bereitete den Weg Deutschlands zur Demokratie.\n\nEntstehung der Weimarer Verfassung:\n- Annahme & Inkrafttreten: Am 31. Juli 1919 von der Nationalversammlung in Weimar angenommen (wegen Unruhen und Straßenkämpfen in Berlin -> Name „Weimarer Republik“); trat am 11. August 1919 in Kraft.\n- Vorgeschichte: Schwere Folgen des Ersten Weltkriegs -> Auflehnung der Bevölkerung gegen die kaiserliche Regierung -> Machtübergabe ans Volk und Verankerung einer parlamentarischen Demokratie.\n\nVerfassungsschema der Weimarer Republik:\n- Wahlberechtigte Bevölkerung:\n  - direkte Wahl auf 7 Jahre -> Reichspräsident\n  - Wahl auf 4 Jahre (Verhältniswahlrecht) -> Reichstag (1919: 421 Abgeordnete, 1933: 647 Abgeordnete)\n  - Volksentscheid -> Gesetzgebung (§§)\n- Reichspräsident (farblich markiert):\n  - Ernennung und Entlassung des Reichskanzlers (und der Reichsminister)\n  - Ernennung des Reichsgerichts\n  - völkerrechtliche Vertretung & Oberbefehl über die Reichswehr\n  - Notverordnungsrecht nach Art. 48 WV\n  - Auflösung des Reichstags\n- Reichskanzler & Reichsminister:\n  - Verantwortlichkeit des Kanzlers und der Minister gegenüber dem Reichstag; braucht Vertrauen des Reichstags\n  - Gesetzentwürfe in die Gesetzgebung\n- Reichstag: Verabschiedung von Gesetzentwürfen\n- Reichsrat (55 Stimmen der 18 Länder, 22 davon Preußen, 1920):\n  - Einspruch gegen Gesetzgebung; Vorschlag für Reichsgericht\n\n(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 1 of 6)",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=20",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 21,
+      "source_section_chars": 2312,
+      "source_text": "Wichtige demokratische Neuerungen der WRV (vs. BRD)\n\n1. Verhältniswahlrecht:\nErstmals allgemeines Verhältniswahlrecht für Männer und Frauen; Frauen erstmals wahlberechtigt sowie staatsbürgerlich und familienrechtlich gleichgestellt.\n- Wahlrecht in der BRD: Wahlgrundsatz „allgemein“\n\n2. Volksbegehren:\nVolksbegehren und Volksentscheide als zentrale Elemente -> Das Volk hatte erstmals direkten Einfluss und konnte Gesetze vorschlagen.\n- Volksbegehren in der BRD: nur auf Landes- und kommunaler Ebene\n\n3. Parlament der Weimarer Verfassung (Reichstag):\nAuf vier Jahre gewähltes zentrales Organ der gesetzgebenden Gewalt (Gesetzgebung inkl. Haushaltsbewilligung); Abwahl von Regierungsmitgliedern durch Misstrauensvotum möglich.\n- Parlament in der BRD: Bundestag\n\n4. Wahl des Reichspräsidenten:\nErstmals direkt durch das Volk gewählt (7 Jahre). Staatsoberhaupt, Oberbefehlshaber der Reichswehr, ernennt/entlässt den Reichskanzler, kann den Reichstag auflösen und per Notverordnung (Art. 48 WRV) ohne das Parlament regieren.\n- Der Bundespräsident (BRD): Staatsoberhaupt der BRD, repräsentative Aufgaben (z. B. Staatsbesuche), Prüfung und Bestätigung aller Gesetze\n\nSchwächen der Weimarer Verfassung ...\n\nFehlende Sperrklausel:\nKeine Prozenthürde für Kleinparteien -> viele kleine Parteien im Reichstag -> Zersplitterung und ständig wechselnde, instabile Koalitionen und Regierungen.\n- Sperrklausel in der BRD: 5-%-Hürde\n\nVerfassungsschutz:\nDie WRV bot keinen Schutzmechanismus gegen Parteien, die offen gegen die Demokratie hetzten (z. B. KPD, NSDAP unter Adolf Hitler).\n- Verfassungsschutz im GG: Art. 21 Abs. 2 GG (Parteienverbot)\n\n(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 3 of 6)",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=21",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 22,
+      "source_section_chars": 2016,
+      "source_text": "Schwächen der Weimarer Verfassung (Fortsetzung):\n\nReichspräsident:\nStarke Stellung des Reichspräsidenten (de facto „Ersatzkaiser“) -> Risiko diktatorischer Alleinregierung durch Art. 48 (Notverordnungen) und Art. 25 (Auflösung des Reichstags).\n\nGrundrechte:\nKeine Einklagbarkeit der Grundrechte vorgesehen -> fehlender Schutz vor staatlicher Willkür.\n- Schutz der Grundrechte im GG: Art. 79 GG (Ewigkeitsklausel)\n\n... und ihre Folgen: Die Machtergreifung Adolf Hitlers\n- 30. Januar 1933: Adolf Hitler wird zum Reichskanzler ernannt.\n- 01. Februar 1933: Notverordnung: Auflösung des Parlaments durch Reichspräsident Paul von Hindenburg -> Neuwahlen.\n- 04. Februar 1933: Einschränkung von Presse- und Versammlungsfreiheit; Schikane gegen Gegner der NSDAP.\n- 28. Februar 1933: Reichstagsbrandverordnung: Grundrechte werden außer Kraft gesetzt. Propaganda: „Nur Hitler kann Deutschland schützen“.\n- Ermächtigungsgesetz: Regierung kann ohne Parlament Gesetze erlassen -> Beginn der Diktatur Hitlers; Länderparlamente werden aufgelöst.\n- Ab April 1933: Verhaftung (politischer) Gegner in KZs.\n- Verbot anderer Parteien: Einparteienstaat: Verbot aller anderen Parteien sowie Verbot von Partei-Neugründungen.\n\nVideo-Hinweis aus der Mitschrift: „Errichtung der NS-Diktatur | Nationalsozialismus | musstewissen Geschichte“\n\n(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 4 of 6)",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=22",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 23,
+      "source_section_chars": 2509,
+      "source_text": "Totalitäre Systeme – die Diktatur am Beispiel des NS-Dritten Reichs (1933–1945)\n\nVergleich Demokratie (Grundgesetz) vs. Diktatur (Drittes Reich):\n- Demokratie (Grundgesetz):\n  - Art. 1: Schutz der Menschenwürde\n  - Art. 2: Freiheit der Person\n  - Art. 3: Gleichheit vor dem Gesetz\n  - Art. 4: Glaubens- & Gewissensfreiheit\n  - Art. 5: Freie Meinungsäußerung\n  - Art. 9: Vereinigungsfreiheit\n  - Machterwerb und Herrschaftsausübung: Freie Wahlen, Volkssouveränität, Gewaltenteilung\n- Diktatur (Drittes Reich):\n  - Ausgrenzung & Verfolgung von Juden, politischen Gegnern usw.\n  - Kennzeichnungspflicht für Juden\n  - Bestrafung bei Meinungsäußerung gegen das Regime\n  - Euthanasie: Ermordung kranker und behinderter Menschen\n  - Eigenes Reichsministerium für Propaganda\n  - Unmenschliche Lebens- & Arbeitsbedingungen in KZs (Vernichtungs- und/oder Arbeitslager)\n  - Machterwerb und Herrschaftsausübung: Seit 1933 keine regelmäßigen, geheimen und unabhängigen Wahlen; eine Person (= Diktator) hat uneingeschränkte Macht -> „Führer“ Adolf Hitler\n\nMöchtest Du tauschen? – Jugend in der DDR\n1. Fakten zur DDR (Deutsche Demokratische Republik):\n- Grunddaten & Ideologie:\n  - Entstehung: 1949 aus der sowjetischen Besatzungszone\n  - Herrschende Partei: SED\n  - Ideologie: Kommunismus / Sozialismus\n- Zahlen & historische Eckdaten:\n  - Einwohner (Mio.): 1949: 18,8 | 1961: 17,1 | 1989: 16,4\n  - Volksaufstand: 17. Juni 1953 | Mauerbau: 13.08.1961\n  - Flucht: ca. 3,8 Mio. Geflüchtete; mind. 140 „Mauertote“\n- Politisches System: Formal sozialistische Volksdemokratie, de facto lag die politische Macht bei der SED. Andere Parteien waren in der Nationalen Front eingebunden -> pluralistisches System nur auf dem Papier. Gewaltenteilung gab es nicht (Volkskammer, Ministerrat, Staatsrat eng mit SED verbunden) -> Parteidiktatur.\n\n(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 5 of 6)",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=23",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 24,
+      "source_section_chars": 2869,
+      "source_text": "2. Das kurze Leben des Michael Gartenschläger:\n- a) Alter bei ersten Problemen mit dem DDR-Staat: 17 Jahre.\n- b) Auslösendes Hobby: Rock'n'Roll („westliche“ Musik).\n- c) Bedeutung des 14.08.1961: Einreiseverbot nach Westberlin; sein Rock'n'Roll-Club wurde vom Kulturministerium verboten.\n- d) Protestaktion (mit Freunden): Politische Parolen verbreitet und Brandstiftung an einer Scheune.\n- e) Gerichtsurteil: Lebenslanges Zuchthaus.\n\n3. Fluchtversuche aus der DDR – Mut, Verzweiflung und Freiheit:\n1. Ballonflucht (1979) | Familien Strelzyk und Wetzel | Nähten heimlich einen Heißluftballon aus über 1.200 m² Stoff. | Nach einem Fehlversuch gelang am 16.09.1979 die Flucht nach Bayern.\n2. Peter Fechter (1962) | 18-jähriger Maurer | Wollte mit einem Freund über die Berliner Mauer fliehen. | Von Grenzsoldaten angeschossen, verblutete ohne Hilfe im Todesstreifen -> weltweite Empörung über Brutalität des Grenzregimes.\n3. Wolfgang Engels (1963) | Soldat der Nationalen Volksarmee (NVA) | Entwendete einen Schützenpanzer und rammte die Berliner Mauer. | Angeschossen, aber mit Hilfe von West-Berlinern gerettet.\n4. Peter Döbler (1971) | Leistungsschwimmer | Schwamm über 45 km durch die Ostsee nach Schleswig-Holstein. | Erreichte nach über 20 Stunden erschöpft die BRD.\n5. Michael Gartenschläger (1976) | Ehemaliger DDR-Häftling | Kehrte nach Freilassung heimlich an die Grenze zurück und baute zwei Selbstschussanlagen (SM-70) ab, um deren Existenz zu beweisen. | 1976 bei weiterem Versuch von einem Stasi-Spezialkommando erschossen. Besonderheit: Wollte nicht fliehen, sondern die Welt informieren.\n\nGrenzsicherung & Risiko (1949–1989): Die Flucht aus der DDR in die BRD war lebensgefährlich: Die Grenze war mit Zäunen, Minen, Wachtürmen, Grenzsoldaten und später Selbstschussanlagen (SM-70) gesichert. Viele Menschen wurden bei Fluchtversuchen verletzt oder getötet.\n\nFluchtgründe – Warum riskierten Menschen ihr Leben? (Aufgabe 1):\n- Hoffnung auf ein besseres / selbstbestimmtes Leben\n- Überwachung durch die Stasi und politische Verfolgung\n- Keine Meinungsfreiheit\n- Keine freien Wahlen\n- Reiseverbote (man durfte nicht frei reisen)\n- Keine freie Berufswahl\n\n(Fußzeile: PUG 11.1 – Lernzusammenfassung | Page 6 of 6)",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=24",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 25,
+      "source_section_chars": 1157,
+      "source_text": "PUG 11.1 | Staatsziele und Staatsordnung – Geschichte des GG\n\nDer Weg zum Grundgesetz (handschriftlich ausgefülltes Ablaufschema):\n1. Stunde Null (Mai 1945)\n2. Aufteilung Deutschlands in 4 Besatzungszonen\n3. Vermehrt Konflikte zwischen Ost und West -> Berlinblockade (in Handschrift: „Berlinblokade“)\n4. 1. Juli 1948: Auftrag: Entwurf einer demokratischen Verfassung\n5. Entwurf des GG durch den Parlamentarischen Rat (in Handschrift: „Parlamentarischer Rat“) in Bonn\n   - Mitglieder: 65\n   - Vorsitz: Adenauer\n6. 24. Mai 1949: Inkrafttreten des Grundgesetzes",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=25",
+      "subject": "PuG_Politik_und_Gesellschaft",
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "current_modules": [
+
+      ],
+      "current_curated_topics": [
+
+      ],
+      "audit": {
+        "visual_checked": false,
+        "primary_topic": null,
+        "secondary_topics": [
+
+        ],
+        "content_type": null,
+        "source_text_match": null,
+        "mapping_status": null,
+        "recommended_modules": [
+
+        ],
+        "issues": [
+
+        ],
+        "confidence": null
+      }
+    },
+    {
+      "page": 26,
+      "source_section_chars": 973,
+      "source_text": "Abgrenzung politischer Begriffe (Tafel-/Beamer-Foto):\n- Radikal: mit Rücksichtslosigkeit und Härte vorgehend\n- Radikalismus: eine politische Einstellung, die grundlegende Veränderungen an einer herrschenden Gesellschaftsordnung anstrebt\n- Extrem: bis an die äußerste Grenze gehend\n- Extremistisch: fundamentale Ablehnung des demokratischen Verfassungsstaates",
+      "source_text_status": "ocr",
+      "id": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift#page=26",
       "subject": "PuG_Politik_und_Gesellschaft",
       "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
       "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",

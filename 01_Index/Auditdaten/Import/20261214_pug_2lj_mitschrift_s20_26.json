@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "scope": "GoodNotes-Import: 02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md (Seiten 20–26)",
+  "replaces_existing": false,
+  "topic_categories": {},
+  "pages": [
+    {
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 20,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Weimarer Verfassung und Grundgesetz",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "Weimarer Verfassung und Grundgesetz"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 21,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Weimarer Verfassung und Grundgesetz",
+        "secondary_topics": [
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "recommended_topics": [
+          "Weimarer Verfassung und Grundgesetz",
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 22,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Weimarer Verfassung und Grundgesetz",
+        "secondary_topics": [
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "recommended_topics": [
+          "Weimarer Verfassung und Grundgesetz",
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 23,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Totalitäre Systeme und Diktatur",
+        "secondary_topics": [
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "recommended_topics": [
+          "Totalitäre Systeme und Diktatur",
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 24,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Totalitäre Systeme und Diktatur",
+        "secondary_topics": [],
+        "recommended_topics": [
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 25,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Weimarer Verfassung und Grundgesetz",
+        "secondary_topics": [
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "recommended_topics": [
+          "Weimarer Verfassung und Grundgesetz",
+          "Grundgesetz Staatsprinzipien und Grundrechte"
+        ],
+        "content_type": "loesung",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    },
+    {
+      "source_note": "02_Faecher/PuG_Politik_und_Gesellschaft/Quellen/PuG_2LJ_Mitschrift.md",
+      "pdf_path": "99_Originale/Berufsschule/PUG/2_LJ/PUG_Mitschrift.pdf",
+      "page": 26,
+      "audit": {
+        "visual_checked": true,
+        "audit_date": "2026-12-14",
+        "primary_topic": "Grundgesetz Staatsprinzipien und Grundrechte",
+        "secondary_topics": [
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "recommended_topics": [
+          "Grundgesetz Staatsprinzipien und Grundrechte",
+          "Totalitäre Systeme und Diktatur"
+        ],
+        "content_type": "theorie",
+        "source_text_match": "partial",
+        "mapping_status": "mapped",
+        "confidence": "high",
+        "issues": [],
+        "exclusion_reason": null,
+        "support_only": false,
+        "sensitive": false,
+        "ocr_verified": true
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@ typ: quelle
 fach: "Deutsch"
 fach_anzeige: "Deutsch"
 original_pfad: "99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf"
-seiten: 44
+seiten: 54
 pruefung: "AP1, WiSo"
 cssclasses:
   - lernquelle
@@ -12,24 +12,24 @@ tags:
   - quelle
   - deutsch
 seitenaudit: "visuell_vollstaendig"
-seitenaudit_datum: "2026-11-24"
+seitenaudit_datum: "2026-12-14"
 kanonische_referenzen: true
 kanonische_themen: 10
-seiten_mit_kanonischem_thema: 38
-ki_exclude_seiten: [1,2,6,42,43,44]
+seiten_mit_kanonischem_thema: 43
+ki_exclude_seiten: [1,2,6,43,44,45,46,47,48,52,54]
 ki_exclude_grund: "Siehe vollständigen visuellen Seitenaudit und neutrale Sperrnotizen in den betroffenen Seitenabschnitten"
-ki_support_seiten: [21]
+ki_support_seiten: [21,50]
 ki_sensitive_seiten: [38]
 lernstatus: "aktiv"
-textstatus: "gemischt: visuell geprüft (ok=24, ocr_verified=13, redacted_summary=1)"
-textzeichen: 64066
+textstatus: "gemischt: visuell geprüft (ok=29, ocr_verified=13, redacted_summary=1)"
+textzeichen: 69692
 ---
 # 📄 Skript Deutsch
 > [!quelle] Quellenstatus
 > - **Fach:** [[02_Faecher/Deutsch/Deutsch|Deutsch]]
 > - **Original-PDF:** [Skript_Deutsch.pdf](<99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf>)
-> - **Seiten:** 44
-> - **KI-Lesbarkeit:** gemischt: visuell geprüft (ok=24, ocr_verified=13, redacted_summary=1)
+> - **Seiten:** 54
+> - **KI-Lesbarkeit:** gemischt: visuell geprüft (ok=29, ocr_verified=13, redacted_summary=1)
 > - **Aktive Lernquelle:** ja
 
 ## 🎯 Geprüfte und sinnvolle Referenzen
@@ -39,7 +39,7 @@ textzeichen: 64066
 | [[03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Arbeitszeugnis\|Arbeitszeugnis]] | Prüfungsrahmen der Quelle | 3–5, 7–14 | Visuell bestätigt auf 11 Seite(n); bei 3 Seite(n) OCR/Original für exakte Zitate prüfen. |
 | [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Ausbildungsvertrag und BBiG\|Ausbildungsvertrag und BBiG]] | Prüfungsrahmen der Quelle | 5 | Visuell bestätigt auf 1 Seite(n). |
 | [[03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Geschäftsbrief\|Geschäftsbrief]] | Prüfungsrahmen der Quelle | 22, 29–30 | Visuell bestätigt auf 3 Seite(n); bei 2 Seite(n) OCR/Original für exakte Zitate prüfen. |
-| [[03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Geschäftsmail\|Geschäftsmail]] | Prüfungsrahmen der Quelle | 29–41 | Visuell bestätigt auf 13 Seite(n); bei 10 Seite(n) OCR/Original für exakte Zitate prüfen. |
+| [[03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Geschäftsmail\|Geschäftsmail]] | Prüfungsrahmen der Quelle | 29–42, 49–51, 53 | Visuell bestätigt auf 18 Seite(n); 1 Fragmentseite(n) nur unterstützend; bei 11 Seite(n) OCR/Original für exakte Zitate prüfen. |
 | [[03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Groß- und Kleinschreibung\|Groß- und Kleinschreibung]] | Prüfungsrahmen der Quelle | 17, 22–23, 26–28 | Visuell bestätigt auf 6 Seite(n). |
 | [[03_Themen/Visuell_geprueft/Deutsch_Englisch_Kommunikation/Kommasetzung\|Kommasetzung]] | Prüfungsrahmen der Quelle | 16–17, 20–23 | Visuell bestätigt auf 6 Seite(n); 1 Fragmentseite(n) nur unterstützend; bei 1 Seite(n) OCR/Original für exakte Zitate prüfen. |
 | [[03_Themen/Visuell_geprueft/Wirtschaft_und_Recht/Kündigung und Arbeitsrecht\|Kündigung und Arbeitsrecht]] | Prüfungsrahmen der Quelle | 5, 11 | Visuell bestätigt auf 2 Seite(n). |
@@ -2119,16 +2119,244 @@ du jederzeit zur Verfügung.
 
 ### Seite 42
 
-> [!warning] Vom kanonischen KI-Quelltext ausgeschlossen
-> Grund: Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 zu Übung 2 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Skript_Deutsch.pdf Seite 42](<99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=42>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=42]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=42]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+Verfassen einer Geschäftsmail
+Name: Fach: Deutsch
+Datum:
+Übung 3: Schulaufgabenvorbereitung
+Du schreibst eine E-Mail an den Getränkemarkt Ingobier (ingobier@zisch.de), in der du
+ein Angebot über eine Getränkebestellung mit der Hoffnung auf Mengenrabatt
+einforderst. Auch den Verkäufer, der dir empfohlen hat, eine E-Mail an die
+Geschäftsleitung zu senden, möchtest du in Kopie in Kenntnis setzen
+(kassenkare@zisch.de). Als „geheime“ Kopie schickst du die E-Mail zudem an deinen
+Kumpel (otto@bierprofi.de).
+Mit Blick auf die anstehende Faschingsparty möchtest du 20 Kästen des Produkts
+„Festbier SüdBräu 0,5l“ bestellen. Vor dem Hintergrund deiner langjährigen Kundentreue
+bittest du um einen Mengenrabatt. Die Bestellung würdest du gerne am 01.03.2025 an
+die Adresse Rathausplatz 15, 85049 Ingolstadt liefern lassen. Du bittest außerdem um
+zeitnahe Rückmeldung, denn schließlich möchtest du die Getränke alsbald bestellen.
+Für weitere Rückfragen stehst du jederzeit auch per Mobiltelefon unter 0190 123456 zur
+Verfügung.
+```
 
 ### Seite 43
 
 > [!warning] Vom kanonischen KI-Quelltext ausgeschlossen
-> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 zu Übung 2 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
+> Grund: Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 zu Übung 3 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
 
 ### Seite 44
 
 > [!warning] Vom kanonischen KI-Quelltext ausgeschlossen
-> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 zu Übung 2 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
+> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 zu Übung 3 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
+
+### Seite 45
+
+> [!warning] Vom kanonischen KI-Quelltext ausgeschlossen
+> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 zu Übung 3 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
+
+### Seite 46
+
+> [!warning] Vom kanonischen KI-Quelltext ausgeschlossen
+> Grund: Unausgefüllte Schreibvorlage (leere E-Mail-Maske und Zeilen 1–17 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
+
+### Seite 47
+
+> [!warning] Vom kanonischen KI-Quelltext ausgeschlossen
+> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 18–39 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
+
+### Seite 48
+
+> [!warning] Vom kanonischen KI-Quelltext ausgeschlossen
+> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 40–58 ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
+
+### Seite 49
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Skript_Deutsch.pdf Seite 49](<99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=49>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=49]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=49]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+Verfassen einer Geschäftsmail
+Name: Fach: Deutsch
+Datum:
+Übung 4: Schulaufgabenvorbereitung
+Unser Vorgehen (90 Minuten)
+Teil A Fehlerjagd: Kevins E-Mail überarbeiten ca. 15 Min.
+Teil B Reklamation schreiben, danach Selbstkontrolle mit dem
+Bewertungsraster
+ca. 35 Min.
+Teil C Anfrage schreiben wie in der Schulaufgabe (ohne Unterlagen),
+danach Partnerkorrektur
+ca. 40 Min.
+Teil A: Fehlerjagd
+Die Situation: Kevin möchte seine Mitgliedschaft (Mitgliedsnummer 77412) im Fitnessstudio
+FitPoint Ingolstadt (info@fitpoint-in.de) zum 31.03.27 kündigen, da er für seine Ausbildung
+nach Regensburg zieht. Der Studioleiter, Herr Maier, mit dem Kevin heute telefoniert hat, soll
+eine Kopie erhalten (maier@fitpoint-in.de). Seine Mutter (mama.krause@web.de) soll die E-
+Mail als „geheime“ Kopie bekommen. Kevin möchte bis spätestens 15.01.27 eine schriftliche
+Kündigungsbestätigung.
+Kevin hat die E-Mail schon geschrieben und bittet dich vor dem Absenden um eine
+Rückmeldung:
+An: maier@fitpoint-in.de
+Cc: mama.krause@web.de
+Bcc:
+Betreff: Hallo, ich will kündigen!!!
+Hey Leute,
+ich bin Kevin Krause und seit 2024 Mitglied bei Ihnen. Wie heute mit Herrn Maier
+telefonisch besprochen, kündige ich hiermit meine Mitgliedschafft.
+Ich ziehe wegen meiner Ausbildung nach Regensburg, deshalb kann ich nicht mehr bei
+euch Trainieren. Die Kündigung soll zum 31.03.27 wirksam werden.
+Das wars erstmal.
+LG Kevin
+1
+```
+
+### Seite 50
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Skript_Deutsch.pdf Seite 50](<99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=50>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=50]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=50]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+Verfassen einer Geschäftsmail
+Name: Fach: Deutsch
+Datum:
+To-do: In Kevins E-Mail stecken 8 Fehler bei Adressen, Betreff, Aufbau und Ausdruck.
+Markiere sie direkt in der E-Mail und trage sie in die Tabelle ein. Das Bewertungsraster hilft dir
+dabei. Bonus: Finde zusätzlich die zwei Rechtschreibfehler.
+Nr. Was ist falsch? So ist es richtig
+1
+2
+3
+4
+5
+6
+7
+8
+Bonus
+2
+```
+
+### Seite 51
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Skript_Deutsch.pdf Seite 51](<99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=51>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=51]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=51]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+Verfassen einer Geschäftsmail
+Name: Fach: Deutsch
+Datum:
+Teil B: Reklamation
+Du schreibst eine E-Mail an den Onlineshop Donaublitz Elektronik (service@donaublitz.de), in
+der du eine fehlerhafte Lieferung reklamieren möchtest. Auch der Kundenberaterin Frau
+Huber, mit der du am 07.12.26 bereits telefoniert hast, möchtest du in Kopie Bescheid geben
+(huber@donaublitz.de). Als „geheime“ Kopie schickst du die E-Mail zudem an deinen Bruder
+(lukas.bauer@web.de), der dir das Gerät empfohlen hat.
+Am 28.11.26 hast du unter der Bestellnummer DB-48817 einen Kopfhörer des Modells
+„SoundMax Pro 3“ in der Farbe Schwarz zum Preis von 129,90 € bestellt. Geliefert wurde am
+04.12.26 jedoch ein Kopfhörer in der Farbe Weiß. Zudem lädt der Akku trotz mehrerer
+Versuche mit verschiedenen Ladekabeln nicht. Du forderst eine kostenlose Ersatzlieferung
+des bestellten Modells in Schwarz bis spätestens 08.01.27. Außerdem bittest du um die
+Zusendung eines kostenlosen Rücksendeetiketts für den falschen Kopfhörer. Sollte eine
+Ersatzlieferung nicht möglich sein, erwartest du die vollständige Erstattung des Kaufpreises.
+Für weitere Rückfragen stehst du jederzeit zur Verfügung.
+To-do: Verfasse die Geschäftsmail in der Vorlage. Kontrolliere sie danach selbst mit dem
+Bewertungsraster zu Teil B und verbessere, was noch fehlt.
+￼
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+3
+```
+
+### Seite 52
+
+> [!warning] Vom kanonischen KI-Quelltext ausgeschlossen
+> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 13–39 zu Teil B ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
+
+### Seite 53
+
+> [!referenz] Exakte Referenz
+> - PDF-Seite: [Skript_Deutsch.pdf Seite 53](<99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=53>)
+> - Obsidian-Einbettung: `![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=53]]`
+
+> [!example]- Originalseite im PDF-Layout anzeigen
+> ![[99_Originale/Berufsschule/Deutsch/2_LJ/Skript_Deutsch.pdf#page=53]]
+
+#### Extrahierter Originaltext für Suche und KI
+
+```text
+Verfassen einer Geschäftsmail
+Name: Fach: Deutsch
+Datum:
+Teil C: Anfrage (wie in der Schulaufgabe)
+Als Klassensprecherin bzw. Klassensprecher planst du einen Klassenausflug und schreibst
+eine E-Mail an die Kletterhalle Kletterwerk Ingolstadt (info@kletterwerk-in.de), in der du ein
+Angebot für einen Gruppenbesuch anfragst. Auch deine Klassenleitung, Frau Lehmann, die dir
+die Kletterhalle empfohlen hat, möchtest du in Kopie in Kenntnis setzen (lehmann@bs1in.de).
+Als „geheime“ Kopie schickst du die E-Mail zudem an deine Stellvertreterin im
+Klassensprecheramt (mia.schuster@gmx.de).
+Der Besuch soll am Freitag, den 19.03.27, ab 13:00 Uhr für zwei Stunden stattfinden. Ihr seid
+insgesamt 22 Personen (21 Schülerinnen und Schüler sowie eure Klassenleitung). Da die
+meisten von euch noch nie geklettert sind, bittest du um eine Einweisung durch eine Trainerin
+oder einen Trainer. Außerdem benötigt ihr Leihausrüstung (Kletterschuhe und Klettergurte).
+Du fragst nach einem Gruppenpreis bzw. einer Ermäßigung für Auszubildende, da eure
+Klassenkasse höchstens 15 € pro Person hergibt. Die Kletterhalle soll sich bis spätestens
+29.01.27 bei dir melden, da die Klasse in der Woche darauf über den Ausflug abstimmt. Für
+weitere Rückfragen stehst du jederzeit auch per Mobiltelefon unter 0190 654321 zur
+Verfügung.
+To-do: Lege alle Unterlagen weg und schreibe die E-Mail wie in der Schulaufgabe in 30
+Minuten. Tauscht danach eure Blätter und bewertet euch gegenseitig mit dem
+Bewertungsraster zu Teil C.
+￼
+1
+2
+3
+4
+5
+6
+7
+8
+9
+5
+```
+
+### Seite 54
+
+> [!warning] Vom kanonischen KI-Quelltext ausgeschlossen
+> Grund: Unausgefüllte Schreibvorlage (leere liniierte Zeilen 10–36 zu Teil C ohne Lerninhalt). Die Originalseite bleibt lokal erhalten, wird hier aber weder eingebettet noch als Lernwissen indexiert.
 

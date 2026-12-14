@@ -9,7 +9,14 @@
 # Personal grades; keep copies of this private material off the remote
 **/Privat_Noten_nicht_fuer_KI/
 
+# Personal learning progress (solved tasks etc.)
+Personal/
+
 # Unreviewed incoming GoodNotes PDFs and IHK exam inbox files stay local until visually checked and integrated
 00_Posteingang_GoodNotes/**
 06_Altklausuren/00_Posteingang/**
 !06_Altklausuren/00_Posteingang/README.md
+
+# Personal AP1 study plan (Markdown & Word)
+04_Pruefung/AP1/AP1_Lernplan_2027-02-24.md
+04_Pruefung/AP1/AP1_Lernplan_2027-02-24.docx

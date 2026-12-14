@@ -1,6 +1,6 @@
 ---
 typ: karteikarten_index
-stand: 2026-11-29
+stand: 2026-12-14
 rag_include: false
 canonical_evidence: false
 ---
@@ -9,10 +9,10 @@ canonical_evidence: false
 > [!tip] Single Source of Truth
 > Alle Karteikarten unter `05_Karteikarten/` basieren ausschließlich auf den **visuell geprüften Themen** (`03_Themen/Visuell_geprueft/`). Sie funktionieren direkt mit **Obsidian Spaced Repetition**, dem **Antigravity Karteikarten-Modus** sowie per Export mit **Anki** und **NotebookLM**.
 
-## Überblick (Stand 2026-11-29)
+## Überblick (Stand 2026-12-14)
 
-- **Aktive Decks:** **141** von **141** kanonischen Themen (**922** Karten gesamt)
-- **Prüfungsverteilung:** 🎯 **AP1-Fokus: 504 Karten** (`AP1`: 287 · `AP1/AP2`: 217) · 📘 `AP2`: 241 · 🏫 `BS` (Berufsschule): 177
+- **Aktive Decks:** **141** von **141** kanonischen Themen (**941** Karten gesamt)
+- **Prüfungsverteilung:** 🎯 **AP1-Fokus: 518 Karten** (`AP1`: 296 · `AP1/AP2`: 222) · 📘 `AP2`: 243 · 🏫 `BS` (Berufsschule): 180
 - **Aktuell:** 141 · **Update nötig (neue PDF-Seiten):** 0 · **Noch ohne Deck:** 0
 
 ### Schnellbefehle
@@ -72,15 +72,15 @@ ruby 01_Index/Tools/sync_karteikarten.rb export-notebooklm --exam AP1
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Hexadezimalsystem|Hexadezimalsystem]] — **7 Karten** (🟢 AP1 · 3 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Hochverfügbarkeit und Redundanz|Hochverfügbarkeit und Redundanz]] — **4 Karten** (🟢 AP1+AP2 · 14 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/IPv4-Adressierung und Subnetting|IPv4-Adressierung und Subnetting]] — **12 Karten** (🟢 AP1 · 21 S. · aktuell)
-- [[05_Karteikarten/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting|IPv6-Adressierung und Subnetting]] — **6 Karten** (🟢 AP1+AP2 · 6 S. · aktuell)
-- [[05_Karteikarten/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen|IT-Sicherheit Grundlagen]] — **6 Karten** (🟢 AP1+AP2 · 11 S. · aktuell)
-- [[05_Karteikarten/IT_Technik_und_Sicherheit/Kryptografie Hash und Signatur|Kryptografie, Hash und Signatur]] — **7 Karten** (🟢 AP1+AP2 · 20 S. · aktuell)
+- [[05_Karteikarten/IT_Technik_und_Sicherheit/IPv6-Adressierung und Subnetting|IPv6-Adressierung und Subnetting]] — **7 Karten** (🟢 AP1+AP2 · 7 S. · aktuell)
+- [[05_Karteikarten/IT_Technik_und_Sicherheit/IT-Sicherheit Grundlagen|IT-Sicherheit Grundlagen]] — **8 Karten** (🟢 AP1+AP2 · 14 S. · aktuell)
+- [[05_Karteikarten/IT_Technik_und_Sicherheit/Kryptografie Hash und Signatur|Kryptografie, Hash und Signatur]] — **9 Karten** (🟢 AP1+AP2 · 24 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Künstliche Intelligenz und Prompting|Künstliche Intelligenz und Prompting]] — **4 Karten** (🟢 AP1 · 1 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Malware und Angriffe|Malware und Angriffe]] — **10 Karten** (🟢 AP1+AP2 · 27 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Mobile Sicherheit|Mobile Sicherheit]] — **6 Karten** (🟢 AP1 · 3 S. · aktuell)
-- [[05_Karteikarten/IT_Technik_und_Sicherheit/Netzwerktechnik und Netzplan|Netzwerktechnik und Netzplan]] — **9 Karten** (🟢 AP1 · 40 S. · aktuell)
+- [[05_Karteikarten/IT_Technik_und_Sicherheit/Netzwerktechnik und Netzplan|Netzwerktechnik und Netzplan]] — **12 Karten** (🟢 AP1 · 57 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Node-RED und IoT-Flows|Node-RED und IoT-Flows]] — **5 Karten** (⚪ BS · 3 S. · aktuell)
-- [[05_Karteikarten/IT_Technik_und_Sicherheit/OSI-Schichtenmodell|OSI-Schichtenmodell]] — **12 Karten** (🟢 AP1 · 28 S. · aktuell)
+- [[05_Karteikarten/IT_Technik_und_Sicherheit/OSI-Schichtenmodell|OSI-Schichtenmodell]] — **17 Karten** (🟢 AP1 · 50 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Physische Sicherheit und Infrastruktur|Physische Sicherheit und Infrastruktur]] — **7 Karten** (🟢 AP1 · 20 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/RAID-Systeme|RAID-Systeme]] — **7 Karten** (🔵 AP2 · 5 S. · aktuell)
 - [[05_Karteikarten/IT_Technik_und_Sicherheit/Risikoanalyse|Risikoanalyse]] — **6 Karten** (🟢 AP1 · 10 S. · aktuell)
@@ -107,7 +107,7 @@ ruby 01_Index/Tools/sync_karteikarten.rb export-notebooklm --exam AP1
 - [[05_Karteikarten/Wirtschaft_und_Recht/Direkter und indirekter Vertrieb|Direkter und indirekter Vertrieb]] — **4 Karten** (🔵 AP2 · 2 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Ereignisgesteuerte Prozessketten EPK|Ereignisgesteuerte Prozessketten EPK]] — **7 Karten** (🔵 AP2 · 16 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Gemeinnützige Organisationen|Gemeinnützige Organisationen]] — **6 Karten** (⚪ BS · 4 S. · aktuell)
-- [[05_Karteikarten/Wirtschaft_und_Recht/Grundgesetz Staatsprinzipien und Grundrechte|Grundgesetz Staatsprinzipien und Grundrechte]] — **10 Karten** (🔵 AP2 · 15 S. · aktuell)
+- [[05_Karteikarten/Wirtschaft_und_Recht/Grundgesetz Staatsprinzipien und Grundrechte|Grundgesetz Staatsprinzipien und Grundrechte]] — **12 Karten** (🔵 AP2 · 19 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/IT-Servicearten und Service-Management|IT-Servicearten und Service-Management]] — **6 Karten** (🟢 AP1+AP2 · 4 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Jugendarbeitsschutz|Jugendarbeitsschutz]] — **6 Karten** (🔵 AP2 · 4 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Kaufvertrag und Geschäftsfähigkeit|Kaufvertrag und Geschäftsfähigkeit]] — **7 Karten** (🟢 AP1+AP2 · 12 S. · aktuell)
@@ -124,11 +124,11 @@ ruby 01_Index/Tools/sync_karteikarten.rb export-notebooklm --exam AP1
 - [[05_Karteikarten/Wirtschaft_und_Recht/Schwerbehinderung|Schwerbehinderung]] — **6 Karten** (🔵 AP2 · 3 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Sozialversicherung|Sozialversicherung]] — **6 Karten** (🔵 AP2 · 10 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Tarifvertrag und Koalitionsrecht|Tarifvertrag und Koalitionsrecht]] — **7 Karten** (🔵 AP2 · 4 S. · aktuell)
-- [[05_Karteikarten/Wirtschaft_und_Recht/Totalitäre Systeme und Diktatur|Totalitäre Systeme und Diktatur]] — **6 Karten** (⚪ BS · 6 S. · aktuell)
+- [[05_Karteikarten/Wirtschaft_und_Recht/Totalitäre Systeme und Diktatur|Totalitäre Systeme und Diktatur]] — **7 Karten** (⚪ BS · 10 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Unternehmensrecht Handelsregister Vollmachten|Unternehmensrecht Handelsregister Vollmachten]] — **7 Karten** (🔵 AP2 · 13 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Unternehmensziele|Unternehmensziele]] — **6 Karten** (🟢 AP1+AP2 · 10 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Urheberrecht|Urheberrecht]] — **6 Karten** (🟢 AP1+AP2 · 7 S. · aktuell)
-- [[05_Karteikarten/Wirtschaft_und_Recht/Weimarer Verfassung und Grundgesetz|Weimarer Verfassung und Grundgesetz]] — **6 Karten** (⚪ BS · 5 S. · aktuell)
+- [[05_Karteikarten/Wirtschaft_und_Recht/Weimarer Verfassung und Grundgesetz|Weimarer Verfassung und Grundgesetz]] — **8 Karten** (⚪ BS · 9 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Wettbewerbsrecht und Unternehmenszusammenschlüsse|Wettbewerbsrecht und Unternehmenszusammenschlüsse]] — **7 Karten** (🔵 AP2 · 9 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Wirtschaftlichkeit und Rechnungswesen|Wirtschaftlichkeit und Rechnungswesen]] — **7 Karten** (🟢 AP1+AP2 · 7 S. · aktuell)
 - [[05_Karteikarten/Wirtschaft_und_Recht/Wirtschaftssektoren|Wirtschaftssektoren]] — **5 Karten** (🔵 AP2 · 4 S. · aktuell)
@@ -161,7 +161,7 @@ ruby 01_Index/Tools/sync_karteikarten.rb export-notebooklm --exam AP1
 - [[05_Karteikarten/Deutsch_Englisch_Kommunikation/das oder dass|das oder dass]] — **6 Karten** (⚪ BS · 12 S. · aktuell)
 - [[05_Karteikarten/Deutsch_Englisch_Kommunikation/Fremdwörter|Fremdwörter]] — **5 Karten** (⚪ BS · 3 S. · aktuell)
 - [[05_Karteikarten/Deutsch_Englisch_Kommunikation/Geschäftsbrief|Geschäftsbrief]] — **6 Karten** (🟢 AP1 · 12 S. · aktuell)
-- [[05_Karteikarten/Deutsch_Englisch_Kommunikation/Geschäftsmail|Geschäftsmail]] — **6 Karten** (🟢 AP1 · 13 S. · aktuell)
+- [[05_Karteikarten/Deutsch_Englisch_Kommunikation/Geschäftsmail|Geschäftsmail]] — **7 Karten** (🟢 AP1 · 18 S. · aktuell)
 - [[05_Karteikarten/Deutsch_Englisch_Kommunikation/Groß- und Kleinschreibung|Groß- und Kleinschreibung]] — **6 Karten** (⚪ BS · 11 S. · aktuell)
 - [[05_Karteikarten/Deutsch_Englisch_Kommunikation/Introducing a Company|Introducing a Company]] — **6 Karten** (⚪ BS · 13 S. · aktuell)
 - [[05_Karteikarten/Deutsch_Englisch_Kommunikation/IT Jobs and Roles|IT Jobs and Roles]] — **6 Karten** (⚪ BS · 7 S. · aktuell)
